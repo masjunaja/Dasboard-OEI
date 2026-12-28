@@ -616,6 +616,7 @@
               ? (totals.filter ? esc(totals.filter) + ' · ' : '')
                 + 'dicek dari ERP ' + formatDate(totals.checkedDate)
                 + (totals.checkedNote ? ' ' + esc(totals.checkedNote) : '') + '.'
+                + (totals.note ? ' ' + esc(totals.note) : '')
               : 'Belum dibaca dari ERP sesudah batch Close Delivery ini, jadi angkanya'
                 + ' belum ditampilkan. Snapshot Pending RTF di bawah hasil cek terpisah,'
                 + ' bukan total per status ini.')
@@ -634,15 +635,15 @@
         if (!failed.length) return '';
         return '<div class="card failed-card">'
           + '<h3>Tidak bisa di-close · dilewati (' + failed.length + ' dokumen)</h3>'
-          + '<p class="section-desc">ERP menolak dengan pesan “Cannot close delivery”'
-          + ' tanpa alasan lain, jadi dokumen ini dilewati dan pengerjaan lanjut ke'
-          + ' dokumen berikutnya.</p>'
+          + '<p class="section-desc">ERP menolak dokumen ini, jadi dilewati dan'
+          + ' pengerjaan lanjut ke dokumen berikutnya. Pesan penolakan ERP dicatat'
+          + ' per dokumen di bawah.</p>'
           + '<ul class="failed-list">'
           + failed.map(function (f) {
               return '<li class="failed-item"><span class="row-name">' + esc(f.destination)
                 + '</span><span class="failed-meta"><span class="mono">' + esc(f.gdNumber)
                 + '</span> · GD ' + formatDate(f.gdDate)
-                + ' · Cannot close delivery</span></li>';
+                + ' · ' + esc(f.reason || 'Cannot close delivery') + '</span></li>';
             }).join('')
           + '</ul></div>';
       }
@@ -751,12 +752,13 @@
                 ? ' Pengerjaan dihentikan, baru sampai GD '
                   + formatDate(snap.workedThroughDate) + '.' : '')
             + (failed.length
-                ? ' ' + failed.length + ' dokumen gagal “Cannot close delivery”'
-                  + ' dan dilewati (daftarnya di bawah).' : '')
+                ? ' ' + failed.length + ' dokumen gagal di-close dan dilewati'
+                  + ' (daftarnya di bawah).' : '')
             + ((brandData().closeSkipped || []).length
                 ? ' ' + brandData().closeSkipped.length
                   + ' dokumen gantungan berstatus Authorized juga dilewati,'
-                  + ' tidak di-close (daftarnya di bawah).' : '');
+                  + ' tidak di-close (daftarnya di bawah).' : '')
+            + (brandData().closeRuleNote ? ' ' + brandData().closeRuleNote : '');
         } else if (done) {
           desc = todays.length + ' dokumen ditutup hari ini: '
             + todays.map(function (c) {
@@ -801,7 +803,7 @@
             + ' (terverifikasi di ERP)</span></div>'
             + (failed.length
                 ? '<div class="close-stat"><span class="stat-num">' + num(failed.length)
-                  + '</span><span class="stat-label">gagal “Cannot close delivery”,'
+                  + '</span><span class="stat-label">gagal di-close,'
                   + ' dilewati</span></div>'
                 : '')
             + ((brandData().closeSkipped || []).length
