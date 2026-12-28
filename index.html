@@ -4,291 +4,1057 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <link rel="icon" href="data:," />
-    <title>Dasbor GD RTF</title>
+    <link rel="icon" type="image/webp" href="assets/logo.webp" />
+    <title>Dasbor Laporan GD RTF</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <style>
       :root {
-        --bg: #f4f6f3;
-        --surface: #ffffff;
-        --surface-2: #eef2ec;
-        --ink: #17251b;
-        --muted: #5c6b5f;
-        --line: #d9e2d8;
-        --green: #1c6b3c;
-        --green-soft: #e2f2e6;
-        --amber: #9a5b00;
-        --amber-soft: #fdf0d8;
-        --red: #b3261e;
-        --red-soft: #fbe7e5;
-        --bar: #2e8b57;
+        color-scheme: light dark;
+        --bg: #eef1ea;
+        --surface: #fbfcf8;
+        --surface-2: #e3e9dc;
+        --text: #17231b;
+        --dim: #5c6f60;
+        --border: #cfd8c8;
+        --accent: #b97f02;
+        --accent-strong: #f2b705;
+        --on-accent: #241a00;
+        --oseng: #c74a1d;
+        --hero-bg: #14201b;
+        --hero-text: #eef2ec;
+        --hero-dim: #9db3a4;
+        --radius: 14px;
+        --emerald: #059669;
+        --emerald-text: #047857;
+        --emerald-soft: rgba(16, 185, 129, 0.15);
+        --font-display: "Archivo", system-ui, sans-serif;
       }
       @media (prefers-color-scheme: dark) {
         :root {
-          --bg: #101611;
-          --surface: #1a221b;
-          --surface-2: #232d24;
-          --ink: #e8f0e9;
-          --muted: #a3b3a6;
-          --line: #334033;
-          --green: #6fce93;
-          --green-soft: #1d3526;
-          --amber: #f2c063;
-          --amber-soft: #3a2e14;
-          --red: #ff9d97;
-          --red-soft: #3d1f1d;
-          --bar: #4caf7d;
+          --bg: #101613;
+          --surface: #1b2620;
+          --surface-2: #243129;
+          --text: #eef2ec;
+          --dim: #9db3a4;
+          --border: #2e3d33;
+          --accent: #f2b705;
+          --oseng: #f0764a;
+          --hero-bg: #0b120e;
+          --hero-dim: #8fa596;
+          --emerald: #34d399;
+          --emerald-text: #6ee7b7;
         }
       }
       * { box-sizing: border-box; }
       body {
         margin: 0;
         background: var(--bg);
-        color: var(--ink);
-        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-        line-height: 1.45;
+        color: var(--text);
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        line-height: 1.5;
         padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
       }
-      main { max-width: 880px; margin: 0 auto; padding: 20px 16px 40px; }
-      h1 { font-size: 1.55rem; margin: 0 0 2px; letter-spacing: -0.01em; }
-      .sub { color: var(--muted); font-size: 0.9rem; margin: 0 0 18px; }
-      h2 { font-size: 1.1rem; margin: 28px 0 12px; }
-
-      .status {
-        border-radius: 16px;
-        padding: 18px;
-        background: var(--surface);
-        border: 1px solid var(--line);
+      main { max-width: 1024px; margin: 0 auto; padding: 16px 16px 40px; }
+      @media (min-width: 640px) { main { padding-left: 24px; padding-right: 24px; } }
+      h2, h3 { font-family: var(--font-display); margin: 0; }
+      h2 { font-size: 20px; font-weight: 700; line-height: 1.3; }
+      h3 { font-size: 18px; font-weight: 700; line-height: 1.35; }
+      p { margin: 0; }
+      ul { margin: 0; padding: 0; list-style: none; }
+      button, select, input { font: inherit; color: inherit; }
+      button { cursor: pointer; }
+      button, select, input:not([type="checkbox"]) { min-height: 36px; }
+      .dim { color: var(--dim); }
+      .small { font-size: 14px; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .tnum { font-variant-numeric: tabular-nums; }
+      .card { background: var(--surface); border-radius: var(--radius); }
+      .btn-accent {
+        border: none; border-radius: 8px; padding: 8px 16px;
+        background: var(--accent-strong); color: var(--on-accent); font-weight: 600;
       }
-      .status .label { font-size: 0.85rem; color: var(--muted); margin: 0 0 4px; }
-      .status .big { font-size: 1.45rem; font-weight: 750; margin: 0; line-height: 1.25; }
-      .status .detail { margin: 8px 0 0; color: var(--muted); font-size: 0.95rem; }
-      .status.done { background: var(--green-soft); border-color: transparent; }
-      .status.done .big { color: var(--green); }
-      .status.none { background: var(--amber-soft); border-color: transparent; }
-      .status.none .big { color: var(--amber); }
-      .status .outlets { margin: 10px 0 0; padding: 0; list-style: none; font-size: 0.95rem; }
-      .status .outlets li { padding: 3px 0; }
-      .status .outlets .gd { color: var(--muted); font-variant-numeric: tabular-nums; }
+      .btn-plain {
+        border: none; border-radius: 8px; padding: 6px 12px;
+        background: var(--surface); font-size: 14px; font-weight: 600;
+      }
+      .btn-plain:disabled { opacity: 0.5; cursor: default; }
+      .link-btn {
+        border: none; background: none; padding: 0; min-height: 0;
+        font-weight: 600; color: var(--accent); text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+      .pill {
+        display: inline-block; border-radius: 999px; padding: 2px 8px;
+        background: var(--emerald-soft); color: var(--emerald-text);
+        font-size: 12px; font-weight: 600; vertical-align: middle;
+      }
 
-      .card {
-        background: var(--surface);
-        border: 1px solid var(--line);
-        border-radius: 16px;
+      /* Status eksekusi hari ini */
+      .status-card { padding: 20px; margin-top: 16px; }
+      @media (min-width: 640px) { .status-card { padding-left: 28px; padding-right: 28px; } }
+      .status-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 8px; }
+      .dot { width: 14px; height: 14px; border-radius: 999px; flex: none; }
+      .dot.done { background: #10b981; }
+      .dot.none { background: var(--oseng); }
+      .status-title { font-size: 24px; font-weight: 800; line-height: 1.2; }
+      @media (min-width: 640px) { .status-title { font-size: 30px; } }
+      .status-desc { margin-top: 8px; font-size: 14px; color: var(--dim); max-width: 72ch; }
+      .status-card .btn-accent { margin-top: 16px; }
+
+      /* Grup eksekusi per tanggal + baris ringkas */
+      .exec-group { margin-top: 24px; }
+      .group-head {
+        display: flex; flex-wrap: wrap; align-items: baseline;
+        justify-content: space-between; gap: 4px 12px;
+      }
+      .group-head .pill { margin-left: 8px; }
+      .rows { margin-top: 12px; display: grid; gap: 12px; }
+      .row-card { overflow: hidden; }
+      .row-btn {
+        display: block; width: 100%; text-align: left; border: none; background: none;
+        padding: 16px 20px;
+      }
+      .row-top, .row-sub {
+        display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px;
+      }
+      .row-top { justify-content: space-between; }
+      .row-sub { margin-top: 4px; align-items: center; gap: 4px 8px; font-size: 14px; color: var(--dim); }
+      .row-id { font-size: 14px; font-weight: 700; letter-spacing: -0.01em; }
+      .row-id.gd { color: var(--accent); }
+      .row-qty { font-size: 14px; color: var(--dim); font-variant-numeric: tabular-nums; }
+      .row-name { font-weight: 500; color: var(--text); }
+      .row-status { margin-left: auto; font-weight: 600; }
+      .row-status.ok { color: var(--emerald); }
+      .row-status.pending { color: var(--oseng); }
+      .chev { font-size: 16px; line-height: 1; color: var(--dim); }
+
+      /* Hero snapshot Pending */
+      .hero {
+        margin-top: 16px; border-radius: var(--radius);
+        background: var(--hero-bg); color: var(--hero-text);
+        padding: 24px 20px;
+      }
+      @media (min-width: 640px) { .hero { padding-left: 28px; padding-right: 28px; } }
+      .hero-top { display: flex; align-items: flex-start; gap: 16px; }
+      .hero-top .grow { flex: 1; min-width: 0; }
+      .hero-logo { width: 56px; height: 56px; border-radius: 999px; flex: none; }
+      .hero-label { font-size: 14px; font-weight: 500; color: var(--hero-dim); }
+      .hero-big { margin-top: 8px; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 4px 16px; }
+      .hero-num {
+        font-family: var(--font-display); font-size: 60px; font-weight: 800;
+        line-height: 1; font-variant-numeric: tabular-nums; color: var(--accent-strong);
+      }
+      .hero-unit { padding-bottom: 4px; font-size: 20px; font-weight: 600; }
+      .hero-desc { margin-top: 12px; font-size: 14px; color: var(--hero-dim); max-width: 75ch; }
+      .hero-checked { margin-top: 4px; font-size: 14px; color: var(--hero-dim); }
+
+      /* Bar per tanggal / rekap */
+      .section { margin-top: 32px; }
+      .section-desc { margin-top: 4px; font-size: 14px; color: var(--dim); max-width: 78ch; }
+      .bar-grid { margin-top: 12px; display: grid; gap: 4px 32px; }
+      @media (min-width: 640px) { .bar-grid { grid-template-columns: 1fr 1fr; } }
+      .bar-row { border-radius: 8px; padding: 8px 12px; }
+      .bar-row .pill { margin-left: 8px; }
+      .bar-head {
+        display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+      }
+      .bar-name { font-size: 14px; font-weight: 600; }
+      .bar-val { font-size: 14px; color: var(--dim); font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .bar-track {
+        margin-top: 6px; height: 8px; border-radius: 999px;
+        background: var(--surface-2); overflow: hidden;
+      }
+      .bar-fill { height: 100%; border-radius: 999px; background: var(--accent-strong); }
+      .bar-fill.oseng { background: var(--oseng); }
+      .bar-fill.emerald { background: #10b981; }
+      button.bar-row {
+        display: block; width: 100%; text-align: left; border: none; background: none;
+      }
+      button.bar-row.active { background: var(--surface-2); }
+      button.bar-row.active .bar-track { background: var(--surface); }
+
+      /* Total per item */
+      .item-grid { margin-top: 12px; display: grid; gap: 12px; }
+      @media (min-width: 640px) { .item-grid { grid-template-columns: 1fr 1fr; } }
+      .item-card { padding: 16px 20px; }
+      .item-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+      .item-qty {
+        font-family: var(--font-display); font-size: 36px; font-weight: 800;
+        line-height: 1.1; font-variant-numeric: tabular-nums;
+      }
+      .item-name { margin-top: 4px; font-size: 14px; font-weight: 500; line-height: 1.4; }
+
+      /* Rekap cabang & tanggal */
+      .recap-grid { margin-top: 40px; display: grid; gap: 40px; }
+      @media (min-width: 768px) {
+        .recap-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+      }
+      .recap-list { margin-top: 12px; display: grid; gap: 4px; }
+
+      /* Daftar dokumen */
+      .docs-section { margin-top: 48px; }
+      .docs-head {
+        display: flex; flex-wrap: wrap; align-items: baseline;
+        justify-content: space-between; gap: 8px;
+      }
+      .filters { margin-top: 16px; display: grid; gap: 12px; }
+      @media (min-width: 640px) { .filters { grid-template-columns: 1fr 1fr 1fr; } }
+      .field label { display: block; margin-bottom: 4px; font-size: 14px; font-weight: 500; }
+      .field select, .field input {
+        width: 100%; border: 1px solid var(--border); border-radius: 8px;
+        background: var(--surface); padding: 8px 12px;
+      }
+      .doc-status { margin-top: 12px; font-size: 14px; color: var(--dim); }
+      .empty {
+        margin-top: 24px; padding: 24px 20px; text-align: center;
+        font-size: 14px; color: var(--dim);
+      }
+
+      /* Formulir catat eksekusi */
+      .exec-form { margin-top: 16px; border-top: 1px solid var(--border); padding-top: 16px; }
+      .form-grid { display: grid; gap: 12px; }
+      @media (min-width: 640px) { .form-grid { grid-template-columns: 1fr 1fr; } }
+      .exec-form .field select, .exec-form .field input { background: var(--bg); }
+      .check-row { margin-top: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; }
+      .check-row input { width: 16px; height: 16px; flex: none; }
+      .form-items { margin-top: 8px; display: grid; gap: 8px; }
+      .form-item { border-radius: 8px; background: color-mix(in srgb, var(--surface-2) 50%, transparent); padding: 10px; }
+      .form-item .qty-grid { margin-top: 8px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+      .form-item .qty-grid label { font-size: 12px; color: var(--dim); }
+      .form-error { margin-top: 12px; font-size: 14px; font-weight: 500; color: var(--oseng); }
+      .form-note { margin-top: 12px; font-size: 14px; color: var(--dim); max-width: 72ch; }
+      .sr-only {
+        position: absolute; width: 1px; height: 1px; overflow: hidden;
+        clip: rect(0 0 0 0); white-space: nowrap;
+      }
+
+      /* Pop-up detail */
+      .modal-overlay {
+        position: fixed; inset: 0; z-index: 50;
+        background: rgba(10, 15, 12, 0.55);
+        display: flex; align-items: center; justify-content: center;
         padding: 16px;
-        margin-bottom: 14px;
+        padding-bottom: max(16px, env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
       }
-      .card-head { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; }
-      .card-head .dest { font-size: 1.05rem; font-weight: 700; margin: 0; }
-      .card-head .date { color: var(--muted); font-size: 0.88rem; margin-left: auto; white-space: nowrap; }
-      .meta { color: var(--muted); font-size: 0.88rem; margin: 6px 0 0; overflow-wrap: anywhere; }
-      .meta b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
-      .badge {
-        display: inline-block;
-        margin-top: 10px;
-        padding: 4px 10px;
-        border-radius: 999px;
-        font-size: 0.82rem;
-        font-weight: 650;
-        background: var(--amber-soft);
-        color: var(--amber);
+      .modal-overlay[hidden] { display: none; }
+      .modal {
+        background: var(--surface); color: var(--text);
+        border-radius: 16px; width: 100%; max-width: 640px;
+        max-height: 88dvh; overflow-y: auto; padding: 20px;
+        box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
       }
-      .badge.ok { background: var(--green-soft); color: var(--green); }
-      .totals {
-        display: flex; gap: 20px; flex-wrap: wrap;
-        margin: 12px 0 4px; font-size: 0.92rem; color: var(--muted);
+      @media (min-width: 640px) { .modal { padding: 24px 28px; } }
+      .modal-head { display: flex; align-items: flex-start; gap: 12px; }
+      .modal-head .grow { flex: 1; min-width: 0; }
+      .modal-title { font-family: var(--font-display); font-size: 20px; font-weight: 800; line-height: 1.25; overflow-wrap: anywhere; }
+      .modal-close {
+        flex: none; width: 36px; height: 36px; border: none; border-radius: 999px;
+        background: var(--surface-2); font-size: 18px; line-height: 1;
       }
-      .totals b { color: var(--ink); font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+      .modal-meta { margin-top: 6px; font-size: 14px; color: var(--dim); overflow-wrap: anywhere; }
+      .modal-badge { margin-top: 12px; }
+      .modal table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 16px; }
+      .modal th { text-align: left; color: var(--dim); font-weight: 500; padding: 0 12px 8px 0; }
+      .modal th.num, .modal td.num { text-align: right; font-variant-numeric: tabular-nums; }
+      .modal td { border-top: 1px solid var(--border); padding: 8px 12px 8px 0; vertical-align: top; }
+      .modal th:last-child, .modal td:last-child { padding-right: 0; }
+      .modal td.item-name-cell { font-weight: 500; overflow-wrap: anywhere; }
+      .modal td.big-num { font-family: var(--font-display); font-size: 16px; font-weight: 700; }
+      .modal td.zeroed { color: var(--oseng); }
+      .modal tr.total td { border-top: 2px solid var(--border); font-weight: 600; }
+      .modal tr.total td.big-num { font-weight: 800; }
 
-      table { width: 100%; border-collapse: collapse; font-size: 0.9rem; margin-top: 10px; }
-      th, td { padding: 7px 6px; text-align: right; font-variant-numeric: tabular-nums; }
-      th { color: var(--muted); font-weight: 600; font-size: 0.8rem; border-bottom: 1px solid var(--line); }
-      td { border-bottom: 1px solid var(--line); }
-      tr:last-child td { border-bottom: none; }
-      th:first-child, td:first-child { text-align: left; padding-left: 0; }
-      th:last-child, td:last-child { padding-right: 0; }
-      td.item { overflow-wrap: anywhere; }
-      td.deliver { font-weight: 700; }
-      td.deliver.zero { color: var(--muted); font-weight: 400; }
-      td.deliver.pos { color: var(--green); }
-      td.stock.low { color: var(--red); }
-
-      .pending-total { font-size: 0.95rem; color: var(--muted); margin: 0 0 4px; }
-      .pending-total b { color: var(--ink); font-size: 1.2rem; }
-      .bar-cell { width: 38%; }
-      .bar-track { background: var(--surface-2); border-radius: 999px; height: 10px; overflow: hidden; }
-      .bar-fill { background: var(--bar); height: 100%; border-radius: 999px; min-width: 4px; }
-
-      .msg {
-        background: var(--surface); border: 1px solid var(--line);
-        border-radius: 16px; padding: 20px 16px; text-align: center;
-      }
-      .msg.error { background: var(--red-soft); border-color: transparent; }
-      .msg p { margin: 0 0 6px; }
-      .msg .hint { color: var(--muted); font-size: 0.9rem; }
-      button {
-        min-height: 40px; min-width: 40px;
-        padding: 8px 20px; margin-top: 12px;
-        border: none; border-radius: 10px;
-        background: var(--green); color: #fff;
-        font: inherit; font-weight: 650; cursor: pointer;
-      }
-      @media (prefers-color-scheme: dark) { button { color: #0e1a11; } }
-      footer { color: var(--muted); font-size: 0.85rem; margin-top: 28px; }
+      .msg-card { margin-top: 16px; padding: 24px 20px; text-align: center; }
+      .msg-card .btn-accent { margin-top: 12px; }
     </style>
   </head>
   <body>
-    <main>
-      <h1>Dasbor GD RTF</h1>
-      <p class="sub" id="updated">Memuat data…</p>
-      <div id="app">
-        <div class="msg"><p>Memuat data GD…</p></div>
-      </div>
+    <main id="app">
+      <div class="card msg-card"><p>Memuat laporan GD…</p></div>
     </main>
+
+    <div class="modal-overlay" id="modal-overlay" hidden>
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-head">
+          <div class="grow">
+            <p class="modal-title" id="modal-title"></p>
+            <div id="modal-meta"></div>
+          </div>
+          <button type="button" class="modal-close" id="modal-close" aria-label="Tutup detail">×</button>
+        </div>
+        <div id="modal-body"></div>
+      </div>
+    </div>
 
     <script>
       var app = document.getElementById('app');
-      var updatedEl = document.getElementById('updated');
+      var MONTHS = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+      var WORDS = ['nol','satu','dua','tiga','empat','lima','enam','tujuh','delapan','sembilan','sepuluh'];
+      var PRESET_ITEMS = [
+        '002 - BUMBU GULTIK Pack (260 Gr)',
+        '002 - DAGING GULTIK PCK (300 GR)',
+        '002 - KALDU GULTIK Pack (650 gr)',
+        '002 - OSENG IGA MERCON PCK (600 GR)',
+        '002 - OSENG TUNJANG GONGSO PCK (540 GR)'
+      ];
+
+      var DATA = null;
+      var state = { branch: 'semua', date: 'semua', search: '' };
 
       function esc(s) {
         return String(s == null ? '' : s)
           .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
           .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
       }
-      function num(n) {
-        var v = Number(n);
-        if (!isFinite(v)) return '-';
-        return v.toLocaleString('id-ID', { maximumFractionDigits: 4 });
+      var numFmt = new Intl.NumberFormat('id-ID');
+      var stockFmt = new Intl.NumberFormat('id-ID', { maximumFractionDigits: 4 });
+      function num(n) { return numFmt.format(Number(n) || 0); }
+      function formatDate(iso) {
+        var p = String(iso || '').split('-').map(Number);
+        if (p.length !== 3 || !p[0]) return esc(iso);
+        return p[2] + ' ' + (MONTHS[p[1] - 1] || '') + ' ' + p[0];
       }
-      function parseDate(s) {
-        var p = String(s || '').split('-');
-        if (p.length !== 3) return null;
-        var d = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
-        return isNaN(d.getTime()) ? null : d;
+      function formatDateShort(iso) {
+        var p = String(iso || '').split('-').map(Number);
+        if (p.length !== 3 || !p[0]) return esc(iso);
+        return p[2] + ' ' + (MONTHS[p[1] - 1] || '');
       }
-      function fmtDate(s) {
-        var d = parseDate(s);
-        if (!d) return esc(s);
-        return d.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+      function todayJakarta() {
+        return new Intl.DateTimeFormat('en-CA', {
+          timeZone: 'Asia/Jakarta', year: 'numeric', month: '2-digit', day: '2-digit'
+        }).format(new Date());
       }
-      function fmtDateShort(s) {
-        var d = parseDate(s);
-        if (!d) return esc(s);
-        return d.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
-      }
-      function todayKey() {
-        var d = new Date();
-        function pad(x) { return (x < 10 ? '0' : '') + x; }
-        return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+      function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+      function countWord(n) { return WORDS[n] ? cap(WORDS[n]) : String(n); }
+      // GD202612280040, GD202612280041 -> "GD202612280040/041"
+      function shortGdList(list) {
+        if (!list.length) return '';
+        var first = String(list[0]);
+        var parts = [first];
+        for (var i = 1; i < list.length; i++) {
+          var s = String(list[i]), cut = 0;
+          while (cut < first.length && cut < s.length && first[cut] === s[cut]) cut++;
+          parts.push(cut > 4 ? s.slice(Math.min(cut, s.length - 3)) : s);
+        }
+        return parts.join('/');
       }
 
-      function render(data) {
-        var executions = (data.executions || []).slice().sort(function (a, b) {
+      function executions() {
+        return (DATA.executions || []).slice().sort(function (a, b) {
           if (a.executionDate !== b.executionDate) return a.executionDate < b.executionDate ? 1 : -1;
-          return String(b.gdNumber || '').localeCompare(String(a.gdNumber || ''));
+          return String(a.gdNumber || '').localeCompare(String(b.gdNumber || ''));
         });
-        var today = todayKey();
-        var todays = executions.filter(function (e) { return e.executionDate === today; });
-        var todayDeliver = todays.reduce(function (s, e) { return s + (Number(e.totalDeliverQty) || 0); }, 0);
+      }
+      function documents() { return DATA.documents || []; }
+      function docTotalQty(doc) {
+        if (typeof doc.totalQty === 'number') return doc.totalQty;
+        return (doc.items || []).reduce(function (s, i) { return s + (Number(i.qty) || 0); }, 0);
+      }
+      function execTotals(e) {
+        var req = typeof e.totalRequestQty === 'number' ? e.totalRequestQty
+          : (e.items || []).reduce(function (s, i) { return s + (Number(i.requestQty) || 0); }, 0);
+        var del = typeof e.totalDeliverQty === 'number' ? e.totalDeliverQty
+          : (e.items || []).reduce(function (s, i) { return s + (Number(i.deliverQty) || 0); }, 0);
+        return { req: req, del: del };
+      }
+      function zeroedCount(e) {
+        return (e.items || []).filter(function (i) {
+          return Number(i.deliverQty) === 0 && Number(i.requestQty) > 0;
+        }).length;
+      }
 
-        updatedEl.textContent = 'Data diperbarui: ' + fmtDate(data.updatedAt);
+      // ---------- Status eksekusi + grup per tanggal ----------
+      function renderExecutions() {
+        var list = executions();
+        var today = todayJakarta();
+        var todays = list.filter(function (e) { return e.executionDate === today; });
+        var done = todays.length > 0;
+        var lastDate = list.length ? list[0].executionDate : null;
 
-        var html = '';
-
-        // Status hari ini
-        if (todays.length > 0) {
-          html += '<section class="status done">'
-            + '<p class="label">Hari ini, ' + fmtDate(today) + '</p>'
-            + '<p class="big">Sudah di-GD: ' + todays.length + ' dokumen</p>'
-            + '<p class="detail">Total deliver ' + num(todayDeliver) + ' pack.</p>'
-            + '<ul class="outlets">'
-            + todays.map(function (e) {
-                return '<li>' + esc(e.destination) + ' <span class="gd">· ' + esc(e.gdNumber)
-                  + ' · deliver ' + num(e.totalDeliverQty) + ' pack</span></li>';
-              }).join('')
-            + '</ul></section>';
+        var desc;
+        if (done) {
+          var del = todays.reduce(function (s, e) { return s + execTotals(e).del; }, 0);
+          var req = todays.reduce(function (s, e) { return s + execTotals(e).req; }, 0);
+          desc = todays.length + ' dokumen tersimpan hari ini: '
+            + todays.map(function (e) { return e.gdNumber; }).join(', ')
+            + ' · total deliver ' + num(del) + ' pack dari request ' + num(req) + ' pack.';
+          if (todays.some(function (e) { return e.stillPendingInErp; })) {
+            desc += ' Dokumennya masih tampil Pending di daftar ERP, jadi status Pending'
+              + ' di sana bukan berarti belum di-GD.';
+          }
+        } else if (list.length) {
+          desc = 'Belum ada eksekusi GD yang tercatat untuk ' + formatDate(today)
+            + '. Eksekusi terakhir tercatat ' + formatDate(lastDate) + ' ('
+            + list.filter(function (e) { return e.executionDate === lastDate; }).length
+            + ' dokumen).';
         } else {
-          var last = executions[0];
-          html += '<section class="status none">'
-            + '<p class="label">Hari ini, ' + fmtDate(today) + '</p>'
-            + '<p class="big">Belum ada GD hari ini</p>'
-            + (last
-                ? '<p class="detail">GD terakhir: ' + fmtDate(last.executionDate) + ' — '
-                  + esc(last.destination) + ' (' + esc(last.gdNumber) + ').</p>'
-                : '<p class="detail">Belum ada eksekusi GD yang tercatat.</p>')
-            + '</section>';
+          desc = 'Belum ada eksekusi GD yang tercatat di dasbor ini.';
         }
 
-        // Daftar eksekusi
-        html += '<h2>Eksekusi GD</h2>';
-        if (executions.length === 0) {
-          html += '<div class="msg"><p>Belum ada eksekusi GD yang tercatat.</p></div>';
-        }
-        executions.forEach(function (e) {
-          var items = e.items || [];
-          html += '<article class="card">'
-            + '<div class="card-head"><p class="dest">' + esc(e.destination) + '</p>'
-            + '<span class="date">' + fmtDateShort(e.executionDate) + '</span></div>'
-            + '<p class="meta">GD <b>' + esc(e.gdNumber) + '</b>'
-            + (e.reference ? ' · Referensi <b>' + esc(e.reference) + '</b>' : '')
-            + (e.location ? ' · Lokasi <b>' + esc(e.location) + '</b>' : '')
-            + '</p>'
-            + (e.additionalInfo ? '<p class="meta">' + esc(e.additionalInfo) + '</p>' : '')
-            + (e.stillPendingInErp
-                ? '<span class="badge">Sudah di-GD · masih Pending di ERP</span>'
-                : '<span class="badge ok">Sudah di-GD</span>')
-            + '<div class="totals"><span>Request <b>' + num(e.totalRequestQty) + '</b> pack</span>'
-            + '<span>Deliver <b>' + num(e.totalDeliverQty) + '</b> pack</span></div>'
-            + '<table><thead><tr><th>Item</th><th>Stock</th><th>Request</th><th>Deliver</th></tr></thead><tbody>'
-            + items.map(function (it) {
-                var low = Number(it.stockQty) < Number(it.requestQty);
-                var dq = Number(it.deliverQty) || 0;
-                return '<tr><td class="item">' + esc(it.name) + '</td>'
-                  + '<td class="stock' + (low ? ' low' : '') + '">' + num(it.stockQty) + '</td>'
-                  + '<td>' + num(it.requestQty) + '</td>'
-                  + '<td class="deliver ' + (dq > 0 ? 'pos' : 'zero') + '">' + num(it.deliverQty) + '</td></tr>';
-              }).join('')
-            + '</tbody></table></article>';
+        var html = '<section aria-labelledby="status-eksekusi">'
+          + '<div class="card status-card">'
+          + '<p class="small dim">Laporan eksekusi GD · hari ini ' + formatDate(today) + '</p>'
+          + '<div class="status-head"><span class="dot ' + (done ? 'done' : 'none')
+          + '" aria-hidden="true"></span>'
+          + '<h2 class="status-title" id="status-eksekusi">'
+          + (done ? 'Sudah di-GD hari ini' : 'Belum di-GD hari ini') + '</h2></div>'
+          + '<p class="status-desc">' + esc(desc) + '</p>'
+          + '<button type="button" class="btn-accent" id="toggle-form" aria-expanded="false">'
+          + 'Catat eksekusi GD</button>'
+          + '<div id="form-slot"></div>'
+          + '</div>';
+
+        var byDate = [];
+        list.forEach(function (e) {
+          var g = byDate.filter(function (x) { return x.date === e.executionDate; })[0];
+          if (!g) { g = { date: e.executionDate, items: [] }; byDate.push(g); }
+          g.items.push(e);
         });
+        byDate.forEach(function (g) {
+          var gDel = g.items.reduce(function (s, e) { return s + execTotals(e).del; }, 0);
+          var gReq = g.items.reduce(function (s, e) { return s + execTotals(e).req; }, 0);
+          html += '<div class="exec-group"><div class="group-head">'
+            + '<h3>Eksekusi ' + formatDate(g.date)
+            + (g.date === today ? '<span class="pill">hari ini</span>' : '') + '</h3>'
+            + '<p class="small dim tnum">' + g.items.length + ' dokumen · deliver '
+            + num(gDel) + ' dari request ' + num(gReq) + ' pack</p></div>'
+            + '<ul class="rows">'
+            + g.items.map(function (e) {
+                var t = execTotals(e), z = zeroedCount(e);
+                return '<li class="card row-card"><button type="button" class="row-btn"'
+                  + ' data-exec="' + esc(e.gdNumber) + '" aria-haspopup="dialog"'
+                  + ' aria-label="' + esc(e.gdNumber + ', ' + e.destination + ', deliver '
+                    + t.del + ' dari request ' + t.req + ' pack. Lihat detail item') + '">'
+                  + '<span class="row-top"><span class="row-id gd mono">' + esc(e.gdNumber) + '</span>'
+                  + '<span class="row-qty">deliver ' + num(t.del) + ' / request ' + num(t.req)
+                  + ' pack</span></span>'
+                  + '<span class="row-sub"><span class="row-name">' + esc(e.destination) + '</span>'
+                  + '<span aria-hidden="true">·</span><span class="mono">' + esc(e.reference) + '</span>'
+                  + (e.location ? '<span aria-hidden="true">·</span><span>Location '
+                      + esc(e.location) + '</span>' : '')
+                  + (z > 0 ? '<span aria-hidden="true">·</span><span>' + z
+                      + ' item deliver 0 (stock &lt; request)</span>' : '')
+                  + '<span class="row-status ok">'
+                  + (e.stillPendingInErp ? 'Sudah di-GD · masih Pending di ERP' : 'Tersimpan')
+                  + '</span><span class="chev" aria-hidden="true">▸</span></span>'
+                  + '</button></li>';
+              }).join('')
+            + '</ul></div>';
+        });
+        html += '</section>';
+        return html;
+      }
 
-        // Snapshot Pending
-        var snap = data.pendingSnapshot;
-        if (snap) {
+      // ---------- Hero snapshot Pending ----------
+      function renderHero() {
+        var snap = DATA.pendingSnapshot;
+        var docs = documents();
+        var head = '<div class="hero-top"><div class="grow">'
+          + '<p class="hero-label">Snapshot Pending · Goods Delivery RTF · PT Oseng Endok Indonesia</p>';
+        var logo = '<img class="hero-logo" src="assets/logo.webp" alt="Logo Oseng Endok"'
+          + ' onerror="this.style.display=\'none\'" />';
+        if (snap && Number(snap.total) > 0) {
           var perDate = (snap.perDate || []).slice().sort(function (a, b) {
             return a.date < b.date ? -1 : 1;
           });
-          var max = perDate.reduce(function (m, r) { return Math.max(m, Number(r.count) || 0); }, 0);
-          html += '<h2>Snapshot Pending RTF di ERP</h2>'
-            + '<div class="card">'
-            + '<p class="pending-total">Total <b>' + num(snap.total) + '</b> dokumen Pending'
-            + ' · dicek ' + fmtDate(snap.checkedDate) + '</p>'
-            + '<table><thead><tr><th>Tanggal dokumen</th><th class="bar-cell"></th><th>Dokumen</th></tr></thead><tbody>'
-            + perDate.map(function (r) {
-                var pct = max > 0 ? Math.round((Number(r.count) || 0) / max * 100) : 0;
-                return '<tr><td>' + fmtDateShort(r.date) + '</td>'
-                  + '<td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width:' + pct + '%"></div></div></td>'
-                  + '<td>' + num(r.count) + '</td></tr>';
-              }).join('')
-            + '</tbody></table></div>';
+          var range = perDate.length
+            ? ' · dokumen ' + formatDateShort(perDate[0].date) + ' – '
+              + formatDate(perDate[perDate.length - 1].date)
+            : '';
+          var pendingExecs = executions().filter(function (e) {
+            return e.executionDate === snap.checkedDate && e.stillPendingInErp;
+          });
+          var note = pendingExecs.length
+            ? ' ' + countWord(pendingExecs.length) + ' dokumen '
+              + formatDateShort(snap.checkedDate) + ' sudah di-GD ('
+              + shortGdList(pendingExecs.map(function (e) { return e.gdNumber; }))
+              + ') tetapi masih tampil Pending di daftar ERP.'
+            : '';
+          return '<section class="hero">' + head
+            + '<div class="hero-big"><span class="hero-num">' + num(snap.total) + '</span>'
+            + '<span class="hero-unit">dokumen Pending</span></div>'
+            + '<p class="hero-desc">Filter Additional Information “rtf” + Pending'
+            + esc(range) + '.' + esc(note) + '</p>'
+            + '<p class="hero-checked">Dicek ulang dari ERP ESB · '
+            + formatDate(snap.checkedDate) + '</p>'
+            + '</div>' + logo + '</div></section>';
         }
-
-        html += '<footer>Angka stock berwarna merah berarti stock lebih sedikit dari request qty, '
-          + 'sehingga deliver qty-nya 0.</footer>';
-
-        app.innerHTML = html;
+        var branches = {};
+        docs.forEach(function (d) { branches[d.branch] = true; });
+        var dates = docs.map(function (d) { return d.date; }).sort();
+        var totalQty = docs.reduce(function (s, d) { return s + docTotalQty(d); }, 0);
+        return '<section class="hero">' + head
+          + '<div class="hero-big"><span class="hero-num">' + num(docs.length) + '</span>'
+          + '<span class="hero-unit">dokumen Pending</span></div>'
+          + '<p class="hero-desc">Asal CENTRAL KITCHEN &amp; DC ke '
+          + Object.keys(branches).length + ' cabang'
+          + (dates.length ? ' · ' + formatDateShort(dates[0]) + ' – '
+              + formatDate(dates[dates.length - 1]) : '')
+          + ' · GD Number belum terisi · total ' + num(totalQty) + ' pack</p>'
+          + (DATA.documentsCheckedDate
+              ? '<p class="hero-checked">Dicek dari ERP ESB · '
+                + formatDate(DATA.documentsCheckedDate) + '</p>' : '')
+          + '</div>' + logo + '</div></section>';
       }
 
+      // ---------- Pending per tanggal (cek ulang) ----------
+      function renderPendingPerDate() {
+        var snap = DATA.pendingSnapshot;
+        if (!snap || !(Number(snap.total) > 0) || !(snap.perDate || []).length) return '';
+        var perDate = snap.perDate.slice().sort(function (a, b) {
+          return a.date < b.date ? -1 : 1;
+        });
+        var max = Math.max.apply(null, [1].concat(perDate.map(function (r) {
+          return Number(r.count) || 0;
+        })));
+        var pendingExecs = executions().filter(function (e) {
+          return e.executionDate === snap.checkedDate && e.stillPendingInErp;
+        });
+        var note = pendingExecs.length
+          ? ' ' + countWord(pendingExecs.length) + ' dokumen '
+            + formatDateShort(snap.checkedDate)
+            + ' sudah di-GD tetapi masih tampil Pending di daftar ERP.'
+          : '';
+        return '<section class="section" aria-labelledby="pending-per-tanggal">'
+          + '<h2 id="pending-per-tanggal">Pending per tanggal · cek ulang '
+          + formatDate(snap.checkedDate) + '</h2>'
+          + '<p class="section-desc">Total ' + num(snap.total)
+          + ' dokumen RTF Pending. Jumlah per tanggal dokumen di bawah ini hasil cek ulang'
+          + ' ERP; item per dokumen di luar snapshot lama belum dibaca, jadi tidak'
+          + ' ditampilkan.' + esc(note) + '</p>'
+          + '<ul class="bar-grid">'
+          + perDate.map(function (r) {
+              var isChecked = r.date === snap.checkedDate && pendingExecs.length > 0;
+              return '<li class="bar-row"><div class="bar-head">'
+                + '<span class="bar-name">' + formatDate(r.date)
+                + (isChecked
+                    ? '<span class="pill">sudah di-GD, masih Pending di ERP</span>' : '')
+                + '</span><span class="bar-val">' + num(r.count) + ' dokumen</span></div>'
+                + '<div class="bar-track"><div class="bar-fill'
+                + (isChecked ? ' emerald' : '')
+                + '" style="width:' + ((Number(r.count) || 0) / max * 100) + '%"></div></div></li>';
+            }).join('')
+          + '</ul></section>';
+      }
+
+      // ---------- Detail snapshot lama: total per item, rekap, dokumen ----------
+      function checkedShort() {
+        return DATA.documentsCheckedDate ? formatDateShort(DATA.documentsCheckedDate) : '';
+      }
+      function itemTotals() {
+        var map = {};
+        documents().forEach(function (doc) {
+          (doc.items || []).forEach(function (item) {
+            var row = map[item.name] || (map[item.name] =
+              { name: item.name, qty: 0, unit: item.unit || 'pack', docs: 0 });
+            row.qty += Number(item.qty) || 0;
+            row.docs += 1;
+          });
+        });
+        return Object.keys(map).map(function (k) { return map[k]; })
+          .sort(function (a, b) { return b.qty - a.qty; });
+      }
+      function renderItemTotals() {
+        var docs = documents();
+        if (!docs.length) return '';
+        return '<section class="section" aria-labelledby="total-item">'
+          + '<h2 id="total-item">Total per item · detail cek ' + checkedShort() + '</h2>'
+          + '<p class="section-desc">Dari ' + docs.length + ' dokumen yang itemnya terbaca'
+          + ' pada cek ' + formatDate(DATA.documentsCheckedDate)
+          + '. Item dokumen di luar snapshot itu belum dibaca pada cek ulang'
+          + (DATA.pendingSnapshot && DATA.pendingSnapshot.checkedDate
+              ? ' ' + formatDateShort(DATA.pendingSnapshot.checkedDate) : '') + '.</p>'
+          + '<ul class="item-grid">'
+          + itemTotals().map(function (item) {
+              return '<li class="card item-card"><div class="item-top">'
+                + '<span class="item-qty">' + num(item.qty) + '</span>'
+                + '<span class="small dim">' + esc(item.unit) + ' · di ' + item.docs
+                + ' dokumen</span></div>'
+                + '<p class="item-name">' + esc(item.name) + '</p></li>';
+            }).join('')
+          + '</ul></section>';
+      }
+
+      function recap(key) {
+        var map = {};
+        documents().forEach(function (doc) {
+          var row = map[doc[key]] || (map[doc[key]] = { key: doc[key], docs: 0, qty: 0 });
+          row.docs += 1;
+          row.qty += docTotalQty(doc);
+        });
+        return Object.keys(map).map(function (k) { return map[k]; });
+      }
+      function renderRecaps() {
+        if (!documents().length) return '';
+        var branchRows = recap('branch').sort(function (a, b) {
+          return b.docs - a.docs || String(a.key).localeCompare(String(b.key));
+        });
+        var dateRows = recap('date').sort(function (a, b) {
+          return String(a.key).localeCompare(String(b.key));
+        });
+        var maxB = Math.max.apply(null, [1].concat(branchRows.map(function (r) { return r.docs; })));
+        var maxD = Math.max.apply(null, [1].concat(dateRows.map(function (r) { return r.docs; })));
+        function rowHtml(r, kind, label, max, fillClass) {
+          var active = state[kind] === r.key;
+          return '<li><button type="button" class="bar-row' + (active ? ' active' : '') + '"'
+            + ' data-filter-' + kind + '="' + esc(r.key) + '" aria-pressed="' + active + '">'
+            + '<span class="bar-head"><span class="bar-name">' + esc(label) + '</span>'
+            + '<span class="bar-val">' + r.docs + ' dokumen · ' + num(r.qty) + ' pack</span></span>'
+            + '<span class="bar-track" style="display:block"><span class="bar-fill ' + fillClass
+            + '" style="display:block;width:' + (r.docs / max * 100) + '%"></span></span>'
+            + '</button></li>';
+        }
+        return '<div class="recap-grid">'
+          + '<section aria-labelledby="rekap-cabang"><h2 id="rekap-cabang">Rekap per cabang'
+          + ' · detail cek ' + checkedShort() + '</h2>'
+          + '<p class="section-desc">Ketuk cabang untuk menyaring tabel.</p>'
+          + '<ul class="recap-list" id="recap-branch">'
+          + branchRows.map(function (r) { return rowHtml(r, 'branch', r.key, maxB, ''); }).join('')
+          + '</ul></section>'
+          + '<section aria-labelledby="rekap-tanggal"><h2 id="rekap-tanggal">Rekap per tanggal'
+          + ' · detail cek ' + checkedShort() + '</h2>'
+          + '<p class="section-desc">Ketuk tanggal untuk menyaring tabel.</p>'
+          + '<ul class="recap-list" id="recap-date">'
+          + dateRows.map(function (r) {
+              return rowHtml(r, 'date', formatDate(r.key), maxD, 'oseng');
+            }).join('')
+          + '</ul></section></div>';
+      }
+
+      function filteredDocs() {
+        var q = state.search.trim().toLowerCase();
+        return documents().filter(function (doc) {
+          return (state.branch === 'semua' || doc.branch === state.branch)
+            && (state.date === 'semua' || doc.date === state.date)
+            && (q === '' || String(doc.reference).toLowerCase().indexOf(q) >= 0
+              || String(doc.branch).toLowerCase().indexOf(q) >= 0
+              || (doc.items || []).some(function (i) {
+                  return String(i.name).toLowerCase().indexOf(q) >= 0;
+                }));
+        });
+      }
+      function renderDocsSection() {
+        var docs = documents();
+        if (!docs.length) return '';
+        var branches = [], dates = [];
+        docs.forEach(function (d) {
+          if (branches.indexOf(d.branch) < 0) branches.push(d.branch);
+          if (dates.indexOf(d.date) < 0) dates.push(d.date);
+        });
+        branches.sort(); dates.sort();
+        return '<section class="docs-section" aria-labelledby="daftar-dokumen">'
+          + '<div class="docs-head"><h2 id="daftar-dokumen">Dokumen &amp; itemnya'
+          + ' · detail cek ' + checkedShort() + '</h2>'
+          + '<button type="button" class="btn-plain" id="download-csv">Unduh CSV</button></div>'
+          + '<div class="filters">'
+          + '<div class="field"><label for="filter-branch">Cabang</label>'
+          + '<select id="filter-branch"><option value="semua">Semua cabang</option>'
+          + branches.map(function (b) {
+              return '<option value="' + esc(b) + '">' + esc(b) + '</option>';
+            }).join('') + '</select></div>'
+          + '<div class="field"><label for="filter-date">Tanggal</label>'
+          + '<select id="filter-date"><option value="semua">Semua tanggal</option>'
+          + dates.map(function (d) {
+              return '<option value="' + esc(d) + '">' + formatDate(d) + '</option>';
+            }).join('') + '</select></div>'
+          + '<div class="field"><label for="filter-search">Cari</label>'
+          + '<input type="search" id="filter-search" placeholder="Referensi, cabang, atau item" />'
+          + '</div></div>'
+          + '<p class="doc-status" id="doc-status" role="status"></p>'
+          + '<div id="doc-list"></div></section>';
+      }
+      function renderDocList() {
+        var docs = documents();
+        var filtered = filteredDocs();
+        var filteredQty = filtered.reduce(function (s, d) { return s + docTotalQty(d); }, 0);
+        var isFiltered = state.branch !== 'semua' || state.date !== 'semua'
+          || state.search.trim() !== '';
+        var statusEl = document.getElementById('doc-status');
+        if (statusEl) {
+          statusEl.innerHTML = 'Menampilkan ' + filtered.length + ' dari ' + docs.length
+            + ' dokumen · ' + num(filteredQty) + ' pack'
+            + (isFiltered ? ' · <button type="button" class="link-btn" id="reset-filter">'
+                + 'Reset filter</button>' : '');
+          var reset = document.getElementById('reset-filter');
+          if (reset) reset.addEventListener('click', function () {
+            state = { branch: 'semua', date: 'semua', search: '' };
+            syncFilterControls();
+            updateDocs();
+          });
+        }
+        var listEl = document.getElementById('doc-list');
+        if (!listEl) return;
+        if (!filtered.length) {
+          listEl.innerHTML = '<p class="card empty">Tidak ada dokumen yang cocok dengan'
+            + ' filter ini.</p>';
+          return;
+        }
+        listEl.innerHTML = '<ul class="rows">' + filtered.map(function (doc) {
+          var total = docTotalQty(doc);
+          return '<li class="card row-card"><button type="button" class="row-btn"'
+            + ' data-doc="' + esc(doc.reference) + '" aria-haspopup="dialog"'
+            + ' aria-label="' + esc(doc.reference + ', ' + doc.branch + ', '
+              + formatDate(doc.date) + ', ' + total + ' pack. Lihat detail item') + '">'
+            + '<span class="row-top"><span class="row-id mono">' + esc(doc.reference) + '</span>'
+            + '<span class="row-qty">' + num(total) + ' pack</span></span>'
+            + '<span class="row-sub"><span class="row-name">' + esc(doc.branch) + '</span>'
+            + '<span aria-hidden="true">·</span><span>' + formatDate(doc.date) + '</span>'
+            + '<span aria-hidden="true">·</span><span>' + (doc.items || []).length + ' item</span>'
+            + '<span class="row-status pending">' + esc(doc.status || 'Pending') + '</span>'
+            + '<span class="chev" aria-hidden="true">▸</span></span>'
+            + '</button></li>';
+        }).join('') + '</ul>';
+      }
+      function syncFilterControls() {
+        var b = document.getElementById('filter-branch');
+        var d = document.getElementById('filter-date');
+        var s = document.getElementById('filter-search');
+        if (b) b.value = state.branch;
+        if (d) d.value = state.date;
+        if (s && s.value !== state.search) s.value = state.search;
+      }
+      function updateDocs() {
+        // Segarkan tanda aktif pada rekap tanpa menggambar ulang seluruh halaman.
+        document.querySelectorAll('[data-filter-branch]').forEach(function (btn) {
+          var active = state.branch === btn.getAttribute('data-filter-branch');
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-pressed', String(active));
+        });
+        document.querySelectorAll('[data-filter-date]').forEach(function (btn) {
+          var active = state.date === btn.getAttribute('data-filter-date');
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-pressed', String(active));
+        });
+        var csvBtn = document.getElementById('download-csv');
+        if (csvBtn) csvBtn.disabled = filteredDocs().length === 0;
+        renderDocList();
+      }
+
+      function downloadCsv() {
+        var lines = ['Referensi,Tanggal,Cabang,Asal,Status,Item,Qty,Satuan'];
+        filteredDocs().forEach(function (doc) {
+          (doc.items || []).forEach(function (item) {
+            lines.push([doc.reference, doc.date, doc.branch, doc.origin || '',
+              doc.status || 'Pending', item.name, item.qty, item.unit || 'pack']
+              .map(function (v) { return '"' + String(v).replace(/"/g, '""') + '"'; })
+              .join(','));
+          });
+        });
+        var blob = new Blob(['\uFEFF' + lines.join('\n')],
+          { type: 'text/csv;charset=utf-8' });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = 'laporan-gd-rtf-pending.csv';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+      }
+
+      // ---------- Pop-up detail ----------
+      var overlay = document.getElementById('modal-overlay');
+      var lastFocus = null;
+      function openModal(title, metaHtml, bodyHtml) {
+        lastFocus = document.activeElement;
+        document.getElementById('modal-title').textContent = title;
+        document.getElementById('modal-meta').innerHTML = metaHtml;
+        document.getElementById('modal-body').innerHTML = bodyHtml;
+        overlay.hidden = false;
+        document.body.style.overflow = 'hidden';
+        document.getElementById('modal-close').focus();
+      }
+      function closeModal() {
+        overlay.hidden = true;
+        document.body.style.overflow = '';
+        if (lastFocus && lastFocus.focus) lastFocus.focus();
+      }
+      document.getElementById('modal-close').addEventListener('click', closeModal);
+      overlay.addEventListener('click', function (ev) {
+        if (ev.target === overlay) closeModal();
+      });
+      document.addEventListener('keydown', function (ev) {
+        if (ev.key === 'Escape' && !overlay.hidden) closeModal();
+      });
+
+      function showExecutionDetail(e) {
+        var t = execTotals(e);
+        var meta = '<p class="modal-meta"><span class="mono">' + esc(e.gdNumber) + '</span>'
+          + ' · <span class="mono">' + esc(e.reference) + '</span>'
+          + (e.location ? ' · Location ' + esc(e.location) : '')
+          + ' · ' + formatDate(e.executionDate) + '</p>'
+          + (e.additionalInfo
+              ? '<p class="modal-meta">Additional Information: “' + esc(e.additionalInfo) + '”</p>'
+              : '')
+          + (e.note ? '<p class="modal-meta">' + esc(e.note) + '</p>' : '')
+          + '<p class="modal-badge"><span class="pill">'
+          + (e.stillPendingInErp ? 'Sudah di-GD · masih Pending di ERP' : 'Tersimpan')
+          + '</span></p>';
+        var body = '<table><thead><tr><th scope="col">Item</th>'
+          + '<th scope="col" class="num">Stock</th><th scope="col" class="num">Request</th>'
+          + '<th scope="col" class="num">Deliver</th></tr></thead><tbody>'
+          + (e.items || []).map(function (item) {
+              var zeroed = Number(item.deliverQty) === 0 && Number(item.requestQty) > 0;
+              return '<tr><td class="item-name-cell">' + esc(item.name) + '</td>'
+                + '<td class="num">' + (item.stockQty == null ? '—'
+                    : stockFmt.format(Number(item.stockQty))) + '</td>'
+                + '<td class="num">' + num(item.requestQty) + '</td>'
+                + '<td class="num big-num' + (zeroed ? ' zeroed' : '') + '">'
+                + num(item.deliverQty) + '</td></tr>';
+            }).join('')
+          + '<tr class="total"><td>Total</td><td class="num"></td>'
+          + '<td class="num">' + num(t.req) + '</td>'
+          + '<td class="num big-num">' + num(t.del) + '</td></tr>'
+          + '</tbody></table>';
+        openModal(e.destination, meta, body);
+      }
+      function showDocumentDetail(doc) {
+        var total = docTotalQty(doc);
+        var meta = '<p class="modal-meta"><span class="mono">' + esc(doc.reference) + '</span>'
+          + ' · ' + formatDate(doc.date) + '</p>'
+          + '<p class="modal-meta">Asal ' + esc(doc.origin || 'CENTRAL KITCHEN & DC')
+          + ' · tujuan ' + esc(doc.branch) + '</p>'
+          + '<p class="modal-badge"><span class="pill" style="background:rgba(199,74,29,.14);'
+          + 'color:var(--oseng)">' + esc(doc.status || 'Pending') + '</span></p>';
+        var body = '<table><thead><tr><th scope="col">Item</th>'
+          + '<th scope="col" class="num">Qty</th><th scope="col">Satuan</th></tr></thead><tbody>'
+          + (doc.items || []).map(function (item) {
+              return '<tr><td class="item-name-cell">' + esc(item.name) + '</td>'
+                + '<td class="num big-num">' + num(item.qty) + '</td>'
+                + '<td>' + esc(item.unit || 'pack') + '</td></tr>';
+            }).join('')
+          + '<tr class="total"><td>Total</td><td class="num big-num">' + num(total) + '</td>'
+          + '<td>pack</td></tr></tbody></table>';
+        openModal(doc.branch, meta, body);
+      }
+
+      // ---------- Formulir catat eksekusi ----------
+      // Halaman statis tidak bisa menyimpan ke server: formulir ini membuat
+      // file data.json baru (data lama + eksekusi yang dicatat) untuk diunduh
+      // lalu diunggah menggantikan data.json di GitHub.
+      function formHtml() {
+        var today = todayJakarta();
+        return '<form class="exec-form" id="exec-form">'
+          + '<div class="form-grid">'
+          + '<div class="field"><label for="f-date">Tanggal eksekusi</label>'
+          + '<input type="date" id="f-date" value="' + today + '" /></div>'
+          + '<div class="field"><label for="f-reference">Reference</label>'
+          + '<input type="text" id="f-reference" placeholder="TF202612290001" /></div>'
+          + '<div class="field"><label for="f-destination">Destination</label>'
+          + '<input type="text" id="f-destination" placeholder="009 OEI KALIMALANG" /></div>'
+          + '<div class="field"><label for="f-gd">GD Number</label>'
+          + '<input type="text" id="f-gd" placeholder="GD202612290001" /></div>'
+          + '</div>'
+          + '<label class="check-row"><input type="checkbox" id="f-pending" checked />'
+          + 'Dokumennya masih tampil Pending di daftar ERP</label>'
+          + '<p class="small" style="margin-top:16px;font-weight:500">Item '
+          + '(kosongkan baris yang tidak ada)</p>'
+          + '<div class="form-items" id="form-items">'
+          + PRESET_ITEMS.map(function (name, idx) { return formItemHtml(name, idx); }).join('')
+          + '</div>'
+          + '<button type="button" class="link-btn" id="add-item-row" style="margin-top:8px">'
+          + '+ Tambah baris item</button>'
+          + '<p class="form-error" id="form-error" role="alert" hidden></p>'
+          + '<p class="form-note">Simpan akan mengunduh file <b>data.json</b> baru berisi data'
+          + ' saat ini ditambah eksekusi ini. Unggah file itu menggantikan data.json di repo'
+          + ' GitHub agar orang lain melihatnya; di halaman ini catatannya langsung tampil.</p>'
+          + '<button type="submit" class="btn-accent">Simpan &amp; unduh data.json baru</button>'
+          + '</form>';
+      }
+      function formItemHtml(name, idx) {
+        return '<div class="form-item"><div class="field">'
+          + '<label class="sr-only" for="fi-name-' + idx + '">Nama item ' + (idx + 1) + '</label>'
+          + '<input type="text" id="fi-name-' + idx + '" data-item-name value="'
+          + esc(name) + '" /></div>'
+          + '<div class="qty-grid">'
+          + ['stock|Stock', 'request|Request', 'deliver|Deliver'].map(function (pair) {
+              var p = pair.split('|');
+              return '<div class="field"><label for="fi-' + p[0] + '-' + idx + '">' + p[1]
+                + '<span class="sr-only"> qty ' + esc(name || 'item ' + (idx + 1)) + '</span></label>'
+                + '<input type="number" inputmode="decimal" min="0" step="'
+                + (p[0] === 'stock' ? 'any' : '1') + '" id="fi-' + p[0] + '-' + idx
+                + '" data-item-' + p[0] + ' /></div>';
+            }).join('')
+          + '</div></div>';
+      }
+      function wireForm() {
+        var toggle = document.getElementById('toggle-form');
+        var slot = document.getElementById('form-slot');
+        if (!toggle || !slot) return;
+        toggle.addEventListener('click', function () {
+          var open = slot.innerHTML !== '';
+          if (open) {
+            slot.innerHTML = '';
+            toggle.textContent = 'Catat eksekusi GD';
+            toggle.setAttribute('aria-expanded', 'false');
+          } else {
+            slot.innerHTML = formHtml();
+            toggle.textContent = 'Tutup formulir';
+            toggle.setAttribute('aria-expanded', 'true');
+            wireFormInner();
+          }
+        });
+      }
+      function wireFormInner() {
+        var addBtn = document.getElementById('add-item-row');
+        addBtn.addEventListener('click', function () {
+          var wrap = document.getElementById('form-items');
+          var idx = wrap.children.length;
+          var div = document.createElement('div');
+          div.innerHTML = formItemHtml('', idx);
+          wrap.appendChild(div.firstChild);
+        });
+        document.getElementById('exec-form').addEventListener('submit', function (ev) {
+          ev.preventDefault();
+          submitForm();
+        });
+      }
+      function submitForm() {
+        var errEl = document.getElementById('form-error');
+        function fail(msg) { errEl.textContent = msg; errEl.hidden = false; }
+        var date = document.getElementById('f-date').value;
+        var reference = document.getElementById('f-reference').value.trim();
+        var destination = document.getElementById('f-destination').value.trim();
+        var gdNumber = document.getElementById('f-gd').value.trim();
+        if (!date) return fail('Tanggal eksekusi wajib diisi.');
+        if (!reference) return fail('Reference wajib diisi, mis. TF202612290001.');
+        if (!destination) return fail('Destination wajib diisi, mis. 009 OEI KALIMALANG.');
+        if (!gdNumber) return fail('GD Number wajib diisi, mis. GD202612290001.');
+        var rows = document.querySelectorAll('#form-items .form-item');
+        var items = [];
+        for (var i = 0; i < rows.length; i++) {
+          var name = rows[i].querySelector('[data-item-name]').value.trim();
+          var stock = rows[i].querySelector('[data-item-stock]').value.trim();
+          var req = rows[i].querySelector('[data-item-request]').value.trim();
+          var del = rows[i].querySelector('[data-item-deliver]').value.trim();
+          if (!name || (req === '' && del === '')) continue;
+          var stockQty = stock === '' ? null : Number(stock.replace(',', '.'));
+          if (stockQty !== null && (!isFinite(stockQty) || stockQty < 0)) {
+            return fail('Stock ' + name + ' tidak valid.');
+          }
+          var reqQty = Number(req || 0), delQty = Number(del || 0);
+          if (!Number.isInteger(reqQty) || reqQty < 0) {
+            return fail('Request qty ' + name + ' harus bilangan bulat ≥ 0.');
+          }
+          if (!Number.isInteger(delQty) || delQty < 0) {
+            return fail('Deliver qty ' + name + ' harus bilangan bulat ≥ 0.');
+          }
+          items.push({ name: name, stockQty: stockQty, requestQty: reqQty, deliverQty: delQty });
+        }
+        if (!items.length) return fail('Isi request/deliver qty minimal satu item.');
+        errEl.hidden = true;
+
+        var entry = {
+          executionDate: date,
+          reference: reference,
+          destination: destination,
+          gdNumber: gdNumber,
+          location: 'RTF',
+          additionalInfo: 'GD kedatangan ' + destination + ' tanggal '
+            + date.split('-').reverse().join('-'),
+          stillPendingInErp: document.getElementById('f-pending').checked,
+          totalRequestQty: items.reduce(function (s, i) { return s + i.requestQty; }, 0),
+          totalDeliverQty: items.reduce(function (s, i) { return s + i.deliverQty; }, 0),
+          items: items
+        };
+        DATA.executions = (DATA.executions || []).concat([entry]);
+        DATA.updatedAt = todayJakarta();
+
+        var blob = new Blob([JSON.stringify(DATA, null, 2) + '\n'],
+          { type: 'application/json;charset=utf-8' });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = 'data.json';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+
+        render();
+        var note = document.createElement('p');
+        note.className = 'form-note';
+        note.setAttribute('role', 'status');
+        note.innerHTML = 'Catatan ' + esc(gdNumber) + ' tampil di halaman ini dan file'
+          + ' <b>data.json</b> baru sudah terunduh. Unggah file itu menggantikan data.json'
+          + ' di repo GitHub supaya tersimpan untuk semua yang membuka tautannya.';
+        var card = document.querySelector('.status-card');
+        if (card) card.appendChild(note);
+      }
+
+      // ---------- Render utama ----------
+      function render() {
+        app.innerHTML = renderExecutions() + renderHero() + renderPendingPerDate()
+          + renderItemTotals() + renderRecaps() + renderDocsSection();
+        wireForm();
+        var branchSel = document.getElementById('filter-branch');
+        var dateSel = document.getElementById('filter-date');
+        var searchInput = document.getElementById('filter-search');
+        if (branchSel) branchSel.addEventListener('change', function () {
+          state.branch = branchSel.value; updateDocs();
+        });
+        if (dateSel) dateSel.addEventListener('change', function () {
+          state.date = dateSel.value; updateDocs();
+        });
+        if (searchInput) searchInput.addEventListener('input', function () {
+          state.search = searchInput.value; updateDocs();
+        });
+        var csvBtn = document.getElementById('download-csv');
+        if (csvBtn) csvBtn.addEventListener('click', downloadCsv);
+        syncFilterControls();
+        updateDocs();
+      }
+
+      app.addEventListener('click', function (ev) {
+        var execBtn = ev.target.closest('[data-exec]');
+        if (execBtn) {
+          var e = executions().filter(function (x) {
+            return x.gdNumber === execBtn.getAttribute('data-exec');
+          })[0];
+          if (e) showExecutionDetail(e);
+          return;
+        }
+        var docBtn = ev.target.closest('[data-doc]');
+        if (docBtn) {
+          var doc = documents().filter(function (x) {
+            return x.reference === docBtn.getAttribute('data-doc');
+          })[0];
+          if (doc) showDocumentDetail(doc);
+          return;
+        }
+        var branchBtn = ev.target.closest('[data-filter-branch]');
+        if (branchBtn) {
+          var b = branchBtn.getAttribute('data-filter-branch');
+          state.branch = state.branch === b ? 'semua' : b;
+          syncFilterControls();
+          updateDocs();
+          return;
+        }
+        var dateBtn = ev.target.closest('[data-filter-date]');
+        if (dateBtn) {
+          var d = dateBtn.getAttribute('data-filter-date');
+          state.date = state.date === d ? 'semua' : d;
+          syncFilterControls();
+          updateDocs();
+        }
+      });
+
       function showError() {
-        updatedEl.textContent = 'Data belum termuat.';
-        app.innerHTML = '<div class="msg error">'
+        app.innerHTML = '<div class="card msg-card">'
           + '<p><strong>Data gagal dimuat.</strong></p>'
-          + '<p class="hint">File <b>data.json</b> tidak ditemukan atau isinya tidak terbaca. '
-          + 'Pastikan data.json berada di folder yang sama dengan halaman ini, lalu coba lagi.</p>'
-          + '<button type="button" id="retry">Coba lagi</button></div>';
+          + '<p class="small dim" style="margin-top:6px">File <b>data.json</b> tidak'
+          + ' ditemukan atau isinya tidak terbaca. Pastikan data.json berada di folder yang'
+          + ' sama dengan halaman ini, lalu coba lagi.</p>'
+          + '<button type="button" class="btn-accent" id="retry">Coba lagi</button></div>';
         document.getElementById('retry').addEventListener('click', load);
       }
 
       function load() {
-        app.innerHTML = '<div class="msg"><p>Memuat data GD…</p></div>';
         // Data dibaca dari data.json di folder yang sama (GitHub Pages):
         // update berikutnya cukup mengganti file data.json.
         fetch('data.json', { cache: 'no-store' })
@@ -300,12 +1066,12 @@
             // Cadangan hanya untuk pratinjau di Muse, yang menyajikan
             // salinan data di assets/. Di GitHub Pages data.json di atas
             // yang dipakai.
-            return fetch('data:application/json;base64,eyJleGVjdXRpb25zIjpbeyJhZGRpdGlvbmFsSW5mbyI6IkdEIGtlZGF0YW5nYW4gMDA5IE9FSSBLQUxJTUFMQU5HIHRhbmdnYWwgMjgtMTItMjAyNiIsImRlc3RpbmF0aW9uIjoiMDA5IE9FSSBLQUxJTUFMQU5HIiwiZXhlY3V0aW9uRGF0ZSI6IjIwMjYtMTItMjgiLCJnZE51bWJlciI6IkdEMjAyNjEyMjgwMDQwIiwiaXRlbXMiOlt7ImRlbGl2ZXJRdHkiOjAsIm5hbWUiOiIwMDIgLSBCVU1CVSBHVUxUSUsgUGFjayAoMjYwIEdyKSIsInJlcXVlc3RRdHkiOjcsInN0b2NrUXR5IjoyLjQ2MTV9LHsiZGVsaXZlclF0eSI6MCwibmFtZSI6IjAwMiAtIERBR0lORyBHVUxUSUsgUENLICgzMDAgR1IpIiwicmVxdWVzdFF0eSI6Nywic3RvY2tRdHkiOjF9LHsiZGVsaXZlclF0eSI6MCwibmFtZSI6IjAwMiAtIEtBTERVIEdVTFRJSyBQYWNrICg2NTAgZ3IpIiwicmVxdWVzdFF0eSI6Nywic3RvY2tRdHkiOjB9LHsiZGVsaXZlclF0eSI6MjAsIm5hbWUiOiIwMDIgLSBPU0VORyBJR0EgTUVSQ09OIFBDSyAoNjAwIEdSKSIsInJlcXVlc3RRdHkiOjIwLCJzdG9ja1F0eSI6NDcuOH0seyJkZWxpdmVyUXR5IjoxMCwibmFtZSI6IjAwMiAtIE9TRU5HIFRVTkpBTkcgR09OR1NPIFBDSyAoNTQwIEdSKSIsInJlcXVlc3RRdHkiOjEwLCJzdG9ja1F0eSI6ODkyfV0sImxvY2F0aW9uIjoiUlRGIiwicmVmZXJlbmNlIjoiVEYyMDI2MTIyODAwMTAiLCJzdGlsbFBlbmRpbmdJbkVycCI6dHJ1ZSwidG90YWxEZWxpdmVyUXR5IjozMCwidG90YWxSZXF1ZXN0UXR5Ijo1MX0seyJhZGRpdGlvbmFsSW5mbyI6IkdEIGtlZGF0YW5nYW4gMDA3IE9FSSBQRUtBWU9OIEJFS0FTSSB0YW5nZ2FsIDI4LTEyLTIwMjYiLCJkZXN0aW5hdGlvbiI6IjAwNyBPRUkgUEVLQVlPTiBCRUtBU0kiLCJleGVjdXRpb25EYXRlIjoiMjAyNi0xMi0yOCIsImdkTnVtYmVyIjoiR0QyMDI2MTIyODAwNDEiLCJpdGVtcyI6W3siZGVsaXZlclF0eSI6MiwibmFtZSI6IjAwMiAtIEJVTUJVIEdVTFRJSyBQYWNrICgyNjAgR3IpIiwicmVxdWVzdFF0eSI6Miwic3RvY2tRdHkiOjIuNDYxNX0seyJkZWxpdmVyUXR5IjowLCJuYW1lIjoiMDAyIC0gREFHSU5HIEdVTFRJSyBQQ0sgKDMwMCBHUikiLCJyZXF1ZXN0UXR5IjoyLCJzdG9ja1F0eSI6MX0seyJkZWxpdmVyUXR5IjowLCJuYW1lIjoiMDAyIC0gS0FMRFUgR1VMVElLIFBhY2sgKDY1MCBncikiLCJyZXF1ZXN0UXR5IjoyLCJzdG9ja1F0eSI6MH0seyJkZWxpdmVyUXR5IjoyNSwibmFtZSI6IjAwMiAtIE9TRU5HIElHQSBNRVJDT04gUENLICg2MDAgR1IpIiwicmVxdWVzdFF0eSI6MjUsInN0b2NrUXR5IjoyNy44fV0sImxvY2F0aW9uIjoiUlRGIiwicmVmZXJlbmNlIjoiVEYyMDI2MTIyODAwMTEiLCJzdGlsbFBlbmRpbmdJbkVycCI6dHJ1ZSwidG90YWxEZWxpdmVyUXR5IjoyNywidG90YWxSZXF1ZXN0UXR5IjozMX0seyJhZGRpdGlvbmFsSW5mbyI6IkdEIGtlZGF0YW5nYW4gMDAxIE9FSSBLQVJBTkcgVEVOR0FIIHRhbmdnYWwgMjgtMTItMjAyNiIsImRlc3RpbmF0aW9uIjoiMDAxIE9FSSBLQVJBTkcgVEVOR0FIIiwiZXhlY3V0aW9uRGF0ZSI6IjIwMjYtMTItMjgiLCJnZE51bWJlciI6IkdEMjAyNjEyMjgwMDQyIiwiaXRlbXMiOlt7ImRlbGl2ZXJRdHkiOjAsIm5hbWUiOiIwMDIgLSBCVU1CVSBHVUxUSUsgUGFjayAoMjYwIEdyKSIsInJlcXVlc3RRdHkiOjE1LCJzdG9ja1F0eSI6MC40NjE1fSx7ImRlbGl2ZXJRdHkiOjAsIm5hbWUiOiIwMDIgLSBEQUdJTkcgR1VMVElLIFBDSyAoMzAwIEdSKSIsInJlcXVlc3RRdHkiOjE1LCJzdG9ja1F0eSI6MX0seyJkZWxpdmVyUXR5IjowLCJuYW1lIjoiMDAyIC0gS0FMRFUgR1VMVElLIFBhY2sgKDY1MCBncikiLCJyZXF1ZXN0UXR5IjoxNSwic3RvY2tRdHkiOjB9LHsiZGVsaXZlclF0eSI6MCwibmFtZSI6IjAwMiAtIE9TRU5HIElHQSBNRVJDT04gUENLICg2MDAgR1IpIiwicmVxdWVzdFF0eSI6MjAsInN0b2NrUXR5IjoyLjh9LHsiZGVsaXZlclF0eSI6NSwibmFtZSI6IjAwMiAtIE9TRU5HIFRVTkpBTkcgR09OR1NPIFBDSyAoNTQwIEdSKSIsInJlcXVlc3RRdHkiOjUsInN0b2NrUXR5Ijo4ODJ9XSwibG9jYXRpb24iOiJSVEYiLCJyZWZlcmVuY2UiOiJURjIwMjYxMjI4MDAxMiIsInN0aWxsUGVuZGluZ0luRXJwIjp0cnVlLCJ0b3RhbERlbGl2ZXJRdHkiOjUsInRvdGFsUmVxdWVzdFF0eSI6NzB9XSwicGVuZGluZ1NuYXBzaG90Ijp7ImNoZWNrZWREYXRlIjoiMjAyNi0xMi0yOCIsInBlckRhdGUiOlt7ImNvdW50Ijo0LCJkYXRlIjoiMjAyNi0xMi0wMSJ9LHsiY291bnQiOjIsImRhdGUiOiIyMDI2LTEyLTAyIn0seyJjb3VudCI6MywiZGF0ZSI6IjIwMjYtMTItMDMifSx7ImNvdW50IjoxLCJkYXRlIjoiMjAyNi0xMi0wNCJ9LHsiY291bnQiOjEsImRhdGUiOiIyMDI2LTEyLTA1In0seyJjb3VudCI6MywiZGF0ZSI6IjIwMjYtMTItMDgifSx7ImNvdW50Ijo2LCJkYXRlIjoiMjAyNi0xMi0xMCJ9LHsiY291bnQiOjMsImRhdGUiOiIyMDI2LTEyLTEyIn0seyJjb3VudCI6NiwiZGF0ZSI6IjIwMjYtMTItMTUifSx7ImNvdW50IjozLCJkYXRlIjoiMjAyNi0xMi0xNyJ9LHsiY291bnQiOjYsImRhdGUiOiIyMDI2LTEyLTE5In0seyJjb3VudCI6MywiZGF0ZSI6IjIwMjYtMTItMjIifSx7ImNvdW50Ijo2LCJkYXRlIjoiMjAyNi0xMi0yNCJ9LHsiY291bnQiOjMsImRhdGUiOiIyMDI2LTEyLTI4In1dLCJ0b3RhbCI6NTB9LCJ1cGRhdGVkQXQiOiIyMDI2LTEyLTI4In0=', { cache: 'no-store' }).then(function (res) {
+            return fetch('assets/data.json', { cache: 'no-store' }).then(function (res) {
               if (!res.ok) throw new Error('HTTP ' + res.status);
               return res.json();
             });
           })
-          .then(render)
+          .then(function (data) { DATA = data; render(); })
           .catch(showError);
       }
 

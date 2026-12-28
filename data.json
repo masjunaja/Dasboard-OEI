@@ -1,1 +1,1293 @@
-{"executions":[{"additionalInfo":"GD kedatangan 009 OEI KALIMALANG tanggal 28-12-2026","destination":"009 OEI KALIMALANG","executionDate":"2026-12-28","gdNumber":"GD202612280040","items":[{"deliverQty":0,"name":"002 - BUMBU GULTIK Pack (260 Gr)","requestQty":7,"stockQty":2.4615},{"deliverQty":0,"name":"002 - DAGING GULTIK PCK (300 GR)","requestQty":7,"stockQty":1},{"deliverQty":0,"name":"002 - KALDU GULTIK Pack (650 gr)","requestQty":7,"stockQty":0},{"deliverQty":20,"name":"002 - OSENG IGA MERCON PCK (600 GR)","requestQty":20,"stockQty":47.8},{"deliverQty":10,"name":"002 - OSENG TUNJANG GONGSO PCK (540 GR)","requestQty":10,"stockQty":892}],"location":"RTF","reference":"TF202612280010","stillPendingInErp":true,"totalDeliverQty":30,"totalRequestQty":51},{"additionalInfo":"GD kedatangan 007 OEI PEKAYON BEKASI tanggal 28-12-2026","destination":"007 OEI PEKAYON BEKASI","executionDate":"2026-12-28","gdNumber":"GD202612280041","items":[{"deliverQty":2,"name":"002 - BUMBU GULTIK Pack (260 Gr)","requestQty":2,"stockQty":2.4615},{"deliverQty":0,"name":"002 - DAGING GULTIK PCK (300 GR)","requestQty":2,"stockQty":1},{"deliverQty":0,"name":"002 - KALDU GULTIK Pack (650 gr)","requestQty":2,"stockQty":0},{"deliverQty":25,"name":"002 - OSENG IGA MERCON PCK (600 GR)","requestQty":25,"stockQty":27.8}],"location":"RTF","reference":"TF202612280011","stillPendingInErp":true,"totalDeliverQty":27,"totalRequestQty":31},{"additionalInfo":"GD kedatangan 001 OEI KARANG TENGAH tanggal 28-12-2026","destination":"001 OEI KARANG TENGAH","executionDate":"2026-12-28","gdNumber":"GD202612280042","items":[{"deliverQty":0,"name":"002 - BUMBU GULTIK Pack (260 Gr)","requestQty":15,"stockQty":0.4615},{"deliverQty":0,"name":"002 - DAGING GULTIK PCK (300 GR)","requestQty":15,"stockQty":1},{"deliverQty":0,"name":"002 - KALDU GULTIK Pack (650 gr)","requestQty":15,"stockQty":0},{"deliverQty":0,"name":"002 - OSENG IGA MERCON PCK (600 GR)","requestQty":20,"stockQty":2.8},{"deliverQty":5,"name":"002 - OSENG TUNJANG GONGSO PCK (540 GR)","requestQty":5,"stockQty":882}],"location":"RTF","reference":"TF202612280012","stillPendingInErp":true,"totalDeliverQty":5,"totalRequestQty":70}],"pendingSnapshot":{"checkedDate":"2026-12-28","perDate":[{"count":4,"date":"2026-12-01"},{"count":2,"date":"2026-12-02"},{"count":3,"date":"2026-12-03"},{"count":1,"date":"2026-12-04"},{"count":1,"date":"2026-12-05"},{"count":3,"date":"2026-12-08"},{"count":6,"date":"2026-12-10"},{"count":3,"date":"2026-12-12"},{"count":6,"date":"2026-12-15"},{"count":3,"date":"2026-12-17"},{"count":6,"date":"2026-12-19"},{"count":3,"date":"2026-12-22"},{"count":6,"date":"2026-12-24"},{"count":3,"date":"2026-12-28"}],"total":50},"updatedAt":"2026-12-28"}
+{
+  "updatedAt": "2026-12-28",
+  "executions": [
+    {
+      "additionalInfo": "GD kedatangan 009 OEI KALIMALANG tanggal 28-12-2026",
+      "destination": "009 OEI KALIMALANG",
+      "executionDate": "2026-12-28",
+      "gdNumber": "GD202612280040",
+      "items": [
+        {
+          "deliverQty": 0,
+          "name": "002 - BUMBU GULTIK Pack (260 Gr)",
+          "requestQty": 7,
+          "stockQty": 2.4615
+        },
+        {
+          "deliverQty": 0,
+          "name": "002 - DAGING GULTIK PCK (300 GR)",
+          "requestQty": 7,
+          "stockQty": 1
+        },
+        {
+          "deliverQty": 0,
+          "name": "002 - KALDU GULTIK Pack (650 gr)",
+          "requestQty": 7,
+          "stockQty": 0
+        },
+        {
+          "deliverQty": 20,
+          "name": "002 - OSENG IGA MERCON PCK (600 GR)",
+          "requestQty": 20,
+          "stockQty": 47.8
+        },
+        {
+          "deliverQty": 10,
+          "name": "002 - OSENG TUNJANG GONGSO PCK (540 GR)",
+          "requestQty": 10,
+          "stockQty": 892
+        }
+      ],
+      "location": "RTF",
+      "reference": "TF202612280010",
+      "stillPendingInErp": true,
+      "totalDeliverQty": 30,
+      "totalRequestQty": 51
+    },
+    {
+      "additionalInfo": "GD kedatangan 007 OEI PEKAYON BEKASI tanggal 28-12-2026",
+      "destination": "007 OEI PEKAYON BEKASI",
+      "executionDate": "2026-12-28",
+      "gdNumber": "GD202612280041",
+      "items": [
+        {
+          "deliverQty": 2,
+          "name": "002 - BUMBU GULTIK Pack (260 Gr)",
+          "requestQty": 2,
+          "stockQty": 2.4615
+        },
+        {
+          "deliverQty": 0,
+          "name": "002 - DAGING GULTIK PCK (300 GR)",
+          "requestQty": 2,
+          "stockQty": 1
+        },
+        {
+          "deliverQty": 0,
+          "name": "002 - KALDU GULTIK Pack (650 gr)",
+          "requestQty": 2,
+          "stockQty": 0
+        },
+        {
+          "deliverQty": 25,
+          "name": "002 - OSENG IGA MERCON PCK (600 GR)",
+          "requestQty": 25,
+          "stockQty": 27.8
+        }
+      ],
+      "location": "RTF",
+      "reference": "TF202612280011",
+      "stillPendingInErp": true,
+      "totalDeliverQty": 27,
+      "totalRequestQty": 31
+    },
+    {
+      "additionalInfo": "GD kedatangan 001 OEI KARANG TENGAH tanggal 28-12-2026",
+      "destination": "001 OEI KARANG TENGAH",
+      "executionDate": "2026-12-28",
+      "gdNumber": "GD202612280042",
+      "items": [
+        {
+          "deliverQty": 0,
+          "name": "002 - BUMBU GULTIK Pack (260 Gr)",
+          "requestQty": 15,
+          "stockQty": 0.4615
+        },
+        {
+          "deliverQty": 0,
+          "name": "002 - DAGING GULTIK PCK (300 GR)",
+          "requestQty": 15,
+          "stockQty": 1
+        },
+        {
+          "deliverQty": 0,
+          "name": "002 - KALDU GULTIK Pack (650 gr)",
+          "requestQty": 15,
+          "stockQty": 0
+        },
+        {
+          "deliverQty": 0,
+          "name": "002 - OSENG IGA MERCON PCK (600 GR)",
+          "requestQty": 20,
+          "stockQty": 2.8
+        },
+        {
+          "deliverQty": 5,
+          "name": "002 - OSENG TUNJANG GONGSO PCK (540 GR)",
+          "requestQty": 5,
+          "stockQty": 882
+        }
+      ],
+      "location": "RTF",
+      "reference": "TF202612280012",
+      "stillPendingInErp": true,
+      "totalDeliverQty": 5,
+      "totalRequestQty": 70
+    }
+  ],
+  "pendingSnapshot": {
+    "checkedDate": "2026-12-28",
+    "perDate": [
+      {
+        "count": 4,
+        "date": "2026-12-01"
+      },
+      {
+        "count": 2,
+        "date": "2026-12-02"
+      },
+      {
+        "count": 3,
+        "date": "2026-12-03"
+      },
+      {
+        "count": 1,
+        "date": "2026-12-04"
+      },
+      {
+        "count": 1,
+        "date": "2026-12-05"
+      },
+      {
+        "count": 3,
+        "date": "2026-12-08"
+      },
+      {
+        "count": 6,
+        "date": "2026-12-10"
+      },
+      {
+        "count": 3,
+        "date": "2026-12-12"
+      },
+      {
+        "count": 6,
+        "date": "2026-12-15"
+      },
+      {
+        "count": 3,
+        "date": "2026-12-17"
+      },
+      {
+        "count": 6,
+        "date": "2026-12-19"
+      },
+      {
+        "count": 3,
+        "date": "2026-12-22"
+      },
+      {
+        "count": 6,
+        "date": "2026-12-24"
+      },
+      {
+        "count": 3,
+        "date": "2026-12-28"
+      }
+    ],
+    "total": 50
+  },
+  "documentsCheckedDate": "2026-12-27",
+  "documents": [
+    {
+      "reference": "TF202612010001",
+      "date": "2026-12-01",
+      "branch": "006 CONDET",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 8,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 8,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 16
+    },
+    {
+      "reference": "TF202612010003",
+      "date": "2026-12-01",
+      "branch": "003 CITRA 5",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 7,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 7,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 14
+    },
+    {
+      "reference": "TF202612010004",
+      "date": "2026-12-01",
+      "branch": "004 GADING SERPONG",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 10,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 20
+    },
+    {
+      "reference": "TF202612010005",
+      "date": "2026-12-01",
+      "branch": "002 KARAWACI",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 10,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 20
+    },
+    {
+      "reference": "TF202612020038",
+      "date": "2026-12-02",
+      "branch": "005 MARGONDA",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 12,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 12,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 24
+    },
+    {
+      "reference": "TF202612020039",
+      "date": "2026-12-02",
+      "branch": "008 CIBUBUR",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 10,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 20
+    },
+    {
+      "reference": "TF202612030002",
+      "date": "2026-12-03",
+      "branch": "001 KARANG TENGAH",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 10,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 20
+    },
+    {
+      "reference": "TF202612030003",
+      "date": "2026-12-03",
+      "branch": "009 KALIMALANG",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 7,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 7,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 14
+    },
+    {
+      "reference": "TF202612030004",
+      "date": "2026-12-03",
+      "branch": "007 PEKAYON BEKASI",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 7,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 7,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 14
+    },
+    {
+      "reference": "TF202612040030",
+      "date": "2026-12-04",
+      "branch": "006 CONDET",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 7,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 7,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 14
+    },
+    {
+      "reference": "TF202612040032",
+      "date": "2026-12-04",
+      "branch": "003 CITRA 5",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 7,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 7,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 14
+    },
+    {
+      "reference": "TF202612040033",
+      "date": "2026-12-04",
+      "branch": "004 GADING SERPONG",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 10,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 20
+    },
+    {
+      "reference": "TF202612040034",
+      "date": "2026-12-04",
+      "branch": "002 KARAWACI",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 10,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 20
+    },
+    {
+      "reference": "TF202612050023",
+      "date": "2026-12-05",
+      "branch": "008 CIBUBUR",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 8,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 8,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 8,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 24
+    },
+    {
+      "reference": "TF202612050024",
+      "date": "2026-12-05",
+      "branch": "005 MARGONDA",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 10,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 30
+    },
+    {
+      "reference": "TF202612070010",
+      "date": "2026-12-07",
+      "branch": "001 KARANG TENGAH",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 10,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 30
+    },
+    {
+      "reference": "TF202612070011",
+      "date": "2026-12-07",
+      "branch": "009 KALIMALANG",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 5,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 15
+    },
+    {
+      "reference": "TF202612070012",
+      "date": "2026-12-07",
+      "branch": "007 PEKAYON BEKASI",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 5,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 15
+    },
+    {
+      "reference": "TF202612080010",
+      "date": "2026-12-08",
+      "branch": "002 KARAWACI",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 3,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 3
+    },
+    {
+      "reference": "TF202612090008",
+      "date": "2026-12-09",
+      "branch": "005 MARGONDA",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 15,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 15,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 15,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 45
+    },
+    {
+      "reference": "TF202612120010",
+      "date": "2026-12-12",
+      "branch": "005 MARGONDA",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 10,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 30
+    },
+    {
+      "reference": "TF202612120016",
+      "date": "2026-12-12",
+      "branch": "005 MARGONDA",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 10,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 30
+    },
+    {
+      "reference": "TF202612120017",
+      "date": "2026-12-12",
+      "branch": "008 CIBUBUR",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 3,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 3,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 6
+    },
+    {
+      "reference": "TF202612140011",
+      "date": "2026-12-14",
+      "branch": "001 KARANG TENGAH",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 8,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 8,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 8,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 24
+    },
+    {
+      "reference": "TF202612150001",
+      "date": "2026-12-15",
+      "branch": "006 CONDET",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 5,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 15
+    },
+    {
+      "reference": "TF202612150003",
+      "date": "2026-12-15",
+      "branch": "002 KARAWACI",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 5,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 15
+    },
+    {
+      "reference": "TF202612160011",
+      "date": "2026-12-16",
+      "branch": "008 CIBUBUR",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 5,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 15
+    },
+    {
+      "reference": "TF202612160012",
+      "date": "2026-12-16",
+      "branch": "005 MARGONDA",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 15,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 15,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 15,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 45
+    },
+    {
+      "reference": "TF202612170030",
+      "date": "2026-12-17",
+      "branch": "001 KARANG TENGAH",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 5,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 15
+    },
+    {
+      "reference": "TF202612170031",
+      "date": "2026-12-17",
+      "branch": "009 KALIMALANG",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 5,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 15
+    },
+    {
+      "reference": "TF202612170032",
+      "date": "2026-12-17",
+      "branch": "007 PEKAYON BEKASI",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 5,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 15
+    },
+    {
+      "reference": "TF202612180003",
+      "date": "2026-12-18",
+      "branch": "004 GADING SERPONG",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 10,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 30
+    },
+    {
+      "reference": "TF202612190009",
+      "date": "2026-12-19",
+      "branch": "008 CIBUBUR",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 3,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 3,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 3,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 9
+    },
+    {
+      "reference": "TF202612190010",
+      "date": "2026-12-19",
+      "branch": "005 MARGONDA",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 10,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 30
+    },
+    {
+      "reference": "TF202612210002",
+      "date": "2026-12-21",
+      "branch": "007 PEKAYON BEKASI",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 5,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 15
+    },
+    {
+      "reference": "TF202612210003",
+      "date": "2026-12-21",
+      "branch": "001 KARANG TENGAH",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 20,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 20,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 20,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 60
+    },
+    {
+      "reference": "TF202612220001",
+      "date": "2026-12-22",
+      "branch": "002 KARAWACI",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 7,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 7,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 7,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 21
+    },
+    {
+      "reference": "TF202612220003",
+      "date": "2026-12-22",
+      "branch": "006 CONDET",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 7,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 7,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 7,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 21
+    },
+    {
+      "reference": "TF202612220004",
+      "date": "2026-12-22",
+      "branch": "004 GADING SERPONG",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 10,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 30
+    },
+    {
+      "reference": "TF202612220005",
+      "date": "2026-12-22",
+      "branch": "003 CITRA 5",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 10,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 10,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 30
+    },
+    {
+      "reference": "TF202612220015",
+      "date": "2026-12-22",
+      "branch": "002 KARAWACI",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 8,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 8,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 8,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 24
+    },
+    {
+      "reference": "TF202612230001",
+      "date": "2026-12-23",
+      "branch": "008 CIBUBUR",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 3,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 3,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 3,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 9
+    },
+    {
+      "reference": "TF202612230002",
+      "date": "2026-12-23",
+      "branch": "005 MARGONDA",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 20,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 20,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 20,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 60
+    },
+    {
+      "reference": "TF202612240032",
+      "date": "2026-12-24",
+      "branch": "007 PEKAYON BEKASI",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 5,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 5,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 15
+    },
+    {
+      "reference": "TF202612240037",
+      "date": "2026-12-24",
+      "branch": "001 KARANG TENGAH",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 15,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 15,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 15,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 45
+    },
+    {
+      "reference": "TF202612260001",
+      "date": "2026-12-26",
+      "branch": "005 MARGONDA",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 20,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 20,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 20,
+          "unit": "pack"
+        },
+        {
+          "name": "OSENG IGA MERCON PCK (600 GR)",
+          "qty": 80,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 140
+    },
+    {
+      "reference": "TF202612260002",
+      "date": "2026-12-26",
+      "branch": "008 CIBUBUR",
+      "origin": "CENTRAL KITCHEN & DC",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "BUMBU GULTIK Pack (260 Gr)",
+          "qty": 3,
+          "unit": "pack"
+        },
+        {
+          "name": "DAGING GULTIK PCK (300 GR)",
+          "qty": 3,
+          "unit": "pack"
+        },
+        {
+          "name": "KALDU GULTIK Pack (650 gr)",
+          "qty": 3,
+          "unit": "pack"
+        }
+      ],
+      "totalQty": 9
+    }
+  ]
+}
