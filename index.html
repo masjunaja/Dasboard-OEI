@@ -168,6 +168,17 @@
       @media (min-width: 640px) { .status-title { font-size: 30px; } }
       .status-desc { margin-top: 8px; font-size: 14px; color: var(--dim); max-width: 72ch; }
       .status-card .btn-accent { margin-top: 16px; }
+      /* Ringkasan antrean Receiving pada laporan Close Delivery */
+      .close-stats {
+        margin-top: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+      }
+      .close-stat { background: var(--surface-2); border-radius: 10px; padding: 10px 12px; }
+      .close-stat .stat-num {
+        display: block; font-family: var(--font-display); font-size: 26px;
+        font-weight: 800; line-height: 1.15; font-variant-numeric: tabular-nums;
+      }
+      .close-stat .stat-label { display: block; margin-top: 2px; font-size: 12px; color: var(--dim); line-height: 1.4; }
+      .close-stat.done .stat-num { color: var(--emerald-text); }
 
       /* Grup eksekusi per tanggal + baris ringkas */
       .exec-group { margin-top: 24px; }
@@ -407,7 +418,9 @@
           b.name = b.name || BRAND_DEFAULTS[key].name;
           b.shortName = b.shortName || BRAND_DEFAULTS[key].shortName;
           b.executions = b.executions || [];
+          b.closeDeliveries = b.closeDeliveries || [];
           b.documents = b.documents || [];
+          if (!('receivingSnapshot' in b)) b.receivingSnapshot = null;
           if (!('pendingSnapshot' in b)) b.pendingSnapshot = null;
           if (!('documentsCheckedDate' in b)) b.documentsCheckedDate = null;
         });
@@ -498,6 +511,21 @@
           return Number(i.deliverQty) === 0 && Number(i.requestQty) > 0;
         }).length;
       }
+      function closeDeliveries() {
+        return (brandData().closeDeliveries || []).slice().sort(function (a, b) {
+          if (a.executedDate !== b.executedDate) return a.executedDate < b.executedDate ? 1 : -1;
+          return String(a.cdNumber || '').localeCompare(String(b.cdNumber || ''));
+        });
+      }
+      function closeTotals(c) {
+        var out = 0, ret = 0, cost = 0;
+        (c.items || []).forEach(function (i) {
+          out += Number(i.outstandingQty) || 0;
+          ret += Number(i.returnQty) || 0;
+          cost += Number(i.costQty) || 0;
+        });
+        return { out: out, ret: ret, cost: cost };
+      }
 
       // ---------- Switch brand ----------
       function renderBrandSwitch() {
@@ -533,6 +561,123 @@
         var key = (location.hash || '').toLowerCase().indexOf('sbi') >= 0 ? 'sbi' : 'oei';
         switchBrand(key);
       });
+
+      // ---------- Laporan Close Delivery (SBI) ----------
+      function renderCloseDeliveries() {
+        var list = closeDeliveries();
+        var snap = brandData().receivingSnapshot;
+        if (!list.length && !snap) return '';
+        var today = todayJakarta();
+        var todays = list.filter(function (c) { return c.executedDate === today; });
+        var done = todays.length > 0;
+        var lastDate = list.length ? list[0].executedDate : null;
+
+        var desc;
+        if (done) {
+          desc = todays.length + ' dokumen ditutup hari ini: '
+            + todays.map(function (c) {
+                return c.gdNumber + ' → ' + c.cdNumber + ' (' + c.destination + ')';
+              }).join(', ')
+            + '. Return Qty diisi sama dengan Outstanding Qty di semua item.';
+        } else if (list.length) {
+          desc = 'Belum ada Close Delivery yang tercatat untuk ' + formatDate(today)
+            + '. Terakhir dikerjakan ' + formatDate(lastDate) + ' ('
+            + list.filter(function (c) { return c.executedDate === lastDate; }).length
+            + ' dokumen).';
+        } else {
+          desc = 'Belum ada Close Delivery ' + brandData().code
+            + ' yang tercatat di dasbor ini.';
+        }
+
+        var stats = '';
+        if (snap && Number(snap.totalBeforeClose) > 0) {
+          var awal = Number(snap.totalBeforeClose);
+          var verified = snap.verifiedAfterClose
+            && typeof snap.totalAfterClose === 'number';
+          var sisa = verified ? Number(snap.totalAfterClose)
+            : Math.max(awal - list.length, 0);
+          var rentang = snap.dateFrom && snap.dateTo
+            ? formatDateShort(snap.dateFrom) + ' – ' + formatDate(snap.dateTo) : '';
+          stats = '<p class="status-desc">Antrean Receiving RTF'
+            + (rentang ? ' ' + rentang : '') + ' sebelum close: ' + num(awal)
+            + ' dokumen.'
+            + (verified
+                ? ' Cek ulang ERP ' + formatDate(snap.checkedDate) + ' memastikan sisanya '
+                  + num(sisa) + ' dokumen; dokumen yang sudah di-close tidak lagi tampil'
+                  + ' di daftar Receiving.'
+                : ' Sisa sesudah close belum dicek ulang di ERP, jadi angka sisa'
+                  + ' di bawah ini perkiraan.')
+            + '</p>'
+            + '<div class="close-stats">'
+            + '<div class="close-stat"><span class="stat-num">' + num(awal) + '</span>'
+            + '<span class="stat-label">Receiving RTF sebelum close</span></div>'
+            + '<div class="close-stat done"><span class="stat-num">' + num(list.length)
+            + '</span><span class="stat-label">sudah close delivery</span></div>'
+            + '<div class="close-stat"><span class="stat-num">'
+            + (verified ? '' : '±') + num(sisa) + '</span>'
+            + '<span class="stat-label">sisa Receiving ('
+            + (verified ? 'terverifikasi di ERP' : 'perkiraan, belum terverifikasi')
+            + ')</span></div>'
+            + '</div>';
+        }
+
+        var statusTitle = done ? 'Sudah close delivery hari ini'
+          : (list.length ? 'Belum close delivery hari ini'
+            : 'Belum ada Close Delivery tercatat');
+        var html = '<section aria-labelledby="status-close-delivery">'
+          + '<div class="card status-card">'
+          + '<p class="small dim">Laporan Close Delivery ' + esc(brandData().code)
+          + ' · hari ini ' + formatDate(today) + '</p>'
+          + '<div class="status-head"><span class="dot ' + (done ? 'done' : 'none')
+          + '" aria-hidden="true"></span>'
+          + '<h2 class="status-title" id="status-close-delivery">'
+          + statusTitle + '</h2></div>'
+          + '<p class="status-desc">' + esc(desc) + '</p>'
+          + stats
+          + '</div>';
+
+        var byDate = [];
+        list.forEach(function (c) {
+          var g = byDate.filter(function (x) { return x.date === c.executedDate; })[0];
+          if (!g) { g = { date: c.executedDate, items: [] }; byDate.push(g); }
+          g.items.push(c);
+        });
+        byDate.forEach(function (g) {
+          var gOut = 0, gRet = 0;
+          g.items.forEach(function (c) {
+            var t = closeTotals(c); gOut += t.out; gRet += t.ret;
+          });
+          html += '<div class="exec-group"><div class="group-head">'
+            + '<h3>Close delivery ' + formatDate(g.date)
+            + (g.date === today ? '<span class="pill">hari ini</span>' : '') + '</h3>'
+            + '<p class="small dim tnum">' + g.items.length + ' dokumen · return '
+            + num(gRet) + ' dari outstanding ' + num(gOut) + '</p></div>'
+            + '<ul class="rows">'
+            + g.items.map(function (c) {
+                var t = closeTotals(c);
+                return '<li class="card row-card"><button type="button" class="row-btn"'
+                  + ' data-close="' + esc(c.cdNumber) + '" aria-haspopup="dialog"'
+                  + ' aria-label="' + esc(c.cdNumber + ', ' + c.destination + ', return '
+                    + t.ret + ' dari outstanding ' + t.out + '. Lihat detail item') + '">'
+                  + '<span class="row-top"><span class="row-id gd mono">' + esc(c.cdNumber)
+                  + '</span><span class="row-qty">return ' + num(t.ret) + ' / outstanding '
+                  + num(t.out) + '</span></span>'
+                  + '<span class="row-sub"><span class="row-name">' + esc(c.destination)
+                  + '</span><span aria-hidden="true">·</span><span class="mono">'
+                  + esc(c.gdNumber) + '</span>'
+                  + (c.reference ? '<span aria-hidden="true">·</span><span class="mono">'
+                      + esc(c.reference) + '</span>' : '')
+                  + '<span aria-hidden="true">·</span><span>GD ' + formatDate(c.gdDate)
+                  + '</span>'
+                  + '<span class="row-status ok">Sudah close</span>'
+                  + '<span class="chev" aria-hidden="true">▸</span></span>'
+                  + '</button></li>';
+              }).join('')
+            + '</ul></div>';
+        });
+        html += '</section>';
+        return html;
+      }
 
       // ---------- Status eksekusi + grup per tanggal ----------
       function renderExecutions() {
@@ -1101,6 +1246,39 @@
           + '</tbody></table>';
         openModal(e.destination, meta, body);
       }
+      function showCloseDetail(c) {
+        var t = closeTotals(c);
+        var meta = '<p class="modal-meta"><span class="mono">' + esc(c.cdNumber) + '</span>'
+          + ' · <span class="mono">' + esc(c.gdNumber) + '</span>'
+          + (c.reference ? ' · <span class="mono">' + esc(c.reference) + '</span>' : '')
+          + '</p>'
+          + '<p class="modal-meta">Tanggal GD ' + formatDate(c.gdDate)
+          + ' · Close Delivery Date ' + formatDate(c.closeDate)
+          + (c.branch ? ' · Branch ' + esc(c.branch) : '')
+          + ' · dikerjakan ' + formatDate(c.executedDate) + '</p>'
+          + '<p class="modal-meta">Additional Information: '
+          + (c.additionalInfo ? '“' + esc(c.additionalInfo) + '”' : 'kosong') + '</p>'
+          + '<p class="modal-badge"><span class="pill">Sudah close delivery</span></p>';
+        var body = '<table><thead><tr><th scope="col">Item</th>'
+          + '<th scope="col" class="num">Outstanding</th>'
+          + '<th scope="col" class="num">Return</th>'
+          + '<th scope="col" class="num">Cost</th></tr></thead><tbody>'
+          + (c.items || []).map(function (item) {
+              return '<tr><td class="item-name-cell">' + esc(item.name)
+                + (item.unit ? '<span class="small dim" style="display:block;font-weight:400">'
+                    + esc(item.unit) + '</span>' : '')
+                + '</td><td class="num">' + num(item.outstandingQty) + '</td>'
+                + '<td class="num big-num">' + num(item.returnQty) + '</td>'
+                + '<td class="num">' + num(item.costQty) + '</td></tr>';
+            }).join('')
+          + '<tr class="total"><td>Total</td><td class="num">' + num(t.out) + '</td>'
+          + '<td class="num big-num">' + num(t.ret) + '</td>'
+          + '<td class="num">' + num(t.cost) + '</td></tr>'
+          + '</tbody></table>'
+          + '<p class="modal-meta" style="margin-top:12px">Return Qty sama dengan'
+          + ' Outstanding Qty di semua item.</p>';
+        openModal(c.destination, meta, body);
+      }
       function showDocumentDetail(doc) {
         var total = docTotalQty(doc);
         var failed = !(doc.items || []).length;
@@ -1314,7 +1492,8 @@
       // ---------- Render utama ----------
       function render() {
         document.body.setAttribute('data-brand', activeBrand);
-        app.innerHTML = renderBrandSwitch() + renderExecutions() + renderHero()
+        app.innerHTML = renderBrandSwitch() + renderCloseDeliveries()
+          + renderExecutions() + renderHero()
           + renderPendingPerDate() + renderDestinations() + renderDetailEmpty()
           + renderItemTotals() + renderRecaps() + renderDocsSection();
         document.querySelectorAll('[data-brand]').forEach(function (btn) {
@@ -1352,6 +1531,14 @@
       }
 
       app.addEventListener('click', function (ev) {
+        var closeBtn = ev.target.closest('[data-close]');
+        if (closeBtn) {
+          var c = closeDeliveries().filter(function (x) {
+            return x.cdNumber === closeBtn.getAttribute('data-close');
+          })[0];
+          if (c) showCloseDetail(c);
+          return;
+        }
         var execBtn = ev.target.closest('[data-exec]');
         if (execBtn) {
           var e = executions().filter(function (x) {

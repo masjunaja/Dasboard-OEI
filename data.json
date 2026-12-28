@@ -1296,6 +1296,42 @@
       "shortName": "Oseng Endok Indonesia"
     },
     "sbi": {
+      "closeDeliveries": [
+        {
+          "additionalInfo": "",
+          "branch": "CENTRAL KITCHEN & DC",
+          "cdNumber": "CD202612080001",
+          "closeDate": "2026-12-08",
+          "destination": "029 SBI ALAM SUTRA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-08",
+          "gdNumber": "GD202612080152",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "outstandingQty": 70,
+              "returnQty": 70,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "costQty": 0,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "outstandingQty": 70,
+              "returnQty": 70,
+              "unit": "Pack 90g"
+            },
+            {
+              "costQty": 0,
+              "name": "003 - TEPUNG BAKWAN",
+              "outstandingQty": 3,
+              "returnQty": 3,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "reference": "TF202612080145"
+        }
+      ],
       "code": "SBI",
       "documents": [
         {
@@ -7054,6 +7090,15 @@
           }
         ],
         "total": 87
+      },
+      "receivingSnapshot": {
+        "checkedDate": "2026-12-28",
+        "dateFrom": "2026-12-01",
+        "dateTo": "2026-12-28",
+        "filter": "Additional Information rtf, Status Receiving, tanggal 01-12-2026 s.d. 28-12-2026",
+        "totalAfterClose": 135,
+        "totalBeforeClose": 136,
+        "verifiedAfterClose": true
       },
       "shortName": "Sambal Bakar Indonesia"
     }
