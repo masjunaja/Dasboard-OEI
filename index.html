@@ -1006,8 +1006,8 @@
 
         var desc;
         if (done && todays.every(function (e) { return e.deliverEqualsRequest; })) {
-          // Batch GD SBI: Deliver = Request, detail item sebagian besar
-          // tidak dicatat, jadi tidak ada total qty yang ditampilkan.
+          // Batch GD SBI: Deliver = Request. Detail itemnya tercatat dari
+          // ekspor ERP, jadi total deliver/request hari ini ditampilkan.
           var dests = [];
           todays.forEach(function (e) {
             if (dests.indexOf(e.destination) < 0) dests.push(e.destination);
@@ -1017,6 +1017,8 @@
             if (e.location && locations.indexOf(e.location) < 0) locations.push(e.location);
           });
           var noItems = todays.filter(function (e) { return !(e.items || []).length; }).length;
+          var todayDel = todays.reduce(function (s, e) { return s + execTotals(e).del; }, 0);
+          var todayReq = todays.reduce(function (s, e) { return s + execTotals(e).req; }, 0);
           desc = todays.length + ' dokumen tersimpan hari ini'
             + (todays.length > 6
                 ? ' (' + todays[0].gdNumber + '–' + todays[todays.length - 1].gdNumber + ')'
@@ -1026,7 +1028,8 @@
             + ' Deliver Qty sama dengan Request Qty di semua item.'
             + (noItems
                 ? ' Detail item tidak dicatat untuk ' + noItems + ' dokumen hari ini.'
-                : '');
+                : ' Total deliver ' + num(todayDel) + ' dari request '
+                  + num(todayReq) + '. Ketuk baris GD untuk melihat isi itemnya.');
           if (list.some(function (e) { return e.executionDate !== today; })) {
             var prevDate = list.filter(function (e) {
               return e.executionDate !== today;
@@ -1085,6 +1088,16 @@
           var gDel = g.items.reduce(function (s, e) { return s + execTotals(e).del; }, 0);
           var gReq = g.items.reduce(function (s, e) { return s + execTotals(e).req; }, 0);
           var gDeliverEquals = g.items.every(function (e) { return e.deliverEqualsRequest; });
+          var gTotalsRecorded = g.items.every(function (e) {
+            return (e.items || []).length > 0
+              || (typeof e.totalDeliverQty === 'number'
+                && typeof e.totalRequestQty === 'number');
+          });
+          // Item SBI satuannya campuran (Pack, Kg, ...), jadi totalnya
+          // tanpa label satuan; item OEI semuanya pack.
+          var gUnitSuffix = g.items.some(function (e) {
+            return (e.items || []).some(function (i) { return !!i.unit; });
+          }) ? '' : ' pack';
           var id = 'exec-' + g.date;
           var open = foldOpen(id, false);
           html += '<div class="exec-group folded">'
@@ -1092,8 +1105,8 @@
                 'Eksekusi ' + formatDate(g.date)
                 + (g.date === today ? '<span class="pill">hari ini</span>' : ''),
                 g.items.length + ' dokumen · '
-                + (gDeliverEquals ? 'Deliver = Request'
-                    : 'deliver ' + num(gDel) + ' dari request ' + num(gReq) + ' pack'),
+                + (gDeliverEquals && !gTotalsRecorded ? 'Deliver = Request'
+                    : 'deliver ' + num(gDel) + ' / request ' + num(gReq) + gUnitSuffix),
                 open)
             + '<div class="fold-body" id="fold-' + esc(id) + '"'
             + (open ? '' : ' hidden') + '>'
@@ -1101,17 +1114,22 @@
             + g.items.map(function (e) {
                 var t = execTotals(e), z = zeroedCount(e);
                 var hasItems = (e.items || []).length > 0;
-                // Total deliver/request hanya ditampilkan bila memang
-                // tercatat (mis. GD202612280068); dokumen SBI lain cukup
+                // Baris ringkas menampilkan total deliver/request per GD
+                // dari detail item yang tercatat; tanpa detail item cukup
                 // "Deliver = Request" tanpa angka karangan.
-                var totalsRecorded = typeof e.totalDeliverQty === 'number'
-                  && typeof e.totalRequestQty === 'number';
+                var totalsRecorded = hasItems
+                  || (typeof e.totalDeliverQty === 'number'
+                    && typeof e.totalRequestQty === 'number');
+                var unitSuffix = (e.items || []).some(function (i) { return !!i.unit; })
+                  ? '' : ' pack';
                 var qtyText = e.deliverEqualsRequest && !totalsRecorded
                   ? 'Deliver = Request'
-                  : 'deliver ' + num(t.del) + ' / request ' + num(t.req) + ' pack';
+                  : 'deliver ' + num(t.del) + ' / request ' + num(t.req) + unitSuffix;
                 var ariaQty = e.deliverEqualsRequest
                   ? 'Deliver Qty sama dengan Request Qty'
-                    + (hasItems ? ', ' + e.items.length + ' item. Lihat detail item'
+                    + (hasItems
+                        ? ', total deliver ' + t.del + ' dari request ' + t.req
+                          + ', ' + e.items.length + ' item. Lihat detail item'
                         : ', detail item tidak dicatat. Lihat keterangan')
                   : 'deliver ' + t.del + ' dari request ' + t.req
                     + ' pack. Lihat detail item';
@@ -1628,19 +1646,30 @@
             + '</p>');
           return;
         }
+        // Kolom Stock hanya bila stoknya memang tercatat (OEI dan
+        // GD202612280068). Ekspor ERP untuk GD SBI lain tidak memuat stok,
+        // jadi kolomnya tidak ditampilkan daripada mengarang angka.
+        var hasStock = (e.items || []).some(function (i) { return i.stockQty != null; });
         var body = '<table><thead><tr><th scope="col">Item</th>'
-          + '<th scope="col" class="num">Stock</th><th scope="col" class="num">Request</th>'
+          + (hasStock ? '<th scope="col" class="num">Stock</th>' : '')
+          + '<th scope="col" class="num">Request</th>'
           + '<th scope="col" class="num">Deliver</th></tr></thead><tbody>'
           + (e.items || []).map(function (item) {
               var zeroed = Number(item.deliverQty) === 0 && Number(item.requestQty) > 0;
-              return '<tr><td class="item-name-cell">' + esc(item.name) + '</td>'
-                + '<td class="num">' + (item.stockQty == null ? '—'
-                    : stockFmt.format(Number(item.stockQty))) + '</td>'
+              return '<tr><td class="item-name-cell">' + esc(item.name)
+                + (item.unit ? '<span class="small dim" style="display:block;font-weight:400">'
+                    + esc(item.unit) + '</span>' : '')
+                + '</td>'
+                + (hasStock
+                    ? '<td class="num">' + (item.stockQty == null ? '—'
+                        : stockFmt.format(Number(item.stockQty))) + '</td>'
+                    : '')
                 + '<td class="num">' + num(item.requestQty) + '</td>'
                 + '<td class="num big-num' + (zeroed ? ' zeroed' : '') + '">'
                 + num(item.deliverQty) + '</td></tr>';
             }).join('')
-          + '<tr class="total"><td>Total</td><td class="num"></td>'
+          + '<tr class="total"><td>Total</td>'
+          + (hasStock ? '<td class="num"></td>' : '')
           + '<td class="num">' + num(t.req) + '</td>'
           + '<td class="num big-num">' + num(t.del) + '</td></tr>'
           + '</tbody></table>'
