@@ -170,8 +170,9 @@
       .status-card .btn-accent { margin-top: 16px; }
       /* Ringkasan antrean Receiving pada laporan Close Delivery */
       .close-stats {
-        margin-top: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+        margin-top: 16px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;
       }
+      @media (min-width: 640px) { .close-stats { grid-template-columns: repeat(4, 1fr); } }
       .close-stat { background: var(--surface-2); border-radius: 10px; padding: 10px 12px; }
       .close-stat .stat-num {
         display: block; font-family: var(--font-display); font-size: 26px;
@@ -179,6 +180,36 @@
       }
       .close-stat .stat-label { display: block; margin-top: 2px; font-size: 12px; color: var(--dim); line-height: 1.4; }
       .close-stat.done .stat-num { color: var(--emerald-text); }
+      /* Total GD per status (belum dicek: label, bukan angka karangan) */
+      .status-totals { padding: 20px; margin-top: 16px; }
+      @media (min-width: 640px) { .status-totals { padding-left: 28px; padding-right: 28px; } }
+      .status-total-grid {
+        margin-top: 14px; display: grid; gap: 8px;
+        grid-template-columns: repeat(2, 1fr);
+      }
+      @media (min-width: 640px) { .status-total-grid { grid-template-columns: repeat(5, 1fr); } }
+      .status-total { background: var(--surface-2); border-radius: 10px; padding: 10px 12px; }
+      .status-total .stat-num {
+        display: block; font-family: var(--font-display); font-size: 20px;
+        font-weight: 800; line-height: 1.2; font-variant-numeric: tabular-nums;
+      }
+      .status-total .stat-num.unknown { color: var(--dim); font-size: 15px; padding-top: 4px; }
+      .status-total .stat-label { display: block; margin-top: 2px; font-size: 12px; color: var(--dim); }
+      /* Dokumen yang gagal di-close */
+      .failed-card { padding: 20px; margin-top: 16px; }
+      @media (min-width: 640px) { .failed-card { padding-left: 28px; padding-right: 28px; } }
+      .failed-list { margin-top: 12px; display: grid; gap: 8px; }
+      @media (min-width: 640px) { .failed-list { grid-template-columns: 1fr 1fr; } }
+      .failed-item {
+        background: var(--surface-2); border-radius: 10px; padding: 10px 12px; font-size: 14px;
+      }
+      .failed-item .row-name { display: block; font-weight: 600; overflow-wrap: anywhere; }
+      .failed-item .failed-meta { display: block; margin-top: 2px; color: var(--dim); font-size: 13px; }
+      /* Filter daftar close + baris ringkas */
+      .close-filters { margin-top: 20px; display: grid; gap: 12px; }
+      @media (min-width: 640px) { .close-filters { grid-template-columns: 220px 1fr; } }
+      .close-rows { gap: 8px; }
+      .close-rows .row-btn { padding: 12px 16px; }
 
       /* Grup eksekusi per tanggal + baris ringkas */
       .exec-group { margin-top: 24px; }
@@ -393,6 +424,7 @@
       var activeBrand = (location.hash || '').toLowerCase().indexOf('sbi') >= 0 ? 'sbi' : 'oei';
       document.body.setAttribute('data-brand', activeBrand);
       var state = { branch: 'semua', date: 'semua', search: '' };
+      var closeState = { date: 'semua', search: '' };
       var BRAND_DEFAULTS = {
         oei: { code: 'OEI', name: 'PT Oseng Endok Indonesia', shortName: 'Oseng Endok Indonesia' },
         sbi: { code: 'SBI', name: 'PT Sambal Bakar Indonesia', shortName: 'Sambal Bakar Indonesia' }
@@ -419,6 +451,8 @@
           b.shortName = b.shortName || BRAND_DEFAULTS[key].shortName;
           b.executions = b.executions || [];
           b.closeDeliveries = b.closeDeliveries || [];
+          b.closeFailures = b.closeFailures || [];
+          if (!('statusTotals' in b)) b.statusTotals = null;
           b.documents = b.documents || [];
           if (!('receivingSnapshot' in b)) b.receivingSnapshot = null;
           if (!('pendingSnapshot' in b)) b.pendingSnapshot = null;
@@ -512,8 +546,9 @@
         }).length;
       }
       function closeDeliveries() {
+        // Urut per tanggal GD (urutan pengerjaan), lalu nomor CD.
         return (brandData().closeDeliveries || []).slice().sort(function (a, b) {
-          if (a.executedDate !== b.executedDate) return a.executedDate < b.executedDate ? 1 : -1;
+          if (a.gdDate !== b.gdDate) return a.gdDate < b.gdDate ? -1 : 1;
           return String(a.cdNumber || '').localeCompare(String(b.cdNumber || ''));
         });
       }
@@ -552,6 +587,7 @@
         if (!DATA || !DATA.brands[key] || key === activeBrand) return;
         activeBrand = key;
         state = { branch: 'semua', date: 'semua', search: '' };
+        closeState = { date: 'semua', search: '' };
         if (!overlay.hidden) closeModal();
         try { history.replaceState(null, '', '#' + key); } catch (err) { /* abaikan */ }
         render();
@@ -563,6 +599,110 @@
       });
 
       // ---------- Laporan Close Delivery (SBI) ----------
+      function renderStatusTotals() {
+        var totals = brandData().statusTotals;
+        if (!totals) return '';
+        var fields = [
+          ['pending', 'GD Pending'], ['new', 'GD New'],
+          ['receiving', 'GD Receiving'], ['finished', 'GD Finished'],
+          ['authorized', 'GD Authorized']
+        ];
+        var anyKnown = fields.some(function (f) { return typeof totals[f[0]] === 'number'; });
+        return '<div class="card status-totals">'
+          + '<h3>Total GD per status</h3>'
+          + '<p class="section-desc">'
+          + (anyKnown
+              ? 'Dicek dari ERP ' + formatDate(totals.checkedDate) + '.'
+              : 'Belum dibaca dari ERP sesudah batch Close Delivery ini, jadi angkanya'
+                + ' belum ditampilkan. Snapshot Pending RTF di bawah hasil cek terpisah,'
+                + ' bukan total per status ini.')
+          + '</p><ul class="status-total-grid">'
+          + fields.map(function (f) {
+              var known = typeof totals[f[0]] === 'number';
+              return '<li class="status-total"><span class="stat-num'
+                + (known ? '' : ' unknown') + '">'
+                + (known ? num(totals[f[0]]) : 'Belum dicek') + '</span>'
+                + '<span class="stat-label">' + f[1] + '</span></li>';
+            }).join('')
+          + '</ul></div>';
+      }
+      function renderCloseFailures() {
+        var failed = brandData().closeFailures || [];
+        if (!failed.length) return '';
+        return '<div class="card failed-card">'
+          + '<h3>Tidak bisa di-close · dilewati (' + failed.length + ' dokumen)</h3>'
+          + '<p class="section-desc">ERP menolak dengan pesan “Cannot close delivery”'
+          + ' tanpa alasan lain, jadi dokumen ini dilewati dan pengerjaan lanjut ke'
+          + ' dokumen berikutnya.</p>'
+          + '<ul class="failed-list">'
+          + failed.map(function (f) {
+              return '<li class="failed-item"><span class="row-name">' + esc(f.destination)
+                + '</span><span class="failed-meta"><span class="mono">' + esc(f.gdNumber)
+                + '</span> · GD ' + formatDate(f.gdDate)
+                + ' · Cannot close delivery</span></li>';
+            }).join('')
+          + '</ul></div>';
+      }
+      function renderCloseList() {
+        var list = closeDeliveries();
+        var q = closeState.search.trim().toLowerCase();
+        var filtered = list.filter(function (c) {
+          return (closeState.date === 'semua' || c.gdDate === closeState.date)
+            && (q === '' || String(c.cdNumber).toLowerCase().indexOf(q) >= 0
+              || String(c.gdNumber).toLowerCase().indexOf(q) >= 0
+              || String(c.destination).toLowerCase().indexOf(q) >= 0);
+        });
+        var statusEl = document.getElementById('close-status');
+        if (statusEl) {
+          statusEl.textContent = 'Menampilkan ' + filtered.length + ' dari '
+            + list.length + ' Close Delivery tercatat.';
+        }
+        var el = document.getElementById('close-list');
+        if (!el) return;
+        if (!filtered.length) {
+          el.innerHTML = '<p class="card empty">Tidak ada Close Delivery yang cocok'
+            + ' dengan filter ini.</p>';
+          return;
+        }
+        var byDate = [];
+        filtered.forEach(function (c) {
+          var g = byDate.filter(function (x) { return x.date === c.gdDate; })[0];
+          if (!g) { g = { date: c.gdDate, items: [] }; byDate.push(g); }
+          g.items.push(c);
+        });
+        el.innerHTML = byDate.map(function (g) {
+          return '<div class="exec-group"><div class="group-head">'
+            + '<h3>GD ' + formatDate(g.date) + '</h3>'
+            + '<p class="small dim tnum">' + g.items.length + ' dokumen sudah close</p></div>'
+            + '<ul class="rows close-rows">'
+            + g.items.map(function (c) {
+                var hasItems = (c.items || []).length > 0;
+                var t = closeTotals(c);
+                var qtyText = hasItems
+                  ? 'return ' + num(t.ret) + ' / outstanding ' + num(t.out)
+                  : 'Return = Outstanding';
+                var ariaQty = hasItems
+                  ? 'return ' + t.ret + ' dari outstanding ' + t.out + '. Lihat detail item'
+                  : 'Return Qty sama dengan Outstanding Qty, detail item tidak dicatat.'
+                    + ' Lihat keterangan';
+                return '<li class="card row-card"><button type="button" class="row-btn"'
+                  + ' data-close="' + esc(c.cdNumber) + '" aria-haspopup="dialog"'
+                  + ' aria-label="' + esc(c.cdNumber + ', ' + c.destination + ', ' + ariaQty)
+                  + '">'
+                  + '<span class="row-top"><span class="row-id gd mono">' + esc(c.cdNumber)
+                  + '</span><span class="row-qty">' + qtyText + '</span></span>'
+                  + '<span class="row-sub"><span class="row-name">' + esc(c.destination)
+                  + '</span><span aria-hidden="true">·</span><span class="mono">'
+                  + esc(c.gdNumber) + '</span>'
+                  + (c.reference ? '<span aria-hidden="true">·</span><span class="mono">'
+                      + esc(c.reference) + '</span>' : '')
+                  + '<span class="row-status ok">Sudah close</span>'
+                  + '<span class="chev" aria-hidden="true">▸</span></span>'
+                  + '</button></li>';
+              }).join('')
+            + '</ul></div>';
+        }).join('');
+      }
       function renderCloseDeliveries() {
         var list = closeDeliveries();
         var snap = brandData().receivingSnapshot;
@@ -570,10 +710,31 @@
         var today = todayJakarta();
         var todays = list.filter(function (c) { return c.executedDate === today; });
         var done = todays.length > 0;
-        var lastDate = list.length ? list[0].executedDate : null;
+        var lastDate = list.length
+          ? list.map(function (c) { return c.executedDate; }).sort().pop() : null;
+        var failed = brandData().closeFailures || [];
+        var batchClosed = snap && typeof snap.batchClosed === 'number'
+          ? snap.batchClosed : null;
 
         var desc;
-        if (done) {
+        if (done && todays.length > 3) {
+          var gdDates = todays.map(function (c) { return c.gdDate; }).sort();
+          desc = todays.length + ' dokumen ditutup hari ini'
+            + (batchClosed
+                ? ': ' + (todays.length - batchClosed) + ' dokumen pertama plus batch '
+                  + batchClosed + ' dokumen'
+                : '')
+            + ', GD ' + formatDateShort(gdDates[0]) + ' – '
+            + formatDate(gdDates[gdDates.length - 1])
+            + '. Return Qty diisi sama dengan Outstanding Qty dan Cost Qty 0'
+            + ' di semua item.'
+            + (snap && snap.workedThroughDate
+                ? ' Pengerjaan dihentikan, baru sampai GD '
+                  + formatDate(snap.workedThroughDate) + '.' : '')
+            + (failed.length
+                ? ' ' + failed.length + ' dokumen gagal “Cannot close delivery”'
+                  + ' dan dilewati (daftarnya di bawah).' : '');
+        } else if (done) {
           desc = todays.length + ' dokumen ditutup hari ini: '
             + todays.map(function (c) {
                 return c.gdNumber + ' → ' + c.cdNumber + ' (' + c.destination + ')';
@@ -590,17 +751,20 @@
         }
 
         var stats = '';
-        if (snap && Number(snap.totalBeforeClose) > 0) {
-          var awal = Number(snap.totalBeforeClose);
+        if (snap && (Number(snap.batchStartTotal) > 0 || Number(snap.totalBeforeClose) > 0)) {
+          var awal = Number(snap.batchStartTotal || snap.totalBeforeClose);
           var verified = snap.verifiedAfterClose
             && typeof snap.totalAfterClose === 'number';
           var sisa = verified ? Number(snap.totalAfterClose)
-            : Math.max(awal - list.length, 0);
+            : (typeof snap.estimatedAfterClose === 'number'
+                ? Number(snap.estimatedAfterClose)
+                : Math.max(awal - list.length, 0));
           var rentang = snap.dateFrom && snap.dateTo
             ? formatDateShort(snap.dateFrom) + ' – ' + formatDate(snap.dateTo) : '';
           stats = '<p class="status-desc">Antrean Receiving RTF'
-            + (rentang ? ' ' + rentang : '') + ' sebelum close: ' + num(awal)
-            + ' dokumen.'
+            + (rentang ? ' ' + rentang : '') + ' sebelum '
+            + (batchClosed ? 'batch ' + batchClosed + ' close ini' : 'close')
+            + ': ' + num(awal) + ' dokumen.'
             + (verified
                 ? ' Cek ulang ERP ' + formatDate(snap.checkedDate) + ' memastikan sisanya '
                   + num(sisa) + ' dokumen; dokumen yang sudah di-close tidak lagi tampil'
@@ -610,9 +774,14 @@
             + '</p>'
             + '<div class="close-stats">'
             + '<div class="close-stat"><span class="stat-num">' + num(awal) + '</span>'
-            + '<span class="stat-label">Receiving RTF sebelum close</span></div>'
+            + '<span class="stat-label">Receiving RTF sebelum '
+            + (batchClosed ? 'batch ini' : 'close') + '</span></div>'
+            + (batchClosed
+                ? '<div class="close-stat done"><span class="stat-num">' + num(batchClosed)
+                  + '</span><span class="stat-label">close batch ini</span></div>'
+                : '')
             + '<div class="close-stat done"><span class="stat-num">' + num(list.length)
-            + '</span><span class="stat-label">sudah close delivery</span></div>'
+            + '</span><span class="stat-label">total sudah close delivery tercatat</span></div>'
             + '<div class="close-stat"><span class="stat-num">'
             + (verified ? '' : '±') + num(sisa) + '</span>'
             + '<span class="stat-label">sisa Receiving ('
@@ -624,6 +793,11 @@
         var statusTitle = done ? 'Sudah close delivery hari ini'
           : (list.length ? 'Belum close delivery hari ini'
             : 'Belum ada Close Delivery tercatat');
+        var gdDateOptions = [];
+        list.forEach(function (c) {
+          if (gdDateOptions.indexOf(c.gdDate) < 0) gdDateOptions.push(c.gdDate);
+        });
+        gdDateOptions.sort();
         var html = '<section aria-labelledby="status-close-delivery">'
           + '<div class="card status-card">'
           + '<p class="small dim">Laporan Close Delivery ' + esc(brandData().code)
@@ -634,48 +808,27 @@
           + statusTitle + '</h2></div>'
           + '<p class="status-desc">' + esc(desc) + '</p>'
           + stats
-          + '</div>';
-
-        var byDate = [];
-        list.forEach(function (c) {
-          var g = byDate.filter(function (x) { return x.date === c.executedDate; })[0];
-          if (!g) { g = { date: c.executedDate, items: [] }; byDate.push(g); }
-          g.items.push(c);
-        });
-        byDate.forEach(function (g) {
-          var gOut = 0, gRet = 0;
-          g.items.forEach(function (c) {
-            var t = closeTotals(c); gOut += t.out; gRet += t.ret;
-          });
-          html += '<div class="exec-group"><div class="group-head">'
-            + '<h3>Close delivery ' + formatDate(g.date)
-            + (g.date === today ? '<span class="pill">hari ini</span>' : '') + '</h3>'
-            + '<p class="small dim tnum">' + g.items.length + ' dokumen · return '
-            + num(gRet) + ' dari outstanding ' + num(gOut) + '</p></div>'
-            + '<ul class="rows">'
-            + g.items.map(function (c) {
-                var t = closeTotals(c);
-                return '<li class="card row-card"><button type="button" class="row-btn"'
-                  + ' data-close="' + esc(c.cdNumber) + '" aria-haspopup="dialog"'
-                  + ' aria-label="' + esc(c.cdNumber + ', ' + c.destination + ', return '
-                    + t.ret + ' dari outstanding ' + t.out + '. Lihat detail item') + '">'
-                  + '<span class="row-top"><span class="row-id gd mono">' + esc(c.cdNumber)
-                  + '</span><span class="row-qty">return ' + num(t.ret) + ' / outstanding '
-                  + num(t.out) + '</span></span>'
-                  + '<span class="row-sub"><span class="row-name">' + esc(c.destination)
-                  + '</span><span aria-hidden="true">·</span><span class="mono">'
-                  + esc(c.gdNumber) + '</span>'
-                  + (c.reference ? '<span aria-hidden="true">·</span><span class="mono">'
-                      + esc(c.reference) + '</span>' : '')
-                  + '<span aria-hidden="true">·</span><span>GD ' + formatDate(c.gdDate)
-                  + '</span>'
-                  + '<span class="row-status ok">Sudah close</span>'
-                  + '<span class="chev" aria-hidden="true">▸</span></span>'
-                  + '</button></li>';
-              }).join('')
-            + '</ul></div>';
-        });
-        html += '</section>';
+          + '</div>'
+          + renderStatusTotals()
+          + renderCloseFailures()
+          + (list.length
+              ? '<div class="close-filters">'
+                + '<div class="field"><label for="close-filter-date">Tanggal GD</label>'
+                + '<select id="close-filter-date"><option value="semua">Semua tanggal GD</option>'
+                + gdDateOptions.map(function (d) {
+                    return '<option value="' + esc(d) + '">GD ' + formatDate(d)
+                      + ' (' + list.filter(function (c) { return c.gdDate === d; }).length
+                      + ')</option>';
+                  }).join('')
+                + '</select></div>'
+                + '<div class="field"><label for="close-filter-search">Cari Close Delivery</label>'
+                + '<input type="search" id="close-filter-search"'
+                + ' placeholder="Nomor CD, GD, atau destination" /></div>'
+                + '</div>'
+                + '<p class="doc-status" id="close-status" role="status"></p>'
+                + '<div id="close-list"></div>'
+              : '')
+          + '</section>';
         return html;
       }
 
@@ -1256,9 +1409,18 @@
           + ' · Close Delivery Date ' + formatDate(c.closeDate)
           + (c.branch ? ' · Branch ' + esc(c.branch) : '')
           + ' · dikerjakan ' + formatDate(c.executedDate) + '</p>'
-          + '<p class="modal-meta">Additional Information: '
-          + (c.additionalInfo ? '“' + esc(c.additionalInfo) + '”' : 'kosong') + '</p>'
+          + ('additionalInfo' in c
+              ? '<p class="modal-meta">Additional Information: '
+                + (c.additionalInfo ? '“' + esc(c.additionalInfo) + '”' : 'kosong') + '</p>'
+              : '')
           + '<p class="modal-badge"><span class="pill">Sudah close delivery</span></p>';
+        if (!(c.items || []).length) {
+          openModal(c.destination, meta,
+            '<p class="modal-meta" style="margin-top:16px">Detail item dokumen ini'
+            + ' tidak dicatat. Saat close, Return Qty diisi sama dengan Outstanding Qty'
+            + ' dan Cost Qty 0 di semua item.</p>');
+          return;
+        }
         var body = '<table><thead><tr><th scope="col">Item</th>'
           + '<th scope="col" class="num">Outstanding</th>'
           + '<th scope="col" class="num">Return</th>'
@@ -1502,6 +1664,15 @@
           });
         });
         wireForm();
+        var closeDateSel = document.getElementById('close-filter-date');
+        var closeSearch = document.getElementById('close-filter-search');
+        if (closeDateSel) closeDateSel.addEventListener('change', function () {
+          closeState.date = closeDateSel.value; renderCloseList();
+        });
+        if (closeSearch) closeSearch.addEventListener('input', function () {
+          closeState.search = closeSearch.value; renderCloseList();
+        });
+        renderCloseList();
         var branchSel = document.getElementById('filter-branch');
         var dateSel = document.getElementById('filter-date');
         var searchInput = document.getElementById('filter-search');

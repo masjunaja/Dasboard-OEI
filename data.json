@@ -1330,6 +1330,488 @@
             }
           ],
           "reference": "TF202612080145"
+        },
+        {
+          "cdNumber": "CD202612080002",
+          "closeDate": "2026-12-08",
+          "destination": "SAMBAL BAKAR - TEBET",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-08",
+          "gdNumber": "GD202612080161",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612080003",
+          "closeDate": "2026-12-08",
+          "destination": "SAMBAL BAKAR - PONDOK GEDE",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-08",
+          "gdNumber": "GD202612080166",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612080004",
+          "closeDate": "2026-12-08",
+          "destination": "SAMBAL BAKAR - SAWANGAN",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-08",
+          "gdNumber": "GD202612080158",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612080005",
+          "closeDate": "2026-12-08",
+          "destination": "SAMBAL BAKAR - KEBAYORAN LAMA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-08",
+          "gdNumber": "GD202612080160",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612080006",
+          "closeDate": "2026-12-08",
+          "destination": "SAMBAL BAKAR - PANCORAN MAS",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-08",
+          "gdNumber": "GD202612080163",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612080007",
+          "closeDate": "2026-12-08",
+          "destination": "SAMBAL BAKAR - BINTARO",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-08",
+          "gdNumber": "GD202612080164",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612080008",
+          "closeDate": "2026-12-08",
+          "destination": "SAMBAL BAKAR - TAJUR HALANG",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-08",
+          "gdNumber": "GD202612080162",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612080009",
+          "closeDate": "2026-12-08",
+          "destination": "004 SBI PONDOK RANJI",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-08",
+          "gdNumber": "GD202612080165",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612090001",
+          "closeDate": "2026-12-09",
+          "destination": "010 SBI SAWANGAN",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-09",
+          "gdNumber": "GD202612090115",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612090002",
+          "closeDate": "2026-12-09",
+          "destination": "027 SBI GDC",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-09",
+          "gdNumber": "GD202612090128",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612090003",
+          "closeDate": "2026-12-09",
+          "destination": "012 SBI JATIWARNA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-09",
+          "gdNumber": "GD202612090117",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612090004",
+          "closeDate": "2026-12-09",
+          "destination": "027 SBI GDC",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-09",
+          "gdNumber": "GD202612090129",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612090005",
+          "closeDate": "2026-12-09",
+          "destination": "019 SBI DRAMAGA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-09",
+          "gdNumber": "GD202612090119",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612090006",
+          "closeDate": "2026-12-09",
+          "destination": "007 SBI CIBINONG",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-09",
+          "gdNumber": "GD202612090130",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612090007",
+          "closeDate": "2026-12-09",
+          "destination": "028 SBI CIKEAS",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-09",
+          "gdNumber": "GD202612090120",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612090008",
+          "closeDate": "2026-12-09",
+          "destination": "019 SBI DRAMAGA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-09",
+          "gdNumber": "GD202612090131",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612090009",
+          "closeDate": "2026-12-09",
+          "destination": "018 SBI PARUNG",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-09",
+          "gdNumber": "GD202612090123",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612090010",
+          "closeDate": "2026-12-09",
+          "destination": "015 SBI CIBUBUR",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-09",
+          "gdNumber": "GD202612090132",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612090011",
+          "closeDate": "2026-12-09",
+          "destination": "010 SBI SAWANGAN",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-09",
+          "gdNumber": "GD202612090124",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612090012",
+          "closeDate": "2026-12-09",
+          "destination": "015 SBI CIBUBUR",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-09",
+          "gdNumber": "GD202612090125",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612090013",
+          "closeDate": "2026-12-09",
+          "destination": "018 SBI PARUNG",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-09",
+          "gdNumber": "GD202612090126",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612100001",
+          "closeDate": "2026-12-10",
+          "destination": "020 SBI GATOT SUBROTO - BALI",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-10",
+          "gdNumber": "GD202612100133",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612100002",
+          "closeDate": "2026-12-10",
+          "destination": "031 SBI SLIPI",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-10",
+          "gdNumber": "GD202612100134",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612100003",
+          "closeDate": "2026-12-10",
+          "destination": "005 SBI DUREN SAWIT",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-10",
+          "gdNumber": "GD202612100135",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612100004",
+          "closeDate": "2026-12-10",
+          "destination": "011 SBI JGC",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-10",
+          "gdNumber": "GD202612100138",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612100005",
+          "closeDate": "2026-12-10",
+          "destination": "031 SBI SLIPI",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-10",
+          "gdNumber": "GD202612100140",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612100006",
+          "closeDate": "2026-12-10",
+          "destination": "021 SBI KAPUK",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-10",
+          "gdNumber": "GD202612100125",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612100007",
+          "closeDate": "2026-12-10",
+          "destination": "021 SBI KAPUK",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-10",
+          "gdNumber": "GD202612100143",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612100008",
+          "closeDate": "2026-12-10",
+          "destination": "017 SBI KALIABANG",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-10",
+          "gdNumber": "GD202612100128",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612100009",
+          "closeDate": "2026-12-10",
+          "destination": "002 SBI GROGOL",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-10",
+          "gdNumber": "GD202612100132",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612100010",
+          "closeDate": "2026-12-10",
+          "destination": "017 SBI KALIABANG",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-10",
+          "gdNumber": "GD202612100141",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110001",
+          "closeDate": "2026-12-11",
+          "destination": "014 SBI PETA BARAT",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110140",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110002",
+          "closeDate": "2026-12-11",
+          "destination": "019 SBI DRAMAGA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110163",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110003",
+          "closeDate": "2026-12-11",
+          "destination": "023 SBI GADING SERPONG",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110127",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110004",
+          "closeDate": "2026-12-11",
+          "destination": "018 SBI PARUNG",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110144",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110005",
+          "closeDate": "2026-12-11",
+          "destination": "003 SBI SERANG",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110167",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110006",
+          "closeDate": "2026-12-11",
+          "destination": "007 SBI CIBINONG",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110128",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110007",
+          "closeDate": "2026-12-11",
+          "destination": "011 SBI JGC",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110146",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110008",
+          "closeDate": "2026-12-11",
+          "destination": "035 SBI BINTARO",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110132",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110009",
+          "closeDate": "2026-12-11",
+          "destination": "022 SBI PESANGGRAHAN",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110148",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110010",
+          "closeDate": "2026-12-11",
+          "destination": "021 SBI KAPUK",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110133",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110011",
+          "closeDate": "2026-12-11",
+          "destination": "029 SBI ALAM SUTRA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110155",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110012",
+          "closeDate": "2026-12-11",
+          "destination": "027 SBI GDC",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110134",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110013",
+          "closeDate": "2026-12-11",
+          "destination": "033 SBI PAMULANG",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110156",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110014",
+          "closeDate": "2026-12-11",
+          "destination": "009 SBI JELUPANG",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110137",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110015",
+          "closeDate": "2026-12-11",
+          "destination": "002 SBI GROGOL",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110157",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110016",
+          "closeDate": "2026-12-11",
+          "destination": "031 SBI SLIPI",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110138",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612110017",
+          "closeDate": "2026-12-11",
+          "destination": "004 SBI PONDOK RANJI",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110158",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120001",
+          "closeDate": "2026-12-12",
+          "destination": "019 SBI DRAMAGA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120117",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120002",
+          "closeDate": "2026-12-12",
+          "destination": "027 SBI GDC",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120126",
+          "items": []
+        }
+      ],
+      "closeFailures": [
+        {
+          "destination": "SAMBAL BAKAR - JATIWARINGIN",
+          "gdDate": "2026-12-08",
+          "gdNumber": "GD202612080148",
+          "reason": "Cannot close delivery"
+        },
+        {
+          "destination": "SAMBAL BAKAR - JATIASIH",
+          "gdDate": "2026-12-08",
+          "gdNumber": "GD202612080146",
+          "reason": "Cannot close delivery"
+        },
+        {
+          "destination": "SAMBAL BAKAR - TANGERANG",
+          "gdDate": "2026-12-08",
+          "gdNumber": "GD202612080156",
+          "reason": "Cannot close delivery"
+        },
+        {
+          "destination": "SAMBAL BAKAR - CILEDUG",
+          "gdDate": "2026-12-08",
+          "gdNumber": "GD202612080155",
+          "reason": "Cannot close delivery"
+        },
+        {
+          "destination": "SAMBAL BAKAR - CIMANGGIS",
+          "gdDate": "2026-12-08",
+          "gdNumber": "GD202612080147",
+          "reason": "Cannot close delivery"
         }
       ],
       "code": "SBI",
@@ -7092,15 +7574,26 @@
         "total": 87
       },
       "receivingSnapshot": {
+        "batchClosed": 50,
+        "batchStartTotal": 135,
         "checkedDate": "2026-12-28",
         "dateFrom": "2026-12-01",
-        "dateTo": "2026-12-28",
-        "filter": "Additional Information rtf, Status Receiving, tanggal 01-12-2026 s.d. 28-12-2026",
-        "totalAfterClose": 135,
+        "dateTo": "2026-12-27",
+        "estimatedAfterClose": 90,
+        "filter": "Additional Information rtf, Status Receiving, tanggal 01-12-2026 s.d. 27-12-2026",
         "totalBeforeClose": 136,
-        "verifiedAfterClose": true
+        "verifiedAfterClose": false,
+        "workedThroughDate": "2026-12-12"
       },
-      "shortName": "Sambal Bakar Indonesia"
+      "shortName": "Sambal Bakar Indonesia",
+      "statusTotals": {
+        "authorized": null,
+        "checkedDate": null,
+        "finished": null,
+        "new": null,
+        "pending": null,
+        "receiving": null
+      }
     }
   },
   "updatedAt": "2026-12-28"
