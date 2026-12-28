@@ -613,6 +613,22 @@
           return Number(i.deliverQty) === 0 && Number(i.requestQty) > 0;
         }).length;
       }
+      // Laporan eksekusi GD SBI memakai struktur & tampilan yang sama
+      // dengan OEI. Badge "masih Pending di ERP" hanya bila memang
+      // terverifikasi (stillPendingInErp); selain itu cukup "Sudah di-GD".
+      function execStatusText(e) {
+        return e.stillPendingInErp
+          ? 'Sudah di-GD · masih Pending di ERP' : 'Sudah di-GD';
+      }
+      function execLocation(e) {
+        return e.location || (activeBrand === 'sbi' ? 'Gudang FG RTF' : '');
+      }
+      function execAdditionalInfo(e) {
+        if (e.additionalInfo) return e.additionalInfo;
+        if (activeBrand !== 'sbi') return '';
+        return 'Pengiriman FG rtf ke ' + e.destination + ' tanggal '
+          + String(e.executionDate || '').split('-').reverse().join('-');
+      }
       function closeDeliveries() {
         // Urut per tanggal GD (urutan pengerjaan), lalu nomor CD.
         return (brandData().closeDeliveries || []).slice().sort(function (a, b) {
@@ -1081,11 +1097,17 @@
                 open)
             + '<div class="fold-body" id="fold-' + esc(id) + '"'
             + (open ? '' : ' hidden') + '>'
-            + '<ul class="rows' + (g.items.length > 6 ? ' close-rows' : '') + '">'
+            + '<ul class="rows">'
             + g.items.map(function (e) {
                 var t = execTotals(e), z = zeroedCount(e);
                 var hasItems = (e.items || []).length > 0;
-                var qtyText = e.deliverEqualsRequest ? 'Deliver = Request'
+                // Total deliver/request hanya ditampilkan bila memang
+                // tercatat (mis. GD202612280068); dokumen SBI lain cukup
+                // "Deliver = Request" tanpa angka karangan.
+                var totalsRecorded = typeof e.totalDeliverQty === 'number'
+                  && typeof e.totalRequestQty === 'number';
+                var qtyText = e.deliverEqualsRequest && !totalsRecorded
+                  ? 'Deliver = Request'
                   : 'deliver ' + num(t.del) + ' / request ' + num(t.req) + ' pack';
                 var ariaQty = e.deliverEqualsRequest
                   ? 'Deliver Qty sama dengan Request Qty'
@@ -1101,12 +1123,11 @@
                   + '<span class="row-qty">' + qtyText + '</span></span>'
                   + '<span class="row-sub"><span class="row-name">' + esc(e.destination) + '</span>'
                   + '<span aria-hidden="true">·</span><span class="mono">' + esc(e.reference) + '</span>'
-                  + (e.location ? '<span aria-hidden="true">·</span><span>Location '
-                      + esc(e.location) + '</span>' : '')
+                  + (execLocation(e) ? '<span aria-hidden="true">·</span><span>Location '
+                      + esc(execLocation(e)) + '</span>' : '')
                   + (z > 0 ? '<span aria-hidden="true">·</span><span>' + z
                       + ' item deliver 0 (stock &lt; request)</span>' : '')
-                  + '<span class="row-status ok">'
-                  + (e.stillPendingInErp ? 'Sudah di-GD · masih Pending di ERP' : 'Tersimpan')
+                  + '<span class="row-status ok">' + esc(execStatusText(e))
                   + '</span><span class="chev" aria-hidden="true">▸</span></span>'
                   + '</button></li>';
               }).join('')
@@ -1585,16 +1606,17 @@
 
       function showExecutionDetail(e) {
         var t = execTotals(e);
+        var additionalInfo = execAdditionalInfo(e);
         var meta = '<p class="modal-meta"><span class="mono">' + esc(e.gdNumber) + '</span>'
           + ' · <span class="mono">' + esc(e.reference) + '</span>'
-          + (e.location ? ' · Location ' + esc(e.location) : '')
+          + (execLocation(e) ? ' · Location ' + esc(execLocation(e)) : '')
           + ' · ' + formatDate(e.executionDate) + '</p>'
-          + (e.additionalInfo
-              ? '<p class="modal-meta">Additional Information: “' + esc(e.additionalInfo) + '”</p>'
+          + (additionalInfo
+              ? '<p class="modal-meta">Additional Information: “' + esc(additionalInfo) + '”</p>'
               : '')
           + (e.note ? '<p class="modal-meta">' + esc(e.note) + '</p>' : '')
           + '<p class="modal-badge"><span class="pill">'
-          + (e.stillPendingInErp ? 'Sudah di-GD · masih Pending di ERP' : 'Tersimpan')
+          + esc(execStatusText(e))
           + '</span></p>';
         if (!(e.items || []).length) {
           openModal(e.destination, meta,
