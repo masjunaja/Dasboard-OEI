@@ -1297,44 +1297,5718 @@
     },
     "sbi": {
       "code": "SBI",
-      "documents": [],
-      "documentsCheckedDate": null,
+      "documents": [
+        {
+          "branch": "001 SBI PETA BARAT",
+          "date": "2026-12-01",
+          "items": [
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612010003",
+          "status": "Pending"
+        },
+        {
+          "branch": "002 SBI GROGOL",
+          "date": "2026-12-01",
+          "items": [
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612010004",
+          "status": "Pending"
+        },
+        {
+          "branch": "021 SBI KAPUK",
+          "date": "2026-12-01",
+          "items": [
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612010005",
+          "status": "Pending"
+        },
+        {
+          "branch": "030 SBI SENEN",
+          "date": "2026-12-01",
+          "items": [
+            {
+              "deliverQty": 30,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 50,
+              "name": "001 - IGA UNGKEP",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack 90g"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - PREMIX BARENDO",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "004 - SIRUP GULA NANGKA",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (2 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612010010",
+          "status": "Pending"
+        },
+        {
+          "branch": "028 SBI CIKEAS",
+          "date": "2026-12-01",
+          "items": [
+            {
+              "deliverQty": 1,
+              "name": "001 - UDANG MARINADE",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - DAUN BAWANG",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - GENJER",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (5 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JAGUNG MADU",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - JERUK NIPIS",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JERUK PERAS",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - KANGKUNG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (10 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - KOL",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - PETE",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (5 Pcs)"
+            },
+            {
+              "deliverQty": 4,
+              "name": "002 - SELADA AIR",
+              "qty": 4,
+              "requestQty": 4,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "002 - TERONG HIJAU",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - TIMUN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - BUMBU TELUR BARENDO",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (440 Gr)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - DAUN SALAM",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - KK BUMBU KANGKUNG / GENJER",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (1488 Gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - KREMESAN",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (1Kg)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - PREMIX JUKUT",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (75 gr)"
+            },
+            {
+              "deliverQty": 8,
+              "name": "004 - KELAPA FRESH THAI + STAMP",
+              "qty": 8,
+              "requestQty": 8,
+              "unit": "Buah"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612010011",
+          "status": "Pending"
+        },
+        {
+          "branch": "004 SBI PONDOK RANJI",
+          "date": "2026-12-01",
+          "items": [
+            {
+              "deliverQty": 2.5,
+              "name": "004 - SAMBAL DADAK BAKAR",
+              "qty": 2.5,
+              "requestQty": 2.5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "009 - SAMBAL LAMONGAN",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2.5,
+              "name": "010 - SAMBAL HIJAU BAKAR",
+              "qty": 2.5,
+              "requestQty": 2.5,
+              "unit": "Kg"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612010014",
+          "status": "Pending"
+        },
+        {
+          "branch": "009 SBI JELUPANG",
+          "date": "2026-12-01",
+          "items": [
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612010018",
+          "status": "Pending"
+        },
+        {
+          "branch": "007 SBI PARUNG",
+          "date": "2026-12-01",
+          "items": [
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612010019",
+          "status": "Pending"
+        },
+        {
+          "branch": "016 SBI SAWANGAN",
+          "date": "2026-12-01",
+          "items": [
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612010020",
+          "status": "Pending"
+        },
+        {
+          "branch": "020 SBI CIBINONG",
+          "date": "2026-12-01",
+          "items": [
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612010021",
+          "status": "Pending"
+        },
+        {
+          "branch": "011 SBI JGC",
+          "date": "2026-12-01",
+          "items": [
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612010022",
+          "status": "Pending"
+        },
+        {
+          "branch": "004 SBI PONDOK RANJI",
+          "date": "2026-12-01",
+          "items": [
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612010023",
+          "status": "Pending"
+        },
+        {
+          "branch": "002 SBI GROGOL",
+          "date": "2026-12-01",
+          "items": [
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612010024",
+          "status": "Pending"
+        },
+        {
+          "branch": "028 SBI CIKEAS",
+          "date": "2026-12-02",
+          "items": [
+            {
+              "deliverQty": 1,
+              "name": "001 - UDANG MARINADE",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - DAUN BAWANG",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - GENJER",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (5 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JAGUNG MADU",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - JERUK NIPIS",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JERUK PERAS",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - KANGKUNG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (10 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - KOL",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - PETE",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (5 Pcs)"
+            },
+            {
+              "deliverQty": 4,
+              "name": "002 - SELADA AIR",
+              "qty": 4,
+              "requestQty": 4,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "002 - TERONG HIJAU",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - TIMUN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - BUMBU TELUR BARENDO",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (440 Gr)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - DAUN SALAM",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - KK BUMBU KANGKUNG / GENJER",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (1488 Gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - KREMESAN",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (1Kg)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - PREMIX JUKUT",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (75 gr)"
+            },
+            {
+              "deliverQty": 8,
+              "name": "004 - KELAPA FRESH THAI + STAMP",
+              "qty": 8,
+              "requestQty": 8,
+              "unit": "Buah"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612020025",
+          "status": "Pending"
+        },
+        {
+          "branch": "020 SBI CIBINONG",
+          "date": "2026-12-02",
+          "items": [
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612020026",
+          "status": "Pending"
+        },
+        {
+          "branch": "009 SBI JELUPANG",
+          "date": "2026-12-02",
+          "items": [
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612020027",
+          "status": "Pending"
+        },
+        {
+          "branch": "007 SBI PARUNG",
+          "date": "2026-12-02",
+          "items": [
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612020028",
+          "status": "Pending"
+        },
+        {
+          "branch": "016 SBI SAWANGAN",
+          "date": "2026-12-02",
+          "items": [
+            {
+              "deliverQty": 2,
+              "name": "001 - AMPELA UNGKEP",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (150 gr)"
+            },
+            {
+              "deliverQty": 4,
+              "name": "001 - ATI AMPELA UNGKEP",
+              "qty": 4,
+              "requestQty": 4,
+              "unit": "Pack (75 gr)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 50,
+              "name": "001 - IGA UNGKEP",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "001 - PARU UNGKEP",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (160 gr)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "001 - TELUR",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "001 - UDANG MARINADE",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - DAUN BAWANG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - GENJER",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (5 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JAGUNG MADU",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - JERUK LIMO",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - JERUK NIPIS",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - KANGKUNG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (10 Ikat)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - KEMANGI",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - KOL",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "002 - SELADA AIR",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - TIMUN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - TOMAT HIJAU",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack@500Gr"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - TOMAT MERAH",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "004 - KELAPA FRESH THAI + STAMP",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Buah"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612020029",
+          "status": "Pending"
+        },
+        {
+          "branch": "012 SBI JATIWARNA",
+          "date": "2026-12-02",
+          "items": [
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612020030",
+          "status": "Pending"
+        },
+        {
+          "branch": "019 SBI DRAMAGA",
+          "date": "2026-12-02",
+          "items": [
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612020031",
+          "status": "Pending"
+        },
+        {
+          "branch": "011 SBI JGC",
+          "date": "2026-12-02",
+          "items": [
+            {
+              "deliverQty": 2,
+              "name": "001 - AMPELA UNGKEP",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (150 gr)"
+            },
+            {
+              "deliverQty": 4,
+              "name": "001 - ATI AMPELA UNGKEP",
+              "qty": 4,
+              "requestQty": 4,
+              "unit": "Pack (75 gr)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 50,
+              "name": "001 - IGA UNGKEP",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "001 - PARU UNGKEP",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (160 gr)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "001 - TELUR",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "001 - UDANG MARINADE",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - DAUN BAWANG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - GENJER",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (5 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JAGUNG MADU",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - JERUK NIPIS",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - KANGKUNG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (10 Ikat)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - KEMANGI",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - KOL",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "002 - SELADA AIR",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - TIMUN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "004 - KELAPA FRESH THAI + STAMP",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Buah"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612020032",
+          "status": "Pending"
+        },
+        {
+          "branch": "015 SBI CIBUBUR",
+          "date": "2026-12-02",
+          "items": [
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 15,
+              "name": "001 - TELUR",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "001 - UDANG MARINADE",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - DAUN BAWANG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - GENJER",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (5 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JAGUNG MADU",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - JERUK LIMO",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - JERUK NIPIS",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - KANGKUNG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (10 Ikat)"
+            },
+            {
+              "deliverQty": 0.5,
+              "name": "002 - KEMANGI",
+              "qty": 0.5,
+              "requestQty": 0.5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - KOL",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 7,
+              "name": "002 - SELADA AIR",
+              "qty": 7,
+              "requestQty": 7,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - TIMUN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612020033",
+          "status": "Pending"
+        },
+        {
+          "branch": "022 SBI PESANGGRAHAN",
+          "date": "2026-12-02",
+          "items": [
+            {
+              "deliverQty": 15,
+              "name": "001 - TELUR",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "001 - UDANG MARINADE",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - DAUN BAWANG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - GENJER",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (5 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JAGUNG MADU",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - JERUK LIMO",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - JERUK NIPIS",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - KANGKUNG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (10 Ikat)"
+            },
+            {
+              "deliverQty": 0.5,
+              "name": "002 - KEMANGI",
+              "qty": 0.5,
+              "requestQty": 0.5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - KOL",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 7,
+              "name": "002 - SELADA AIR",
+              "qty": 7,
+              "requestQty": 7,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - TIMUN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 4,
+              "name": "003 - BKW BUMBU BAKWAN",
+              "qty": 4,
+              "requestQty": 4,
+              "unit": "Pack (58gr)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "003 - BUMBU TELUR BARENDO",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (440 Gr)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612020034",
+          "status": "Pending"
+        },
+        {
+          "branch": "004 SBI PONDOK RANJI",
+          "date": "2026-12-02",
+          "items": [
+            {
+              "deliverQty": 2,
+              "name": "001 - AMPELA UNGKEP",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (150 gr)"
+            },
+            {
+              "deliverQty": 4,
+              "name": "001 - ATI AMPELA UNGKEP",
+              "qty": 4,
+              "requestQty": 4,
+              "unit": "Pack (75 gr)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 50,
+              "name": "001 - IGA UNGKEP",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "001 - PARU UNGKEP",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (160 gr)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "001 - TELUR",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "001 - UDANG MARINADE",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - DAUN BAWANG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - GENJER",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (5 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JAGUNG MADU",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - JERUK NIPIS",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - KANGKUNG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (10 Ikat)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - KEMANGI",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - KOL",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "002 - SELADA AIR",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - TIMUN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - TOMAT MERAH",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "004 - KELAPA FRESH THAI + STAMP",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Buah"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612020035",
+          "status": "Pending"
+        },
+        {
+          "branch": "002 SBI GROGOL",
+          "date": "2026-12-02",
+          "items": [
+            {
+              "deliverQty": 2,
+              "name": "001 - AMPELA UNGKEP",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (150 gr)"
+            },
+            {
+              "deliverQty": 4,
+              "name": "001 - ATI AMPELA UNGKEP",
+              "qty": 4,
+              "requestQty": 4,
+              "unit": "Pack (75 gr)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 50,
+              "name": "001 - IGA UNGKEP",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "001 - PARU UNGKEP",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (160 gr)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "001 - TELUR",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "001 - UDANG MARINADE",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - DAUN BAWANG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - GENJER",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (5 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JAGUNG MADU",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - JERUK NIPIS",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - KANGKUNG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (10 Ikat)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - KEMANGI",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - KOL",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "002 - SELADA AIR",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - TIMUN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - TOMAT MERAH",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "004 - KELAPA FRESH THAI + STAMP",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Buah"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612020036",
+          "status": "Pending"
+        },
+        {
+          "branch": "009 SBI JELUPANG",
+          "date": "2026-12-03",
+          "items": [
+            {
+              "deliverQty": 1,
+              "name": "005 - GELAS TAKEAWAY",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Dus (1000 Pcs)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "008 - HAND GLOVES",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack"
+            },
+            {
+              "deliverQty": 5,
+              "name": "008 - PLASTIK KANTONG SAMPAH 40x60",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612030040",
+          "status": "Pending"
+        },
+        {
+          "branch": "029 SBI ALAM SUTRA",
+          "date": "2026-12-03",
+          "items": [
+            {
+              "deliverQty": 50,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 150,
+              "name": "001 - IGA UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 50,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack 90g"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAOS KANGKUNG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (3 Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612030041",
+          "status": "Pending"
+        },
+        {
+          "branch": "042 SBI VETERAN",
+          "date": "2026-12-03",
+          "items": [
+            {
+              "deliverQty": 50,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 150,
+              "name": "001 - IGA UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 50,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack 90g"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAOS KANGKUNG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (3 Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612030042",
+          "status": "Pending"
+        },
+        {
+          "branch": "023 SBI GADING SERPONG",
+          "date": "2026-12-03",
+          "items": [
+            {
+              "deliverQty": 50,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 150,
+              "name": "001 - IGA UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 50,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack 90g"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAOS KANGKUNG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (3 Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612030043",
+          "status": "Pending"
+        },
+        {
+          "branch": "003 SBI SERANG",
+          "date": "2026-12-03",
+          "items": [
+            {
+              "deliverQty": 50,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 150,
+              "name": "001 - IGA UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 50,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack 90g"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAOS KANGKUNG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (3 Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612030044",
+          "status": "Pending"
+        },
+        {
+          "branch": "013 SBI CIATER",
+          "date": "2026-12-03",
+          "items": [
+            {
+              "deliverQty": 50,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 150,
+              "name": "001 - IGA UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 50,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack 90g"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAOS KANGKUNG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (3 Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612030045",
+          "status": "Pending"
+        },
+        {
+          "branch": "035 SBI BINTARO",
+          "date": "2026-12-03",
+          "items": [
+            {
+              "deliverQty": 50,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 150,
+              "name": "001 - IGA UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 50,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack 90g"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAOS KANGKUNG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (3 Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612030046",
+          "status": "Pending"
+        },
+        {
+          "branch": "028 SBI CIKEAS",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 1,
+              "name": "001 - UDANG MARINADE",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - DAUN BAWANG",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - GENJER",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (5 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JAGUNG MADU",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - JERUK NIPIS",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JERUK PERAS",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - KANGKUNG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (10 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - KOL",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - PETE",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (5 Pcs)"
+            },
+            {
+              "deliverQty": 4,
+              "name": "002 - SELADA AIR",
+              "qty": 4,
+              "requestQty": 4,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "002 - TERONG HIJAU",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - TIMUN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - BUMBU TELUR BARENDO",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (440 Gr)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - DAUN SALAM",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - KK BUMBU KANGKUNG / GENJER",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (1488 Gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - KREMESAN",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (1Kg)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - PREMIX JUKUT",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (75 gr)"
+            },
+            {
+              "deliverQty": 8,
+              "name": "004 - KELAPA FRESH THAI + STAMP",
+              "qty": 8,
+              "requestQty": 8,
+              "unit": "Buah"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040011",
+          "status": "Pending"
+        },
+        {
+          "branch": "028 SBI CIKEAS",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 1,
+              "name": "001 - UDANG MARINADE",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - DAUN BAWANG",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - GENJER",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (5 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JAGUNG MADU",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - JERUK NIPIS",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JERUK PERAS",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - KANGKUNG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (10 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - KOL",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - PETE",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (5 Pcs)"
+            },
+            {
+              "deliverQty": 4,
+              "name": "002 - SELADA AIR",
+              "qty": 4,
+              "requestQty": 4,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "002 - TERONG HIJAU",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - TIMUN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - BUMBU TELUR BARENDO",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (440 Gr)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - DAUN SALAM",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - KK BUMBU KANGKUNG / GENJER",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (1488 Gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - KREMESAN",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (1Kg)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - PREMIX JUKUT",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (75 gr)"
+            },
+            {
+              "deliverQty": 8,
+              "name": "004 - KELAPA FRESH THAI + STAMP",
+              "qty": 8,
+              "requestQty": 8,
+              "unit": "Buah"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040012",
+          "status": "Pending"
+        },
+        {
+          "branch": "001 SBI PETA BARAT",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040014",
+          "status": "Pending"
+        },
+        {
+          "branch": "030 SBI SENEN",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040015",
+          "status": "Pending"
+        },
+        {
+          "branch": "033 SBI PAMULANG",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040016",
+          "status": "Pending"
+        },
+        {
+          "branch": "029 SBI ALAM SUTRA",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040017",
+          "status": "Pending"
+        },
+        {
+          "branch": "042 SBI VETERAN",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040018",
+          "status": "Pending"
+        },
+        {
+          "branch": "023 SBI GADING SERPONG",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040019",
+          "status": "Pending"
+        },
+        {
+          "branch": "003 SBI SERANG",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040020",
+          "status": "Pending"
+        },
+        {
+          "branch": "013 SBI CIATER",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040021",
+          "status": "Pending"
+        },
+        {
+          "branch": "035 SBI BINTARO",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040022",
+          "status": "Pending"
+        },
+        {
+          "branch": "041 SBI DAKOTA-BANDUNG",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 40,
+              "name": "003 - TEMPE MENDOAN",
+              "qty": 40,
+              "requestQty": 40,
+              "unit": "Pack (200 gr)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040023",
+          "status": "Pending"
+        },
+        {
+          "branch": "043 SBI BEC-BANDUNG",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 20,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 300,
+              "name": "001 - IGA UNGKEP",
+              "qty": 300,
+              "requestQty": 300,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 16,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 16,
+              "requestQty": 16,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - PREMIX BARENDO",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 7,
+              "name": "003 - SAOS KANGKUNG",
+              "qty": 7,
+              "requestQty": 7,
+              "unit": "Pack (3 Kg)"
+            },
+            {
+              "deliverQty": 6,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 6,
+              "requestQty": 6,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 11,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 11,
+              "requestQty": 11,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040024",
+          "status": "Pending"
+        },
+        {
+          "branch": "041 SBI DAKOTA-BANDUNG",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 100,
+              "name": "001 - IGA UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "001 - PARU UNGKEP",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (160 gr)"
+            },
+            {
+              "deliverQty": 6,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 6,
+              "requestQty": 6,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - PREMIX BARENDO",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 3,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 3,
+              "requestQty": 3,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 3,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 3,
+              "requestQty": 3,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040025",
+          "status": "Pending"
+        },
+        {
+          "branch": "013 SBI LAMPUNG",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040026",
+          "status": "Pending"
+        },
+        {
+          "branch": "043 SBI BEC-BANDUNG",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 60,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 60,
+              "requestQty": 60,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 40,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 40,
+              "requestQty": 40,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040027",
+          "status": "Pending"
+        },
+        {
+          "branch": "041 SBI DAKOTA-BANDUNG",
+          "date": "2026-12-04",
+          "items": [
+            {
+              "deliverQty": 35,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 35,
+              "requestQty": 35,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612040028",
+          "status": "Pending"
+        },
+        {
+          "branch": "028 SBI CIKEAS",
+          "date": "2026-12-05",
+          "items": [
+            {
+              "deliverQty": 1,
+              "name": "001 - UDANG MARINADE",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - DAUN BAWANG",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - GENJER",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (5 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JAGUNG MADU",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - JERUK NIPIS",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JERUK PERAS",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - KANGKUNG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (10 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - KOL",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - PETE",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (5 Pcs)"
+            },
+            {
+              "deliverQty": 4,
+              "name": "002 - SELADA AIR",
+              "qty": 4,
+              "requestQty": 4,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "002 - TERONG HIJAU",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - TIMUN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - BUMBU TELUR BARENDO",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (440 Gr)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - DAUN SALAM",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - KK BUMBU KANGKUNG / GENJER",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (1488 Gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - KREMESAN",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (1Kg)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - PREMIX JUKUT",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (75 gr)"
+            },
+            {
+              "deliverQty": 8,
+              "name": "004 - KELAPA FRESH THAI + STAMP",
+              "qty": 8,
+              "requestQty": 8,
+              "unit": "Buah"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612050029",
+          "status": "Pending"
+        },
+        {
+          "branch": "002 SBI GROGOL",
+          "date": "2026-12-05",
+          "items": [
+            {
+              "deliverQty": 20,
+              "name": "001 - AMPELA UNGKEP",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (150 gr)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 450,
+              "name": "001 - IGA UNGKEP",
+              "qty": 450,
+              "requestQty": 450,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 45,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 45,
+              "requestQty": 45,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 50,
+              "name": "001 - PARU UNGKEP",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack (160 gr)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack 90g"
+            },
+            {
+              "deliverQty": 8,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 8,
+              "requestQty": 8,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "003 - PREMIX BARENDO",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAOS KANGKUNG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (3 Kg)"
+            },
+            {
+              "deliverQty": 3,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 3,
+              "requestQty": 3,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 6,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 6,
+              "requestQty": 6,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612050030",
+          "status": "Pending"
+        },
+        {
+          "branch": "011 SBI JGC",
+          "date": "2026-12-05",
+          "items": [
+            {
+              "deliverQty": 20,
+              "name": "001 - ATI AMPELA UNGKEP",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (75 gr)"
+            },
+            {
+              "deliverQty": 80,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 80,
+              "requestQty": 80,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 300,
+              "name": "001 - IGA UNGKEP",
+              "qty": 300,
+              "requestQty": 300,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 80,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "qty": 80,
+              "requestQty": 80,
+              "unit": "Pack 90g"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 6,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 6,
+              "requestQty": 6,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAOS KANGKUNG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (3 Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 7,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 7,
+              "requestQty": 7,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612050031",
+          "status": "Pending"
+        },
+        {
+          "branch": "005 SBI DUREN SAWIT",
+          "date": "2026-12-05",
+          "items": [
+            {
+              "deliverQty": 15,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 30,
+              "name": "001 - IGA UNGKEP",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 15,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Pack 90g"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAOS KANGKUNG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (3 Kg)"
+            },
+            {
+              "deliverQty": 3,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 3,
+              "requestQty": 3,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612050032",
+          "status": "Pending"
+        },
+        {
+          "branch": "031 SBI SLIPI",
+          "date": "2026-12-05",
+          "items": [
+            {
+              "deliverQty": 250,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 250,
+              "requestQty": 250,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 250,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 250,
+              "requestQty": 250,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 45,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 45,
+              "requestQty": 45,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 42,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 42,
+              "requestQty": 42,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 45,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 45,
+              "requestQty": 45,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612050033",
+          "status": "Pending"
+        },
+        {
+          "branch": "006 SBI KALIABANG",
+          "date": "2026-12-05",
+          "items": [
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612050034",
+          "status": "Pending"
+        },
+        {
+          "branch": "005 SBI DUREN SAWIT",
+          "date": "2026-12-05",
+          "items": [
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612050035",
+          "status": "Pending"
+        },
+        {
+          "branch": "011 SBI JGC",
+          "date": "2026-12-05",
+          "items": [
+            {
+              "deliverQty": 250,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 250,
+              "requestQty": 250,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 35,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 35,
+              "requestQty": 35,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612050036",
+          "status": "Pending"
+        },
+        {
+          "branch": "002 SBI GROGOL",
+          "date": "2026-12-05",
+          "items": [
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 300,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 300,
+              "requestQty": 300,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 45,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 45,
+              "requestQty": 45,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 35,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 35,
+              "requestQty": 35,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 40,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 40,
+              "requestQty": 40,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612050037",
+          "status": "Pending"
+        },
+        {
+          "branch": "021 SBI KAPUK",
+          "date": "2026-12-05",
+          "items": [
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612050039",
+          "status": "Pending"
+        },
+        {
+          "branch": "028 SBI CIKEAS",
+          "date": "2026-12-07",
+          "items": [
+            {
+              "deliverQty": 1,
+              "name": "001 - UDANG MARINADE",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - DAUN BAWANG",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - GENJER",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (5 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JAGUNG MADU",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - JERUK NIPIS",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JERUK PERAS",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - KANGKUNG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (10 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - KOL",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - PETE",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (5 Pcs)"
+            },
+            {
+              "deliverQty": 4,
+              "name": "002 - SELADA AIR",
+              "qty": 4,
+              "requestQty": 4,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "002 - TERONG HIJAU",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - TIMUN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - BUMBU TELUR BARENDO",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (440 Gr)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - DAUN SALAM",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - KK BUMBU KANGKUNG / GENJER",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (1488 Gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - KREMESAN",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (1Kg)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - PREMIX JUKUT",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (75 gr)"
+            },
+            {
+              "deliverQty": 8,
+              "name": "004 - KELAPA FRESH THAI + STAMP",
+              "qty": 8,
+              "requestQty": 8,
+              "unit": "Buah"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612070011",
+          "status": "Pending"
+        },
+        {
+          "branch": "031 SBI SLIPI",
+          "date": "2026-12-07",
+          "items": [
+            {
+              "deliverQty": 250,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 250,
+              "requestQty": 250,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 250,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 250,
+              "requestQty": 250,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 45,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 45,
+              "requestQty": 45,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 42,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 42,
+              "requestQty": 42,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 45,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 45,
+              "requestQty": 45,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612070013",
+          "status": "Pending"
+        },
+        {
+          "branch": "031 SBI SLIPI",
+          "date": "2026-12-07",
+          "items": [
+            {
+              "deliverQty": 20,
+              "name": "001 - AMPELA UNGKEP",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (150 gr)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 450,
+              "name": "001 - IGA UNGKEP",
+              "qty": 450,
+              "requestQty": 450,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 45,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 45,
+              "requestQty": 45,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 50,
+              "name": "001 - PARU UNGKEP",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack (160 gr)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack 90g"
+            },
+            {
+              "deliverQty": 8,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 8,
+              "requestQty": 8,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "003 - PREMIX BARENDO",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAOS KANGKUNG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (3 Kg)"
+            },
+            {
+              "deliverQty": 3,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 3,
+              "requestQty": 3,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 6,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 6,
+              "requestQty": 6,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612070014",
+          "status": "Pending"
+        },
+        {
+          "branch": "006 SBI KALIABANG",
+          "date": "2026-12-07",
+          "items": [
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612070015",
+          "status": "Pending"
+        },
+        {
+          "branch": "005 SBI DUREN SAWIT",
+          "date": "2026-12-07",
+          "items": [
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612070016",
+          "status": "Pending"
+        },
+        {
+          "branch": "011 SBI JGC",
+          "date": "2026-12-07",
+          "items": [
+            {
+              "deliverQty": 250,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 250,
+              "requestQty": 250,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 35,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 35,
+              "requestQty": 35,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612070017",
+          "status": "Pending"
+        },
+        {
+          "branch": "002 SBI GROGOL",
+          "date": "2026-12-07",
+          "items": [
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 300,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 300,
+              "requestQty": 300,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 45,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 45,
+              "requestQty": 45,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 35,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 35,
+              "requestQty": 35,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 40,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 40,
+              "requestQty": 40,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612070018",
+          "status": "Pending"
+        },
+        {
+          "branch": "021 SBI KAPUK",
+          "date": "2026-12-07",
+          "items": [
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612070020",
+          "status": "Pending"
+        },
+        {
+          "branch": "Belum diketahui (gagal dibuka)",
+          "date": "2026-12-12",
+          "items": [],
+          "note": "Gagal dibuka: View Transfer Request Not Found (#404), dimuat ulang sekali hasil sama. Destination dan item belum diketahui.",
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612120043",
+          "status": "Pending"
+        },
+        {
+          "branch": "022 SBI PESANGGRAHAN",
+          "date": "2026-12-27",
+          "items": [
+            {
+              "deliverQty": 15,
+              "name": "001 - TELUR",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "001 - UDANG MARINADE",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - DAUN BAWANG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - GENJER",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (5 Ikat)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - JAGUNG MADU",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - JERUK LIMO",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - JERUK NIPIS",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - KANGKUNG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (10 Ikat)"
+            },
+            {
+              "deliverQty": 0.5,
+              "name": "002 - KEMANGI",
+              "qty": 0.5,
+              "requestQty": 0.5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - KOL",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 7,
+              "name": "002 - SELADA AIR",
+              "qty": 7,
+              "requestQty": 7,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - TIMUN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 4,
+              "name": "003 - BKW BUMBU BAKWAN",
+              "qty": 4,
+              "requestQty": 4,
+              "unit": "Pack (58gr)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "003 - BUMBU TELUR BARENDO",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (440 Gr)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - KK BUMBU KANGKUNG / GENJER",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (1488 Gr)"
+            },
+            {
+              "deliverQty": 3,
+              "name": "003 - TAHU UNGKEP",
+              "qty": 3,
+              "requestQty": 3,
+              "unit": "Pack (10 Pcs)"
+            },
+            {
+              "deliverQty": 3,
+              "name": "003 - TEMPE",
+              "qty": 3,
+              "requestQty": 3,
+              "unit": "Papan"
+            },
+            {
+              "deliverQty": 5,
+              "name": "004 - KELAPA FRESH THAI + STAMP",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Buah"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612270020",
+          "status": "Pending"
+        },
+        {
+          "branch": "003 SBI SERANG",
+          "date": "2026-12-27",
+          "items": [
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612270021",
+          "status": "Pending"
+        },
+        {
+          "branch": "012 SBI JATIWARNA",
+          "date": "2026-12-27",
+          "items": [
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612270022",
+          "status": "Pending"
+        },
+        {
+          "branch": "019 SBI DRAMAGA",
+          "date": "2026-12-27",
+          "items": [
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612270023",
+          "status": "Pending"
+        },
+        {
+          "branch": "025 SBI SUNSET ROAD",
+          "date": "2026-12-28",
+          "items": [
+            {
+              "deliverQty": 2,
+              "name": "002 - BAWANG MERAH KUPAS",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - CABE MERAH BESAR",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - CABE RAWIT MERAH",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack@1Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - DAUN BAWANG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - JERUK NIPIS",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - KANGKUNG",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (10 Ikat)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "002 - KEMANGI",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - KOL",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 5,
+              "name": "002 - SELADA AIR",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "002 - TIMUN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - TOMAT HIJAU",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack@500Gr"
+            },
+            {
+              "deliverQty": 2,
+              "name": "002 - TOMAT MERAH",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack@1Kg"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612280050",
+          "status": "Pending"
+        },
+        {
+          "branch": "043 SBI BEC-BANDUNG",
+          "date": "2026-12-28",
+          "destinationRaw": "SBI BEC-BANDUNG",
+          "items": [
+            {
+              "deliverQty": 40,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 40,
+              "requestQty": 40,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 110,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 110,
+              "requestQty": 110,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612280051",
+          "status": "Pending"
+        },
+        {
+          "branch": "043 SBI BEC-BANDUNG",
+          "date": "2026-12-28",
+          "destinationRaw": "SBI BEC-BANDUNG",
+          "items": [
+            {
+              "deliverQty": 40,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 40,
+              "requestQty": 40,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 65,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 65,
+              "requestQty": 65,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612280052",
+          "status": "Pending"
+        },
+        {
+          "branch": "011 SBI JGC",
+          "date": "2026-12-28",
+          "destinationRaw": "SBI JGC",
+          "items": [
+            {
+              "deliverQty": 1,
+              "name": "003 - GULA PASIR",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Karung (50 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612280053",
+          "status": "Pending"
+        },
+        {
+          "branch": "031 SBI SLIPI",
+          "date": "2026-12-28",
+          "items": [
+            {
+              "deliverQty": 20,
+              "name": "001 - AMPELA UNGKEP",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (150 gr)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 450,
+              "name": "001 - IGA UNGKEP",
+              "qty": 450,
+              "requestQty": 450,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 45,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 45,
+              "requestQty": 45,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 50,
+              "name": "001 - PARU UNGKEP",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack (160 gr)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack 90g"
+            },
+            {
+              "deliverQty": 8,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 8,
+              "requestQty": 8,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "003 - PREMIX BARENDO",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAOS KANGKUNG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (3 Kg)"
+            },
+            {
+              "deliverQty": 3,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 3,
+              "requestQty": 3,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 6,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 6,
+              "requestQty": 6,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612280054",
+          "status": "Pending"
+        },
+        {
+          "branch": "006 SBI KALIABANG",
+          "date": "2026-12-28",
+          "items": [
+            {
+              "deliverQty": 15,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 30,
+              "name": "001 - IGA UNGKEP",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 15,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Pack 90g"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAOS KANGKUNG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (3 Kg)"
+            },
+            {
+              "deliverQty": 3,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 3,
+              "requestQty": 3,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612280055",
+          "status": "Pending"
+        },
+        {
+          "branch": "002 SBI GROGOL",
+          "date": "2026-12-28",
+          "items": [
+            {
+              "deliverQty": 20,
+              "name": "001 - AMPELA UNGKEP",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (150 gr)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 450,
+              "name": "001 - IGA UNGKEP",
+              "qty": 450,
+              "requestQty": 450,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 45,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 45,
+              "requestQty": 45,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 50,
+              "name": "001 - PARU UNGKEP",
+              "qty": 50,
+              "requestQty": 50,
+              "unit": "Pack (160 gr)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack 90g"
+            },
+            {
+              "deliverQty": 8,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 8,
+              "requestQty": 8,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 2,
+              "name": "003 - PREMIX BARENDO",
+              "qty": 2,
+              "requestQty": 2,
+              "unit": "Pack (500 Gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAOS KANGKUNG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (3 Kg)"
+            },
+            {
+              "deliverQty": 3,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 3,
+              "requestQty": 3,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 6,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 6,
+              "requestQty": 6,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612280056",
+          "status": "Pending"
+        },
+        {
+          "branch": "011 SBI JGC",
+          "date": "2026-12-28",
+          "items": [
+            {
+              "deliverQty": 20,
+              "name": "001 - ATI AMPELA UNGKEP",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (75 gr)"
+            },
+            {
+              "deliverQty": 80,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 80,
+              "requestQty": 80,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 300,
+              "name": "001 - IGA UNGKEP",
+              "qty": 300,
+              "requestQty": 300,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 30,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 80,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "qty": 80,
+              "requestQty": 80,
+              "unit": "Pack 90g"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 6,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 6,
+              "requestQty": 6,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAOS KANGKUNG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (3 Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 7,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 7,
+              "requestQty": 7,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612280057",
+          "status": "Pending"
+        },
+        {
+          "branch": "005 SBI DUREN SAWIT",
+          "date": "2026-12-28",
+          "items": [
+            {
+              "deliverQty": 15,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Pack 3pcs"
+            },
+            {
+              "deliverQty": 30,
+              "name": "001 - IGA UNGKEP",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "deliverQty": 15,
+              "name": "001 - KULIT UNGKEP",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Pack 90g"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (540 gr)"
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAOS KANGKUNG",
+              "qty": 5,
+              "requestQty": 5,
+              "unit": "Pack (3 Kg)"
+            },
+            {
+              "deliverQty": 3,
+              "name": "003 - TEPUNG BAKWAN",
+              "qty": 3,
+              "requestQty": 3,
+              "unit": "Pack (5 Kg)"
+            },
+            {
+              "deliverQty": 1,
+              "name": "003 - TEPUNG TERONG",
+              "qty": 1,
+              "requestQty": 1,
+              "unit": "Pack (5 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612280058",
+          "status": "Pending"
+        },
+        {
+          "branch": "031 SBI SLIPI",
+          "date": "2026-12-28",
+          "destinationRaw": "SBI SLIPI",
+          "items": [
+            {
+              "deliverQty": 250,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 250,
+              "requestQty": 250,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 250,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 250,
+              "requestQty": 250,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 45,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 45,
+              "requestQty": 45,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 42,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 42,
+              "requestQty": 42,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 25,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 25,
+              "requestQty": 25,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 45,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 45,
+              "requestQty": 45,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612280059",
+          "status": "Pending"
+        },
+        {
+          "branch": "006 SBI KALIABANG",
+          "date": "2026-12-28",
+          "destinationRaw": "SBI KALIABANG",
+          "items": [
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 150,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 150,
+              "requestQty": 150,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612280060",
+          "status": "Pending"
+        },
+        {
+          "branch": "005 SBI DUREN SAWIT",
+          "date": "2026-12-28",
+          "destinationRaw": "SBI DUREN SAWIT",
+          "items": [
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612280061",
+          "status": "Pending"
+        },
+        {
+          "branch": "011 SBI JGC",
+          "date": "2026-12-28",
+          "destinationRaw": "SBI JGC",
+          "items": [
+            {
+              "deliverQty": 250,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 250,
+              "requestQty": 250,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 35,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 35,
+              "requestQty": 35,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 15,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 15,
+              "requestQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 30,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 30,
+              "requestQty": 30,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612280062",
+          "status": "Pending"
+        },
+        {
+          "branch": "002 SBI GROGOL",
+          "date": "2026-12-28",
+          "destinationRaw": "SBI GROGOL",
+          "items": [
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 300,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 300,
+              "requestQty": 300,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 45,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 45,
+              "requestQty": 45,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 35,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 35,
+              "requestQty": 35,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 20,
+              "requestQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 40,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 40,
+              "requestQty": 40,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612280063",
+          "status": "Pending"
+        },
+        {
+          "branch": "021 SBI KAPUK",
+          "date": "2026-12-28",
+          "destinationRaw": "SBI KAPUK",
+          "items": [
+            {
+              "deliverQty": 200,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "qty": 200,
+              "requestQty": 200,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 100,
+              "name": "001 - AYAM UNGKEP",
+              "qty": 100,
+              "requestQty": 100,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL BARRA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL DADAK RAMPAI",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL GAJJA",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "deliverQty": 10,
+              "name": "003 - SAMBAL LAMONGAN",
+              "qty": 10,
+              "requestQty": 10,
+              "unit": "Pack (1 Kg)"
+            }
+          ],
+          "origin": "CENTRAL KITCHEN & DC",
+          "reference": "TF202612280064",
+          "status": "Pending"
+        }
+      ],
+      "documentsCheckedDate": "2026-12-28",
       "executions": [],
       "name": "PT Sambal Bakar Indonesia",
       "pendingSnapshot": {
         "checkedDate": "2026-12-28",
         "destinations": [
           "001 SBI PETA BARAT",
-          "002 SBI CIBUBUR",
+          "002 SBI GROGOL",
+          "003 SBI SERANG",
           "004 SBI PONDOK RANJI",
-          "006 SBI DRAMAGA",
+          "005 SBI DUREN SAWIT",
+          "006 SBI KALIABANG",
           "007 SBI PARUNG",
           "009 SBI JELUPANG",
-          "010 SBI CONDET",
-          "011 SBI GDC",
-          "012 SBI SLIPI",
+          "011 SBI JGC",
+          "012 SBI JATIWARNA",
           "013 SBI CIATER",
-          "015 SBI BEKASI",
+          "013 SBI LAMPUNG",
+          "015 SBI CIBUBUR",
           "016 SBI SAWANGAN",
-          "018 SBI PEJATEN",
+          "019 SBI DRAMAGA",
           "020 SBI CIBINONG",
-          "021 SBI JGC",
-          "022 SBI CIKARANG",
+          "021 SBI KAPUK",
+          "022 SBI PESANGGRAHAN",
           "023 SBI GADING SERPONG",
-          "026 SBI SUKASARI",
-          "027 SBI DEPOK",
-          "028 SBI SERANG",
+          "025 SBI SUNSET ROAD",
+          "028 SBI CIKEAS",
           "029 SBI ALAM SUTRA",
           "030 SBI SENEN",
-          "031 SBI KAPUK",
-          "032 SBI SERPONG",
+          "031 SBI SLIPI",
           "033 SBI PAMULANG",
           "035 SBI BINTARO",
-          "036 SBI KALIABANG",
-          "037 SBI DUREN SAWIT",
-          "038 SBI JATIWARNA",
-          "039 SBI CIKEAS",
-          "040 SBI GROGOL",
           "041 SBI DAKOTA-BANDUNG",
           "042 SBI VETERAN",
           "043 SBI BEC-BANDUNG"

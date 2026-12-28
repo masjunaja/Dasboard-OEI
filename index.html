@@ -251,6 +251,13 @@
         line-height: 1.1; font-variant-numeric: tabular-nums;
       }
       .item-name { margin-top: 4px; font-size: 14px; font-weight: 500; line-height: 1.4; }
+      /* Total item banyak jenis (SBI 58 item): baris ringkas, sisanya dibuka tombol */
+      .item-grid.compact { gap: 8px; }
+      .item-grid.compact .item-card { padding: 10px 14px; }
+      .item-grid.compact .item-qty { font-size: 22px; }
+      .item-grid.compact .item-name { margin-top: 2px; }
+      .item-extra[hidden] { display: none; }
+      .show-more { margin-top: 12px; }
 
       /* Rekap cabang & tanggal */
       .recap-grid { margin-top: 40px; display: grid; gap: 40px; }
@@ -258,6 +265,11 @@
         .recap-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
       }
       .recap-list { margin-top: 12px; display: grid; gap: 4px; }
+      /* Cabang banyak (SBI 29): rekap bertumpuk, baris cabang dua kolom di layar lebar */
+      .recap-grid.many { grid-template-columns: 1fr; gap: 32px; }
+      @media (min-width: 768px) {
+        .recap-grid.many .recap-list { grid-template-columns: 1fr 1fr; gap: 4px 32px; }
+      }
 
       /* Daftar dokumen */
       .docs-section { margin-top: 48px; }
@@ -450,6 +462,26 @@
         });
       }
       function documents() { return brandData().documents || []; }
+      function failedDocs() {
+        return documents().filter(function (d) { return !(d.items || []).length; });
+      }
+      function readableDocs() {
+        return documents().filter(function (d) { return (d.items || []).length > 0; });
+      }
+      // Detail lengkap: dokumen terbaca mencakup seluruh total snapshot
+      // (SBI 87/87). OEI detail lama 47 dari snapshot 50, jadi belum lengkap.
+      function detailComplete() {
+        var snap = brandData().pendingSnapshot;
+        return !!(snap && Number(snap.total) > 0 && documents().length >= Number(snap.total));
+      }
+      // Satuan campuran (Kg, Pack, Buah, ...): qty antar item tidak dijumlah.
+      function mixedUnits() {
+        var units = {};
+        documents().forEach(function (d) {
+          (d.items || []).forEach(function (i) { units[i.unit || 'pack'] = true; });
+        });
+        return Object.keys(units).length > 1;
+      }
       function docTotalQty(doc) {
         if (typeof doc.totalQty === 'number') return doc.totalQty;
         return (doc.items || []).reduce(function (s, i) { return s + (Number(i.qty) || 0); }, 0);
@@ -620,13 +652,23 @@
           var originNote = snap.origin
             ? ' Asal ' + snap.origin
               + ((snap.destinations || []).length
-                  ? ' ke ' + snap.destinations.length + ' cabang tujuan' : '') + '.'
+                  ? ' ke ' + snap.destinations.length + ' cabang tujuan'
+                    + (detailComplete() ? ' terbaca' : '') : '') + '.'
             : '';
+          var detailNote = '';
+          if (detailComplete()) {
+            detailNote = ' Detail ' + readableDocs().length + ' dokumen terbaca penuh';
+            failedDocs().forEach(function (d) {
+              detailNote += '; ' + d.reference + ' (' + formatDateShort(d.date)
+                + ') gagal dibuka, destination dan itemnya belum diketahui';
+            });
+            detailNote += '.';
+          }
           return '<section class="hero">' + head
             + '<div class="hero-big"><span class="hero-num">' + num(snap.total) + '</span>'
             + '<span class="hero-unit">dokumen Pending</span></div>'
             + '<p class="hero-desc">Filter Additional Information “rtf” + Pending'
-            + esc(range) + '.' + esc(originNote) + esc(note) + '</p>'
+            + esc(range) + '.' + esc(originNote) + esc(detailNote) + esc(note) + '</p>'
             + '<p class="hero-checked">Dicek ulang dari ERP ESB · '
             + formatDate(snap.checkedDate) + '</p>'
             + '</div>' + logo + '</div></section>';
@@ -659,6 +701,8 @@
       // ---------- Pending per tanggal (cek ulang) ----------
       function renderPendingPerDate() {
         var snap = brandData().pendingSnapshot;
+        // Detail lengkap: rekap per tanggal di bawah sudah memuat angka yang sama.
+        if (detailComplete()) return '';
         if (!snap || !(Number(snap.total) > 0) || !(snap.perDate || []).length) return '';
         var perDate = snap.perDate.slice().sort(function (a, b) {
           return a.date < b.date ? -1 : 1;
@@ -702,6 +746,8 @@
       // ---------- Cabang tujuan + detail yang belum dicek ----------
       function renderDestinations() {
         var snap = brandData().pendingSnapshot;
+        // Detail lengkap: rekap per cabang di bawah sudah memuat jumlah per cabang.
+        if (detailComplete()) return '';
         if (!snap || !(snap.destinations || []).length) return '';
         return '<section class="section" aria-labelledby="cabang-tujuan">'
           + '<h2 id="cabang-tujuan">Cabang tujuan · cek ' + formatDate(snap.checkedDate) + '</h2>'
@@ -751,22 +797,43 @@
       function renderItemTotals() {
         var docs = documents();
         if (!docs.length) return '';
+        var items = itemTotals();
+        var compact = items.length > 8;
+        var desc;
+        if (detailComplete()) {
+          desc = 'Dari ' + readableDocs().length + ' dokumen yang terbaca penuh pada cek '
+            + formatDate(brandData().documentsCheckedDate) + '.';
+          failedDocs().forEach(function (d) {
+            desc += ' ' + d.reference + ' gagal dibuka, jadi itemnya tidak ikut dihitung.';
+          });
+          desc += ' Satuan apa adanya per item; Request Qty sama dengan Deliver Qty'
+            + ' karena belum ada GD.';
+        } else {
+          desc = 'Dari ' + docs.length + ' dokumen yang itemnya terbaca'
+            + ' pada cek ' + formatDate(brandData().documentsCheckedDate)
+            + '. Item dokumen di luar snapshot itu belum dibaca pada cek ulang'
+            + (brandData().pendingSnapshot && brandData().pendingSnapshot.checkedDate
+                ? ' ' + formatDateShort(brandData().pendingSnapshot.checkedDate) : '') + '.';
+        }
+        var shown = compact ? 12 : items.length;
         return '<section class="section" aria-labelledby="total-item">'
           + '<h2 id="total-item">Total per item · detail cek ' + checkedShort() + '</h2>'
-          + '<p class="section-desc">Dari ' + docs.length + ' dokumen yang itemnya terbaca'
-          + ' pada cek ' + formatDate(brandData().documentsCheckedDate)
-          + '. Item dokumen di luar snapshot itu belum dibaca pada cek ulang'
-          + (brandData().pendingSnapshot && brandData().pendingSnapshot.checkedDate
-              ? ' ' + formatDateShort(brandData().pendingSnapshot.checkedDate) : '') + '.</p>'
-          + '<ul class="item-grid">'
-          + itemTotals().map(function (item) {
-              return '<li class="card item-card"><div class="item-top">'
+          + '<p class="section-desc">' + esc(desc) + '</p>'
+          + '<ul class="item-grid' + (compact ? ' compact' : '') + '">'
+          + items.map(function (item, idx) {
+              return '<li class="card item-card' + (idx >= shown ? ' item-extra' : '') + '"'
+                + (idx >= shown ? ' hidden' : '') + '><div class="item-top">'
                 + '<span class="item-qty">' + num(item.qty) + '</span>'
                 + '<span class="small dim">' + esc(item.unit) + ' · di ' + item.docs
                 + ' dokumen</span></div>'
                 + '<p class="item-name">' + esc(item.name) + '</p></li>';
             }).join('')
-          + '</ul></section>';
+          + '</ul>'
+          + (compact
+              ? '<button type="button" class="btn-plain show-more" id="toggle-items"'
+                + ' aria-expanded="false">Lihat semua ' + items.length + ' item</button>'
+              : '')
+          + '</section>';
       }
 
       function recap(key) {
@@ -793,12 +860,13 @@
           return '<li><button type="button" class="bar-row' + (active ? ' active' : '') + '"'
             + ' data-filter-' + kind + '="' + esc(r.key) + '" aria-pressed="' + active + '">'
             + '<span class="bar-head"><span class="bar-name">' + esc(label) + '</span>'
-            + '<span class="bar-val">' + r.docs + ' dokumen · ' + num(r.qty) + ' pack</span></span>'
+            + '<span class="bar-val">' + r.docs + ' dokumen'
+            + (mixedUnits() ? '' : ' · ' + num(r.qty) + ' pack') + '</span></span>'
             + '<span class="bar-track" style="display:block"><span class="bar-fill ' + fillClass
             + '" style="display:block;width:' + (r.docs / max * 100) + '%"></span></span>'
             + '</button></li>';
         }
-        return '<div class="recap-grid">'
+        return '<div class="recap-grid' + (branchRows.length > 12 ? ' many' : '') + '">'
           + '<section aria-labelledby="rekap-cabang"><h2 id="rekap-cabang">Rekap per cabang'
           + ' · detail cek ' + checkedShort() + '</h2>'
           + '<p class="section-desc">Ketuk cabang untuk menyaring tabel.</p>'
@@ -840,6 +908,15 @@
           + '<div class="docs-head"><h2 id="daftar-dokumen">Dokumen &amp; itemnya'
           + ' · detail cek ' + checkedShort() + '</h2>'
           + '<button type="button" class="btn-plain" id="download-csv">Unduh CSV</button></div>'
+          + (detailComplete()
+              ? '<p class="section-desc">Ketuk dokumen untuk melihat itemnya. Request Qty'
+                + ' sama dengan Deliver Qty karena belum ada GD.'
+                + (failedDocs().length
+                    ? ' ' + failedDocs().map(function (d) { return d.reference; }).join(', ')
+                      + ' gagal dibuka, jadi destination dan itemnya belum diketahui.'
+                    : '')
+                + '</p>'
+              : '')
           + '<div class="filters">'
           + '<div class="field"><label for="filter-branch">Cabang</label>'
           + '<select id="filter-branch"><option value="semua">Semua cabang</option>'
@@ -866,7 +943,7 @@
         var statusEl = document.getElementById('doc-status');
         if (statusEl) {
           statusEl.innerHTML = 'Menampilkan ' + filtered.length + ' dari ' + docs.length
-            + ' dokumen · ' + num(filteredQty) + ' pack'
+            + ' dokumen' + (mixedUnits() ? '' : ' · ' + num(filteredQty) + ' pack')
             + (isFiltered ? ' · <button type="button" class="link-btn" id="reset-filter">'
                 + 'Reset filter</button>' : '');
           var reset = document.getElementById('reset-filter');
@@ -885,15 +962,22 @@
         }
         listEl.innerHTML = '<ul class="rows">' + filtered.map(function (doc) {
           var total = docTotalQty(doc);
+          var itemCount = (doc.items || []).length;
+          var failed = itemCount === 0;
+          var topQty = failed ? 'gagal dibuka'
+            : (mixedUnits() ? itemCount + ' item' : num(total) + ' pack');
+          var ariaQty = failed ? 'gagal dibuka, destination dan item belum diketahui'
+            : (mixedUnits() ? itemCount + ' item' : total + ' pack');
           return '<li class="card row-card"><button type="button" class="row-btn"'
             + ' data-doc="' + esc(doc.reference) + '" aria-haspopup="dialog"'
             + ' aria-label="' + esc(doc.reference + ', ' + doc.branch + ', '
-              + formatDate(doc.date) + ', ' + total + ' pack. Lihat detail item') + '">'
+              + formatDate(doc.date) + ', ' + ariaQty + '. Lihat detail item') + '">'
             + '<span class="row-top"><span class="row-id mono">' + esc(doc.reference) + '</span>'
-            + '<span class="row-qty">' + num(total) + ' pack</span></span>'
+            + '<span class="row-qty">' + esc(topQty) + '</span></span>'
             + '<span class="row-sub"><span class="row-name">' + esc(doc.branch) + '</span>'
             + '<span aria-hidden="true">·</span><span>' + formatDate(doc.date) + '</span>'
-            + '<span aria-hidden="true">·</span><span>' + (doc.items || []).length + ' item</span>'
+            + '<span aria-hidden="true">·</span><span>'
+            + (failed ? 'item belum terbaca' : itemCount + ' item') + '</span>'
             + '<span class="row-status pending">' + esc(doc.status || 'Pending') + '</span>'
             + '<span class="chev" aria-hidden="true">▸</span></span>'
             + '</button></li>';
@@ -925,14 +1009,29 @@
       }
 
       function downloadCsv() {
-        var lines = ['Referensi,Tanggal,Cabang,Asal,Status,Item,Qty,Satuan'];
+        var hasReqDel = documents().some(function (doc) {
+          return (doc.items || []).some(function (i) { return i.requestQty != null; });
+        });
+        var lines = [hasReqDel
+          ? 'Referensi,Tanggal,Cabang,Asal,Status,Item,Request Qty,Deliver Qty,Satuan'
+          : 'Referensi,Tanggal,Cabang,Asal,Status,Item,Qty,Satuan'];
+        function pushRow(doc, item) {
+          var row = [doc.reference, doc.date, doc.branch, doc.origin || '',
+            doc.status || 'Pending'];
+          if (hasReqDel) {
+            row = row.concat(item
+              ? [item.name, item.requestQty, item.deliverQty, item.unit || 'pack']
+              : ['(gagal dibuka — item belum terbaca)', '', '', '']);
+          } else {
+            row = row.concat([item.name, item.qty, item.unit || 'pack']);
+          }
+          lines.push(row.map(function (v) {
+            return '"' + String(v).replace(/"/g, '""') + '"';
+          }).join(','));
+        }
         filteredDocs().forEach(function (doc) {
-          (doc.items || []).forEach(function (item) {
-            lines.push([doc.reference, doc.date, doc.branch, doc.origin || '',
-              doc.status || 'Pending', item.name, item.qty, item.unit || 'pack']
-              .map(function (v) { return '"' + String(v).replace(/"/g, '""') + '"'; })
-              .join(','));
-          });
+          if (!(doc.items || []).length) { pushRow(doc, null); return; }
+          doc.items.forEach(function (item) { pushRow(doc, item); });
         });
         var blob = new Blob(['\uFEFF' + lines.join('\n')],
           { type: 'text/csv;charset=utf-8' });
@@ -1004,21 +1103,53 @@
       }
       function showDocumentDetail(doc) {
         var total = docTotalQty(doc);
+        var failed = !(doc.items || []).length;
         var meta = '<p class="modal-meta"><span class="mono">' + esc(doc.reference) + '</span>'
           + ' · ' + formatDate(doc.date) + '</p>'
           + '<p class="modal-meta">Asal ' + esc(doc.origin || 'CENTRAL KITCHEN & DC')
           + ' · tujuan ' + esc(doc.branch) + '</p>'
+          + (doc.destinationRaw && doc.destinationRaw !== doc.branch
+              ? '<p class="modal-meta">Destination di ERP: ' + esc(doc.destinationRaw) + '</p>'
+              : '')
           + '<p class="modal-badge"><span class="pill" style="background:rgba(199,74,29,.14);'
           + 'color:var(--oseng)">' + esc(doc.status || 'Pending') + '</span></p>';
-        var body = '<table><thead><tr><th scope="col">Item</th>'
-          + '<th scope="col" class="num">Qty</th><th scope="col">Satuan</th></tr></thead><tbody>'
-          + (doc.items || []).map(function (item) {
-              return '<tr><td class="item-name-cell">' + esc(item.name) + '</td>'
-                + '<td class="num big-num">' + num(item.qty) + '</td>'
-                + '<td>' + esc(item.unit || 'pack') + '</td></tr>';
-            }).join('')
-          + '<tr class="total"><td>Total</td><td class="num big-num">' + num(total) + '</td>'
-          + '<td>pack</td></tr></tbody></table>';
+        if (failed) {
+          openModal('Gagal dibuka', meta,
+            '<p class="modal-meta" style="margin-top:16px">'
+            + esc(doc.note || 'Dokumen ini gagal dibuka, jadi destination dan itemnya'
+                + ' belum diketahui.')
+            + '</p>');
+          return;
+        }
+        var hasReqDel = (doc.items || []).some(function (i) { return i.requestQty != null; });
+        var body;
+        if (hasReqDel) {
+          body = '<table><thead><tr><th scope="col">Item</th>'
+            + '<th scope="col" class="num">Request Qty</th>'
+            + '<th scope="col" class="num">Deliver Qty</th>'
+            + '<th scope="col">Satuan</th></tr></thead><tbody>'
+            + doc.items.map(function (item) {
+                return '<tr><td class="item-name-cell">' + esc(item.name) + '</td>'
+                  + '<td class="num big-num">' + num(item.requestQty) + '</td>'
+                  + '<td class="num big-num">' + num(item.deliverQty) + '</td>'
+                  + '<td>' + esc(item.unit || 'pack') + '</td></tr>';
+              }).join('')
+            + '</tbody></table>'
+            + '<p class="modal-meta" style="margin-top:12px">Request Qty sama dengan'
+            + ' Deliver Qty karena belum ada GD.</p>';
+        } else {
+          body = '<table><thead><tr><th scope="col">Item</th>'
+            + '<th scope="col" class="num">Qty</th><th scope="col">Satuan</th></tr></thead><tbody>'
+            + doc.items.map(function (item) {
+                return '<tr><td class="item-name-cell">' + esc(item.name) + '</td>'
+                  + '<td class="num big-num">' + num(item.qty) + '</td>'
+                  + '<td>' + esc(item.unit || 'pack') + '</td></tr>';
+              }).join('')
+            + (mixedUnits() ? ''
+                : '<tr class="total"><td>Total</td><td class="num big-num">' + num(total)
+                  + '</td><td>pack</td></tr>')
+            + '</tbody></table>';
+        }
         openModal(doc.branch, meta, body);
       }
 
@@ -1206,6 +1337,16 @@
         });
         var csvBtn = document.getElementById('download-csv');
         if (csvBtn) csvBtn.addEventListener('click', downloadCsv);
+        var toggleItems = document.getElementById('toggle-items');
+        if (toggleItems) toggleItems.addEventListener('click', function () {
+          var expanded = toggleItems.getAttribute('aria-expanded') === 'true';
+          document.querySelectorAll('.item-extra').forEach(function (el) {
+            el.hidden = expanded;
+          });
+          toggleItems.setAttribute('aria-expanded', String(!expanded));
+          toggleItems.textContent = expanded
+            ? 'Lihat semua ' + itemTotals().length + ' item' : 'Tampilkan lebih sedikit';
+        });
         syncFilterControls();
         updateDocs();
       }
