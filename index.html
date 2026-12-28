@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Dasbor GD RTF</title>
+    <style>
+      :root {
+        --bg: #f4f6f3;
+        --surface: #ffffff;
+        --surface-2: #eef2ec;
+        --ink: #17251b;
+        --muted: #5c6b5f;
+        --line: #d9e2d8;
+        --green: #1c6b3c;
+        --green-soft: #e2f2e6;
+        --amber: #9a5b00;
+        --amber-soft: #fdf0d8;
+        --red: #b3261e;
+        --red-soft: #fbe7e5;
+        --bar: #2e8b57;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #101611;
+          --surface: #1a221b;
+          --surface-2: #232d24;
+          --ink: #e8f0e9;
+          --muted: #a3b3a6;
+          --line: #334033;
+          --green: #6fce93;
+          --green-soft: #1d3526;
+          --amber: #f2c063;
+          --amber-soft: #3a2e14;
+          --red: #ff9d97;
+          --red-soft: #3d1f1d;
+          --bar: #4caf7d;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.45;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      main { max-width: 880px; margin: 0 auto; padding: 20px 16px 40px; }
+      h1 { font-size: 1.55rem; margin: 0 0 2px; letter-spacing: -0.01em; }
+      .sub { color: var(--muted); font-size: 0.9rem; margin: 0 0 18px; }
+      h2 { font-size: 1.1rem; margin: 28px 0 12px; }
+
+      .status {
+        border-radius: 16px;
+        padding: 18px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+      }
+      .status .label { font-size: 0.85rem; color: var(--muted); margin: 0 0 4px; }
+      .status .big { font-size: 1.45rem; font-weight: 750; margin: 0; line-height: 1.25; }
+      .status .detail { margin: 8px 0 0; color: var(--muted); font-size: 0.95rem; }
+      .status.done { background: var(--green-soft); border-color: transparent; }
+      .status.done .big { color: var(--green); }
+      .status.none { background: var(--amber-soft); border-color: transparent; }
+      .status.none .big { color: var(--amber); }
+      .status .outlets { margin: 10px 0 0; padding: 0; list-style: none; font-size: 0.95rem; }
+      .status .outlets li { padding: 3px 0; }
+      .status .outlets .gd { color: var(--muted); font-variant-numeric: tabular-nums; }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 16px;
+        margin-bottom: 14px;
+      }
+      .card-head { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; }
+      .card-head .dest { font-size: 1.05rem; font-weight: 700; margin: 0; }
+      .card-head .date { color: var(--muted); font-size: 0.88rem; margin-left: auto; white-space: nowrap; }
+      .meta { color: var(--muted); font-size: 0.88rem; margin: 6px 0 0; overflow-wrap: anywhere; }
+      .meta b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+      .badge {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 4px 10px;
+        border-radius: 999px;
+        font-size: 0.82rem;
+        font-weight: 650;
+        background: var(--amber-soft);
+        color: var(--amber);
+      }
+      .badge.ok { background: var(--green-soft); color: var(--green); }
+      .totals {
+        display: flex; gap: 20px; flex-wrap: wrap;
+        margin: 12px 0 4px; font-size: 0.92rem; color: var(--muted);
+      }
+      .totals b { color: var(--ink); font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+
+      table { width: 100%; border-collapse: collapse; font-size: 0.9rem; margin-top: 10px; }
+      th, td { padding: 7px 6px; text-align: right; font-variant-numeric: tabular-nums; }
+      th { color: var(--muted); font-weight: 600; font-size: 0.8rem; border-bottom: 1px solid var(--line); }
+      td { border-bottom: 1px solid var(--line); }
+      tr:last-child td { border-bottom: none; }
+      th:first-child, td:first-child { text-align: left; padding-left: 0; }
+      th:last-child, td:last-child { padding-right: 0; }
+      td.item { overflow-wrap: anywhere; }
+      td.deliver { font-weight: 700; }
+      td.deliver.zero { color: var(--muted); font-weight: 400; }
+      td.deliver.pos { color: var(--green); }
+      td.stock.low { color: var(--red); }
+
+      .pending-total { font-size: 0.95rem; color: var(--muted); margin: 0 0 4px; }
+      .pending-total b { color: var(--ink); font-size: 1.2rem; }
+      .bar-cell { width: 38%; }
+      .bar-track { background: var(--surface-2); border-radius: 999px; height: 10px; overflow: hidden; }
+      .bar-fill { background: var(--bar); height: 100%; border-radius: 999px; min-width: 4px; }
+
+      .msg {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: 16px; padding: 20px 16px; text-align: center;
+      }
+      .msg.error { background: var(--red-soft); border-color: transparent; }
+      .msg p { margin: 0 0 6px; }
+      .msg .hint { color: var(--muted); font-size: 0.9rem; }
+      button {
+        min-height: 40px; min-width: 40px;
+        padding: 8px 20px; margin-top: 12px;
+        border: none; border-radius: 10px;
+        background: var(--green); color: #fff;
+        font: inherit; font-weight: 650; cursor: pointer;
+      }
+      @media (prefers-color-scheme: dark) { button { color: #0e1a11; } }
+      footer { color: var(--muted); font-size: 0.85rem; margin-top: 28px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Dasbor GD RTF</h1>
+      <p class="sub" id="updated">Memuat data…</p>
+      <div id="app">
+        <div class="msg"><p>Memuat data GD…</p></div>
+      </div>
+    </main>
+
+    <script>
+      var app = document.getElementById('app');
+      var updatedEl = document.getElementById('updated');
+
+      function esc(s) {
+        return String(s == null ? '' : s)
+          .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+      }
+      function num(n) {
+        var v = Number(n);
+        if (!isFinite(v)) return '-';
+        return v.toLocaleString('id-ID', { maximumFractionDigits: 4 });
+      }
+      function parseDate(s) {
+        var p = String(s || '').split('-');
+        if (p.length !== 3) return null;
+        var d = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+        return isNaN(d.getTime()) ? null : d;
+      }
+      function fmtDate(s) {
+        var d = parseDate(s);
+        if (!d) return esc(s);
+        return d.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+      }
+      function fmtDateShort(s) {
+        var d = parseDate(s);
+        if (!d) return esc(s);
+        return d.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
+      }
+      function todayKey() {
+        var d = new Date();
+        function pad(x) { return (x < 10 ? '0' : '') + x; }
+        return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+      }
+
+      function render(data) {
+        var executions = (data.executions || []).slice().sort(function (a, b) {
+          if (a.executionDate !== b.executionDate) return a.executionDate < b.executionDate ? 1 : -1;
+          return String(b.gdNumber || '').localeCompare(String(a.gdNumber || ''));
+        });
+        var today = todayKey();
+        var todays = executions.filter(function (e) { return e.executionDate === today; });
+        var todayDeliver = todays.reduce(function (s, e) { return s + (Number(e.totalDeliverQty) || 0); }, 0);
+
+        updatedEl.textContent = 'Data diperbarui: ' + fmtDate(data.updatedAt);
+
+        var html = '';
+
+        // Status hari ini
+        if (todays.length > 0) {
+          html += '<section class="status done">'
+            + '<p class="label">Hari ini, ' + fmtDate(today) + '</p>'
+            + '<p class="big">Sudah di-GD: ' + todays.length + ' dokumen</p>'
+            + '<p class="detail">Total deliver ' + num(todayDeliver) + ' pack.</p>'
+            + '<ul class="outlets">'
+            + todays.map(function (e) {
+                return '<li>' + esc(e.destination) + ' <span class="gd">· ' + esc(e.gdNumber)
+                  + ' · deliver ' + num(e.totalDeliverQty) + ' pack</span></li>';
+              }).join('')
+            + '</ul></section>';
+        } else {
+          var last = executions[0];
+          html += '<section class="status none">'
+            + '<p class="label">Hari ini, ' + fmtDate(today) + '</p>'
+            + '<p class="big">Belum ada GD hari ini</p>'
+            + (last
+                ? '<p class="detail">GD terakhir: ' + fmtDate(last.executionDate) + ' — '
+                  + esc(last.destination) + ' (' + esc(last.gdNumber) + ').</p>'
+                : '<p class="detail">Belum ada eksekusi GD yang tercatat.</p>')
+            + '</section>';
+        }
+
+        // Daftar eksekusi
+        html += '<h2>Eksekusi GD</h2>';
+        if (executions.length === 0) {
+          html += '<div class="msg"><p>Belum ada eksekusi GD yang tercatat.</p></div>';
+        }
+        executions.forEach(function (e) {
+          var items = e.items || [];
+          html += '<article class="card">'
+            + '<div class="card-head"><p class="dest">' + esc(e.destination) + '</p>'
+            + '<span class="date">' + fmtDateShort(e.executionDate) + '</span></div>'
+            + '<p class="meta">GD <b>' + esc(e.gdNumber) + '</b>'
+            + (e.reference ? ' · Referensi <b>' + esc(e.reference) + '</b>' : '')
+            + (e.location ? ' · Lokasi <b>' + esc(e.location) + '</b>' : '')
+            + '</p>'
+            + (e.additionalInfo ? '<p class="meta">' + esc(e.additionalInfo) + '</p>' : '')
+            + (e.stillPendingInErp
+                ? '<span class="badge">Sudah di-GD · masih Pending di ERP</span>'
+                : '<span class="badge ok">Sudah di-GD</span>')
+            + '<div class="totals"><span>Request <b>' + num(e.totalRequestQty) + '</b> pack</span>'
+            + '<span>Deliver <b>' + num(e.totalDeliverQty) + '</b> pack</span></div>'
+            + '<table><thead><tr><th>Item</th><th>Stock</th><th>Request</th><th>Deliver</th></tr></thead><tbody>'
+            + items.map(function (it) {
+                var low = Number(it.stockQty) < Number(it.requestQty);
+                var dq = Number(it.deliverQty) || 0;
+                return '<tr><td class="item">' + esc(it.name) + '</td>'
+                  + '<td class="stock' + (low ? ' low' : '') + '">' + num(it.stockQty) + '</td>'
+                  + '<td>' + num(it.requestQty) + '</td>'
+                  + '<td class="deliver ' + (dq > 0 ? 'pos' : 'zero') + '">' + num(it.deliverQty) + '</td></tr>';
+              }).join('')
+            + '</tbody></table></article>';
+        });
+
+        // Snapshot Pending
+        var snap = data.pendingSnapshot;
+        if (snap) {
+          var perDate = (snap.perDate || []).slice().sort(function (a, b) {
+            return a.date < b.date ? -1 : 1;
+          });
+          var max = perDate.reduce(function (m, r) { return Math.max(m, Number(r.count) || 0); }, 0);
+          html += '<h2>Snapshot Pending RTF di ERP</h2>'
+            + '<div class="card">'
+            + '<p class="pending-total">Total <b>' + num(snap.total) + '</b> dokumen Pending'
+            + ' · dicek ' + fmtDate(snap.checkedDate) + '</p>'
+            + '<table><thead><tr><th>Tanggal dokumen</th><th class="bar-cell"></th><th>Dokumen</th></tr></thead><tbody>'
+            + perDate.map(function (r) {
+                var pct = max > 0 ? Math.round((Number(r.count) || 0) / max * 100) : 0;
+                return '<tr><td>' + fmtDateShort(r.date) + '</td>'
+                  + '<td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width:' + pct + '%"></div></div></td>'
+                  + '<td>' + num(r.count) + '</td></tr>';
+              }).join('')
+            + '</tbody></table></div>';
+        }
+
+        html += '<footer>Angka stock berwarna merah berarti stock lebih sedikit dari request qty, '
+          + 'sehingga deliver qty-nya 0.</footer>';
+
+        app.innerHTML = html;
+      }
+
+      function showError() {
+        updatedEl.textContent = 'Data belum termuat.';
+        app.innerHTML = '<div class="msg error">'
+          + '<p><strong>Data gagal dimuat.</strong></p>'
+          + '<p class="hint">File <b>data.json</b> tidak ditemukan atau isinya tidak terbaca. '
+          + 'Pastikan data.json berada di folder yang sama dengan halaman ini, lalu coba lagi.</p>'
+          + '<button type="button" id="retry">Coba lagi</button></div>';
+        document.getElementById('retry').addEventListener('click', load);
+      }
+
+      function load() {
+        app.innerHTML = '<div class="msg"><p>Memuat data GD…</p></div>';
+        // Data dibaca dari data.json di folder yang sama (GitHub Pages):
+        // update berikutnya cukup mengganti file data.json.
+        fetch('data.json', { cache: 'no-store' })
+          .then(function (res) {
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            return res.json();
+          })
+          .catch(function () {
+            // Cadangan hanya untuk pratinjau di Muse, yang menyajikan
+            // salinan data di assets/. Di GitHub Pages data.json di atas
+            // yang dipakai.
+            return fetch('data:application/json;base64,eyJleGVjdXRpb25zIjpbeyJhZGRpdGlvbmFsSW5mbyI6IkdEIGtlZGF0YW5nYW4gMDA5IE9FSSBLQUxJTUFMQU5HIHRhbmdnYWwgMjgtMTItMjAyNiIsImRlc3RpbmF0aW9uIjoiMDA5IE9FSSBLQUxJTUFMQU5HIiwiZXhlY3V0aW9uRGF0ZSI6IjIwMjYtMTItMjgiLCJnZE51bWJlciI6IkdEMjAyNjEyMjgwMDQwIiwiaXRlbXMiOlt7ImRlbGl2ZXJRdHkiOjAsIm5hbWUiOiIwMDIgLSBCVU1CVSBHVUxUSUsgUGFjayAoMjYwIEdyKSIsInJlcXVlc3RRdHkiOjcsInN0b2NrUXR5IjoyLjQ2MTV9LHsiZGVsaXZlclF0eSI6MCwibmFtZSI6IjAwMiAtIERBR0lORyBHVUxUSUsgUENLICgzMDAgR1IpIiwicmVxdWVzdFF0eSI6Nywic3RvY2tRdHkiOjF9LHsiZGVsaXZlclF0eSI6MCwibmFtZSI6IjAwMiAtIEtBTERVIEdVTFRJSyBQYWNrICg2NTAgZ3IpIiwicmVxdWVzdFF0eSI6Nywic3RvY2tRdHkiOjB9LHsiZGVsaXZlclF0eSI6MjAsIm5hbWUiOiIwMDIgLSBPU0VORyBJR0EgTUVSQ09OIFBDSyAoNjAwIEdSKSIsInJlcXVlc3RRdHkiOjIwLCJzdG9ja1F0eSI6NDcuOH0seyJkZWxpdmVyUXR5IjoxMCwibmFtZSI6IjAwMiAtIE9TRU5HIFRVTkpBTkcgR09OR1NPIFBDSyAoNTQwIEdSKSIsInJlcXVlc3RRdHkiOjEwLCJzdG9ja1F0eSI6ODkyfV0sImxvY2F0aW9uIjoiUlRGIiwicmVmZXJlbmNlIjoiVEYyMDI2MTIyODAwMTAiLCJzdGlsbFBlbmRpbmdJbkVycCI6dHJ1ZSwidG90YWxEZWxpdmVyUXR5IjozMCwidG90YWxSZXF1ZXN0UXR5Ijo1MX0seyJhZGRpdGlvbmFsSW5mbyI6IkdEIGtlZGF0YW5nYW4gMDA3IE9FSSBQRUtBWU9OIEJFS0FTSSB0YW5nZ2FsIDI4LTEyLTIwMjYiLCJkZXN0aW5hdGlvbiI6IjAwNyBPRUkgUEVLQVlPTiBCRUtBU0kiLCJleGVjdXRpb25EYXRlIjoiMjAyNi0xMi0yOCIsImdkTnVtYmVyIjoiR0QyMDI2MTIyODAwNDEiLCJpdGVtcyI6W3siZGVsaXZlclF0eSI6MiwibmFtZSI6IjAwMiAtIEJVTUJVIEdVTFRJSyBQYWNrICgyNjAgR3IpIiwicmVxdWVzdFF0eSI6Miwic3RvY2tRdHkiOjIuNDYxNX0seyJkZWxpdmVyUXR5IjowLCJuYW1lIjoiMDAyIC0gREFHSU5HIEdVTFRJSyBQQ0sgKDMwMCBHUikiLCJyZXF1ZXN0UXR5IjoyLCJzdG9ja1F0eSI6MX0seyJkZWxpdmVyUXR5IjowLCJuYW1lIjoiMDAyIC0gS0FMRFUgR1VMVElLIFBhY2sgKDY1MCBncikiLCJyZXF1ZXN0UXR5IjoyLCJzdG9ja1F0eSI6MH0seyJkZWxpdmVyUXR5IjoyNSwibmFtZSI6IjAwMiAtIE9TRU5HIElHQSBNRVJDT04gUENLICg2MDAgR1IpIiwicmVxdWVzdFF0eSI6MjUsInN0b2NrUXR5IjoyNy44fV0sImxvY2F0aW9uIjoiUlRGIiwicmVmZXJlbmNlIjoiVEYyMDI2MTIyODAwMTEiLCJzdGlsbFBlbmRpbmdJbkVycCI6dHJ1ZSwidG90YWxEZWxpdmVyUXR5IjoyNywidG90YWxSZXF1ZXN0UXR5IjozMX0seyJhZGRpdGlvbmFsSW5mbyI6IkdEIGtlZGF0YW5nYW4gMDAxIE9FSSBLQVJBTkcgVEVOR0FIIHRhbmdnYWwgMjgtMTItMjAyNiIsImRlc3RpbmF0aW9uIjoiMDAxIE9FSSBLQVJBTkcgVEVOR0FIIiwiZXhlY3V0aW9uRGF0ZSI6IjIwMjYtMTItMjgiLCJnZE51bWJlciI6IkdEMjAyNjEyMjgwMDQyIiwiaXRlbXMiOlt7ImRlbGl2ZXJRdHkiOjAsIm5hbWUiOiIwMDIgLSBCVU1CVSBHVUxUSUsgUGFjayAoMjYwIEdyKSIsInJlcXVlc3RRdHkiOjE1LCJzdG9ja1F0eSI6MC40NjE1fSx7ImRlbGl2ZXJRdHkiOjAsIm5hbWUiOiIwMDIgLSBEQUdJTkcgR1VMVElLIFBDSyAoMzAwIEdSKSIsInJlcXVlc3RRdHkiOjE1LCJzdG9ja1F0eSI6MX0seyJkZWxpdmVyUXR5IjowLCJuYW1lIjoiMDAyIC0gS0FMRFUgR1VMVElLIFBhY2sgKDY1MCBncikiLCJyZXF1ZXN0UXR5IjoxNSwic3RvY2tRdHkiOjB9LHsiZGVsaXZlclF0eSI6MCwibmFtZSI6IjAwMiAtIE9TRU5HIElHQSBNRVJDT04gUENLICg2MDAgR1IpIiwicmVxdWVzdFF0eSI6MjAsInN0b2NrUXR5IjoyLjh9LHsiZGVsaXZlclF0eSI6NSwibmFtZSI6IjAwMiAtIE9TRU5HIFRVTkpBTkcgR09OR1NPIFBDSyAoNTQwIEdSKSIsInJlcXVlc3RRdHkiOjUsInN0b2NrUXR5Ijo4ODJ9XSwibG9jYXRpb24iOiJSVEYiLCJyZWZlcmVuY2UiOiJURjIwMjYxMjI4MDAxMiIsInN0aWxsUGVuZGluZ0luRXJwIjp0cnVlLCJ0b3RhbERlbGl2ZXJRdHkiOjUsInRvdGFsUmVxdWVzdFF0eSI6NzB9XSwicGVuZGluZ1NuYXBzaG90Ijp7ImNoZWNrZWREYXRlIjoiMjAyNi0xMi0yOCIsInBlckRhdGUiOlt7ImNvdW50Ijo0LCJkYXRlIjoiMjAyNi0xMi0wMSJ9LHsiY291bnQiOjIsImRhdGUiOiIyMDI2LTEyLTAyIn0seyJjb3VudCI6MywiZGF0ZSI6IjIwMjYtMTItMDMifSx7ImNvdW50IjoxLCJkYXRlIjoiMjAyNi0xMi0wNCJ9LHsiY291bnQiOjEsImRhdGUiOiIyMDI2LTEyLTA1In0seyJjb3VudCI6MywiZGF0ZSI6IjIwMjYtMTItMDgifSx7ImNvdW50Ijo2LCJkYXRlIjoiMjAyNi0xMi0xMCJ9LHsiY291bnQiOjMsImRhdGUiOiIyMDI2LTEyLTEyIn0seyJjb3VudCI6NiwiZGF0ZSI6IjIwMjYtMTItMTUifSx7ImNvdW50IjozLCJkYXRlIjoiMjAyNi0xMi0xNyJ9LHsiY291bnQiOjYsImRhdGUiOiIyMDI2LTEyLTE5In0seyJjb3VudCI6MywiZGF0ZSI6IjIwMjYtMTItMjIifSx7ImNvdW50Ijo2LCJkYXRlIjoiMjAyNi0xMi0yNCJ9LHsiY291bnQiOjMsImRhdGUiOiIyMDI2LTEyLTI4In1dLCJ0b3RhbCI6NTB9LCJ1cGRhdGVkQXQiOiIyMDI2LTEyLTI4In0=', { cache: 'no-store' }).then(function (res) {
+              if (!res.ok) throw new Error('HTTP ' + res.status);
+              return res.json();
+            });
+          })
+          .then(render)
+          .catch(showError);
+      }
+
+      load();
+    </script>
+  </body>
+</html>
