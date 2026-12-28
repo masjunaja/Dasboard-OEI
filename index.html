@@ -217,7 +217,7 @@
         display: flex; flex-wrap: wrap; align-items: baseline;
         justify-content: space-between; gap: 4px 12px;
       }
-      .group-head .pill { margin-left: 8px; }
+      .group-head .pill, .fold-title .pill { margin-left: 8px; }
       .rows { margin-top: 12px; display: grid; gap: 12px; }
       .row-card { overflow: hidden; }
       .row-btn {
@@ -237,6 +237,45 @@
       .row-status.ok { color: var(--emerald); }
       .row-status.pending { color: var(--oseng); }
       .chev { font-size: 16px; line-height: 1; color: var(--dim); }
+
+      /* Lipatan (accordion): laporan panjang terlipat, ketuk judul untuk membuka */
+      .fold-toolbar {
+        margin-top: 20px; display: flex; flex-wrap: wrap;
+        align-items: center; justify-content: space-between; gap: 8px 12px;
+      }
+      .fold-toolbar .fold-hint { font-size: 14px; color: var(--dim); }
+      .fold-toolbar .fold-actions { display: flex; gap: 8px; }
+      .exec-group.folded { margin-top: 12px; }
+      .fold-btn {
+        display: flex; width: 100%; align-items: center; gap: 8px 12px;
+        text-align: left; border: none; border-radius: var(--radius);
+        background: var(--surface); padding: 14px 16px;
+      }
+      .fold-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .fold-btn .fold-main { flex: 1; min-width: 0; }
+      .fold-btn .fold-title {
+        display: block; font-family: var(--font-display); font-size: 18px;
+        font-weight: 700; line-height: 1.35;
+      }
+      .fold-btn .fold-sub {
+        display: block; margin-top: 2px; font-size: 14px; color: var(--dim);
+        font-variant-numeric: tabular-nums;
+      }
+      .fold-btn .fold-chev {
+        flex: none; font-size: 18px; line-height: 1; color: var(--accent);
+        transition: transform 0.15s ease;
+      }
+      .fold-btn[aria-expanded="true"] .fold-chev { transform: rotate(90deg); }
+      .fold-btn .fold-action { font-weight: 600; color: var(--accent); }
+      @media (prefers-reduced-motion: reduce) {
+        .fold-btn .fold-chev { transition: none; }
+      }
+      .fold-body[hidden] { display: none; }
+      .fold-body .rows { margin-top: 8px; }
+      /* Judul kartu terlipat (gagal di-close / Authorized): tanpa latar kartu dobel */
+      .failed-card .fold-btn { background: none; border-radius: 0; padding: 0; }
+      .failed-card .fold-btn .fold-title { font-size: 18px; }
+      .docs-fold { margin-top: 12px; }
 
       /* Hero snapshot Pending */
       .hero {
@@ -425,6 +464,34 @@
       document.body.setAttribute('data-brand', activeBrand);
       var state = { branch: 'semua', date: 'semua', search: '' };
       var closeState = { date: 'semua', search: '' };
+      // Lipatan laporan panjang: semua grup terlipat secara bawaan, yang
+      // dibuka pengguna diingat selama halaman terbuka (per brand).
+      var openGroups = {};
+      function foldKey(id) { return activeBrand + ':' + id; }
+      function foldOpen(id, forceOpen) {
+        return forceOpen ? true : !!openGroups[foldKey(id)];
+      }
+      // Tombol judul lipatan: ketuk untuk membuka/menutup isi di bawahnya.
+      function foldButton(id, group, titleHtml, metaHtml, open) {
+        return '<button type="button" class="fold-btn" data-fold="' + esc(id) + '"'
+          + ' data-fold-group="' + esc(group) + '"'
+          + ' aria-expanded="' + open + '" aria-controls="fold-' + esc(id) + '">'
+          + '<span class="fold-main"><span class="fold-title">' + titleHtml + '</span>'
+          + '<span class="fold-sub">'
+          + (metaHtml ? metaHtml + ' · ' : '')
+          + '<span class="fold-action">' + (open ? 'Ketuk untuk melipat' : 'Ketuk untuk membuka')
+          + '</span></span></span>'
+          + '<span class="fold-chev" aria-hidden="true">▸</span></button>';
+      }
+      function foldToolbar(group, hint) {
+        return '<div class="fold-toolbar"><p class="fold-hint">' + esc(hint) + '</p>'
+          + '<span class="fold-actions">'
+          + '<button type="button" class="btn-plain" data-fold-all="' + esc(group)
+          + '" data-fold-action="open">Buka semua</button>'
+          + '<button type="button" class="btn-plain" data-fold-all="' + esc(group)
+          + '" data-fold-action="close">Tutup semua</button>'
+          + '</span></div>';
+      }
       var BRAND_DEFAULTS = {
         oei: { code: 'OEI', name: 'PT Oseng Endok Indonesia', shortName: 'Oseng Endok Indonesia' },
         sbi: { code: 'SBI', name: 'PT Sambal Bakar Indonesia', shortName: 'Sambal Bakar Indonesia' }
@@ -633,8 +700,12 @@
       function renderCloseFailures() {
         var failed = brandData().closeFailures || [];
         if (!failed.length) return '';
+        var id = 'close-failed';
+        var open = foldOpen(id, false);
         return '<div class="card failed-card">'
-          + '<h3>Tidak bisa di-close · dilewati (' + failed.length + ' dokumen)</h3>'
+          + foldButton(id, 'close-failed',
+              'Tidak bisa di-close · dilewati (' + failed.length + ' dokumen)', '', open)
+          + '<div class="fold-body" id="fold-' + id + '"' + (open ? '' : ' hidden') + '>'
           + '<p class="section-desc">ERP menolak dokumen ini, jadi dilewati dan'
           + ' pengerjaan lanjut ke dokumen berikutnya. Pesan penolakan ERP dicatat'
           + ' per dokumen di bawah.</p>'
@@ -645,13 +716,17 @@
                 + '</span> · GD ' + formatDate(f.gdDate)
                 + ' · ' + esc(f.reason || 'Cannot close delivery') + '</span></li>';
             }).join('')
-          + '</ul></div>';
+          + '</ul></div></div>';
       }
       function renderCloseSkipped() {
         var skipped = brandData().closeSkipped || [];
         if (!skipped.length) return '';
+        var id = 'close-skipped';
+        var open = foldOpen(id, false);
         return '<div class="card failed-card">'
-          + '<h3>Dilewati karena Authorized (' + skipped.length + ' dokumen)</h3>'
+          + foldButton(id, 'close-skipped',
+              'Dilewati karena Authorized (' + skipped.length + ' dokumen)', '', open)
+          + '<div class="fold-body" id="fold-' + id + '"' + (open ? '' : ' hidden') + '>'
           + '<p class="section-desc">Dokumen gantungan ini statusnya Authorized,'
           + ' bukan Receiving, jadi tidak di-close.</p>'
           + '<ul class="failed-list">'
@@ -661,7 +736,7 @@
                 + '</span> · GD ' + formatDate(f.gdDate)
                 + ' · ' + esc(f.reason || 'Authorized') + '</span></li>';
             }).join('')
-          + '</ul></div>';
+          + '</ul></div></div>';
       }
       function renderCloseList() {
         var list = closeDeliveries();
@@ -690,10 +765,20 @@
           if (!g) { g = { date: c.gdDate, items: [] }; byDate.push(g); }
           g.items.push(c);
         });
-        el.innerHTML = byDate.map(function (g) {
-          return '<div class="exec-group"><div class="group-head">'
-            + '<h3>GD ' + formatDate(g.date) + '</h3>'
-            + '<p class="small dim tnum">' + g.items.length + ' dokumen sudah close</p></div>'
+        // Sedang mencari/menyaring: grup yang cocok langsung dibuka agar
+        // hasilnya kelihatan. Tanpa filter, grup terlipat kecuali yang
+        // sudah dibuka pengguna.
+        var filtering = q !== '' || closeState.date !== 'semua';
+        el.innerHTML = (filtering ? '' : foldToolbar('close',
+            'Daftar per tanggal GD terlipat — ketuk tanggal untuk membuka.'))
+          + byDate.map(function (g) {
+          var id = 'close-' + g.date;
+          var open = foldOpen(id, filtering);
+          return '<div class="exec-group folded">'
+            + foldButton(id, 'close', 'GD ' + formatDate(g.date),
+                g.items.length + ' dokumen sudah close', open)
+            + '<div class="fold-body" id="fold-' + esc(id) + '"'
+            + (open ? '' : ' hidden') + '>'
             + '<ul class="rows close-rows">'
             + g.items.map(function (c) {
                 var hasItems = (c.items || []).length > 0;
@@ -720,7 +805,7 @@
                   + '<span class="chev" aria-hidden="true">▸</span></span>'
                   + '</button></li>';
               }).join('')
-            + '</ul></div>';
+            + '</ul></div></div>';
         }).join('');
       }
       function renderCloseDeliveries() {
@@ -753,11 +838,11 @@
                   + formatDate(snap.workedThroughDate) + '.' : '')
             + (failed.length
                 ? ' ' + failed.length + ' dokumen gagal di-close dan dilewati'
-                  + ' (daftarnya di bawah).' : '')
+                  + ' (daftarnya terlipat di bawah, ketuk untuk membuka).' : '')
             + ((brandData().closeSkipped || []).length
                 ? ' ' + brandData().closeSkipped.length
                   + ' dokumen gantungan berstatus Authorized juga dilewati,'
-                  + ' tidak di-close (daftarnya di bawah).' : '')
+                  + ' tidak di-close (daftarnya terlipat di bawah, ketuk untuk membuka).' : '')
             + (brandData().closeRuleNote ? ' ' + brandData().closeRuleNote : '');
         } else if (done) {
           desc = todays.length + ' dokumen ditutup hari ini: '
@@ -932,7 +1017,7 @@
             })[0].executionDate;
             desc += ' Riwayat ' + formatDate(prevDate) + ': '
               + list.filter(function (e) { return e.executionDate === prevDate; }).length
-              + ' dokumen, daftarnya di bawah.';
+              + ' dokumen, daftarnya terlipat di bawah.';
           }
         } else if (done) {
           var del = todays.reduce(function (s, e) { return s + execTotals(e).del; }, 0);
@@ -976,17 +1061,26 @@
           if (!g) { g = { date: e.executionDate, items: [] }; byDate.push(g); }
           g.items.push(e);
         });
+        if (byDate.length) {
+          html += foldToolbar('exec',
+            'Daftar eksekusi per tanggal terlipat — ketuk tanggal untuk membuka.');
+        }
         byDate.forEach(function (g) {
           var gDel = g.items.reduce(function (s, e) { return s + execTotals(e).del; }, 0);
           var gReq = g.items.reduce(function (s, e) { return s + execTotals(e).req; }, 0);
           var gDeliverEquals = g.items.every(function (e) { return e.deliverEqualsRequest; });
-          html += '<div class="exec-group"><div class="group-head">'
-            + '<h3>Eksekusi ' + formatDate(g.date)
-            + (g.date === today ? '<span class="pill">hari ini</span>' : '') + '</h3>'
-            + '<p class="small dim tnum">' + g.items.length + ' dokumen · '
-            + (gDeliverEquals ? 'Deliver = Request'
-                : 'deliver ' + num(gDel) + ' dari request ' + num(gReq) + ' pack')
-            + '</p></div>'
+          var id = 'exec-' + g.date;
+          var open = foldOpen(id, false);
+          html += '<div class="exec-group folded">'
+            + foldButton(id, 'exec',
+                'Eksekusi ' + formatDate(g.date)
+                + (g.date === today ? '<span class="pill">hari ini</span>' : ''),
+                g.items.length + ' dokumen · '
+                + (gDeliverEquals ? 'Deliver = Request'
+                    : 'deliver ' + num(gDel) + ' dari request ' + num(gReq) + ' pack'),
+                open)
+            + '<div class="fold-body" id="fold-' + esc(id) + '"'
+            + (open ? '' : ' hidden') + '>'
             + '<ul class="rows' + (g.items.length > 6 ? ' close-rows' : '') + '">'
             + g.items.map(function (e) {
                 var t = execTotals(e), z = zeroedCount(e);
@@ -1016,7 +1110,7 @@
                   + '</span><span class="chev" aria-hidden="true">▸</span></span>'
                   + '</button></li>';
               }).join('')
-            + '</ul></div>';
+            + '</ul></div></div>';
         });
         html += '</section>';
         return html;
@@ -1372,7 +1466,14 @@
             + ' filter ini.</p>';
           return;
         }
-        listEl.innerHTML = '<ul class="rows">' + filtered.map(function (doc) {
+        // Daftar dokumen panjang terlipat; filter/pencarian/rekap yang
+        // aktif langsung membukanya agar hasilnya kelihatan.
+        var docsOpen = foldOpen('docs', isFiltered);
+        listEl.innerHTML = '<div class="docs-fold">'
+          + foldButton('docs', 'docs', 'Daftar dokumen',
+              filtered.length + ' dokumen', docsOpen)
+          + '<div class="fold-body" id="fold-docs"' + (docsOpen ? '' : ' hidden') + '>'
+          + '<ul class="rows">' + filtered.map(function (doc) {
           var total = docTotalQty(doc);
           var itemCount = (doc.items || []).length;
           var failed = itemCount === 0;
@@ -1393,7 +1494,7 @@
             + '<span class="row-status pending">' + esc(doc.status || 'Pending') + '</span>'
             + '<span class="chev" aria-hidden="true">▸</span></span>'
             + '</button></li>';
-        }).join('') + '</ul>';
+        }).join('') + '</ul></div></div>';
       }
       function syncFilterControls() {
         var b = document.getElementById('filter-branch');
@@ -1831,7 +1932,29 @@
         updateDocs();
       }
 
+      function setFold(btn, open) {
+        var body = document.getElementById(btn.getAttribute('aria-controls'));
+        btn.setAttribute('aria-expanded', String(open));
+        if (body) body.hidden = !open;
+        var action = btn.querySelector('.fold-action');
+        if (action) action.textContent = open ? 'Ketuk untuk melipat' : 'Ketuk untuk membuka';
+        openGroups[foldKey(btn.getAttribute('data-fold'))] = open;
+      }
+
       app.addEventListener('click', function (ev) {
+        var foldAllBtn = ev.target.closest('[data-fold-all]');
+        if (foldAllBtn) {
+          var openAll = foldAllBtn.getAttribute('data-fold-action') === 'open';
+          document.querySelectorAll(
+            '[data-fold-group="' + foldAllBtn.getAttribute('data-fold-all') + '"]'
+          ).forEach(function (btn) { setFold(btn, openAll); });
+          return;
+        }
+        var foldBtn = ev.target.closest('[data-fold]');
+        if (foldBtn) {
+          setFold(foldBtn, foldBtn.getAttribute('aria-expanded') !== 'true');
+          return;
+        }
         var closeBtn = ev.target.closest('[data-close]');
         if (closeBtn) {
           var c = closeDeliveries().filter(function (x) {
