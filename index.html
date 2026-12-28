@@ -452,6 +452,7 @@
           b.executions = b.executions || [];
           b.closeDeliveries = b.closeDeliveries || [];
           b.closeFailures = b.closeFailures || [];
+          b.closeSkipped = b.closeSkipped || [];
           if (!('statusTotals' in b)) b.statusTotals = null;
           b.documents = b.documents || [];
           if (!('receivingSnapshot' in b)) b.receivingSnapshot = null;
@@ -612,7 +613,9 @@
           + '<h3>Total GD per status</h3>'
           + '<p class="section-desc">'
           + (anyKnown
-              ? 'Dicek dari ERP ' + formatDate(totals.checkedDate) + '.'
+              ? (totals.filter ? esc(totals.filter) + ' · ' : '')
+                + 'dicek dari ERP ' + formatDate(totals.checkedDate)
+                + (totals.checkedNote ? ' ' + esc(totals.checkedNote) : '') + '.'
               : 'Belum dibaca dari ERP sesudah batch Close Delivery ini, jadi angkanya'
                 + ' belum ditampilkan. Snapshot Pending RTF di bawah hasil cek terpisah,'
                 + ' bukan total per status ini.')
@@ -640,6 +643,22 @@
                 + '</span><span class="failed-meta"><span class="mono">' + esc(f.gdNumber)
                 + '</span> · GD ' + formatDate(f.gdDate)
                 + ' · Cannot close delivery</span></li>';
+            }).join('')
+          + '</ul></div>';
+      }
+      function renderCloseSkipped() {
+        var skipped = brandData().closeSkipped || [];
+        if (!skipped.length) return '';
+        return '<div class="card failed-card">'
+          + '<h3>Dilewati karena Authorized (' + skipped.length + ' dokumen)</h3>'
+          + '<p class="section-desc">Dokumen gantungan ini statusnya Authorized,'
+          + ' bukan Receiving, jadi tidak di-close.</p>'
+          + '<ul class="failed-list">'
+          + skipped.map(function (f) {
+              return '<li class="failed-item"><span class="row-name">' + esc(f.destination)
+                + '</span><span class="failed-meta"><span class="mono">' + esc(f.gdNumber)
+                + '</span> · GD ' + formatDate(f.gdDate)
+                + ' · ' + esc(f.reason || 'Authorized') + '</span></li>';
             }).join('')
           + '</ul></div>';
       }
@@ -733,7 +752,11 @@
                   + formatDate(snap.workedThroughDate) + '.' : '')
             + (failed.length
                 ? ' ' + failed.length + ' dokumen gagal “Cannot close delivery”'
-                  + ' dan dilewati (daftarnya di bawah).' : '');
+                  + ' dan dilewati (daftarnya di bawah).' : '')
+            + ((brandData().closeSkipped || []).length
+                ? ' ' + brandData().closeSkipped.length
+                  + ' dokumen gantungan berstatus Authorized juga dilewati,'
+                  + ' tidak di-close (daftarnya di bawah).' : '');
         } else if (done) {
           desc = todays.length + ' dokumen ditutup hari ini: '
             + todays.map(function (c) {
@@ -751,7 +774,44 @@
         }
 
         var stats = '';
-        if (snap && (Number(snap.batchStartTotal) > 0 || Number(snap.totalBeforeClose) > 0)) {
+        if (snap && snap.verifiedAfterClose
+            && typeof snap.totalAfterClose === 'number'
+            && !(Number(snap.batchStartTotal) > 0)) {
+          // Antrean sudah dicek ulang di ERP sesudah pengerjaan selesai:
+          // tampilkan keadaan akhir saja, tanpa hitungan antrean awal yang
+          // tidak lagi sebanding (sebagian close di luar filter antrean ini).
+          var rentangAkhir = snap.dateFrom && snap.dateTo
+            ? formatDateShort(snap.dateFrom) + ' – ' + formatDate(snap.dateTo) : '';
+          var sisaAkhir = Number(snap.totalAfterClose);
+          stats = '<p class="status-desc">Antrean Receiving RTF'
+            + (rentangAkhir ? ' ' + rentangAkhir : '')
+            + (sisaAkhir === 0 ? ' sudah habis' : '')
+            + ': sisa ' + num(sisaAkhir) + ' dokumen, terverifikasi dari ERP '
+            + formatDate(snap.checkedDate)
+            + (snap.checkedNote ? ' ' + esc(snap.checkedNote) : '')
+            + '. Dokumen yang sudah di-close tidak lagi tampil di daftar'
+            + ' Receiving.</p>'
+            + '<div class="close-stats">'
+            + '<div class="close-stat done"><span class="stat-num">' + num(list.length)
+            + '</span><span class="stat-label">total sudah close delivery'
+            + ' tercatat</span></div>'
+            + '<div class="close-stat done"><span class="stat-num">' + num(sisaAkhir)
+            + '</span><span class="stat-label">sisa Receiving RTF'
+            + (rentangAkhir ? ' ' + rentangAkhir : '')
+            + ' (terverifikasi di ERP)</span></div>'
+            + (failed.length
+                ? '<div class="close-stat"><span class="stat-num">' + num(failed.length)
+                  + '</span><span class="stat-label">gagal “Cannot close delivery”,'
+                  + ' dilewati</span></div>'
+                : '')
+            + ((brandData().closeSkipped || []).length
+                ? '<div class="close-stat"><span class="stat-num">'
+                  + num(brandData().closeSkipped.length)
+                  + '</span><span class="stat-label">Authorized, dilewati'
+                  + ' (tidak di-close)</span></div>'
+                : '')
+            + '</div>';
+        } else if (snap && (Number(snap.batchStartTotal) > 0 || Number(snap.totalBeforeClose) > 0)) {
           var awal = Number(snap.batchStartTotal || snap.totalBeforeClose);
           var verified = snap.verifiedAfterClose
             && typeof snap.totalAfterClose === 'number';
@@ -811,6 +871,7 @@
           + '</div>'
           + renderStatusTotals()
           + renderCloseFailures()
+          + renderCloseSkipped()
           + (list.length
               ? '<div class="close-filters">'
                 + '<div class="field"><label for="close-filter-date">Tanggal GD</label>'
@@ -954,12 +1015,18 @@
                     + (detailComplete() ? ' terbaca' : '') : '') + '.'
             : '';
           var detailNote = '';
-          if (detailComplete()) {
-            detailNote = ' Detail ' + readableDocs().length + ' dokumen terbaca penuh';
+          if (documents().length) {
+            detailNote = ' Detail item terbaca penuh ' + readableDocs().length
+              + ' dokumen';
             failedDocs().forEach(function (d) {
               detailNote += '; ' + d.reference + ' (' + formatDateShort(d.date)
                 + ') gagal dibuka, destination dan itemnya belum diketahui';
             });
+            var belumTerbaca = Number(snap.total) - documents().length;
+            if (belumTerbaca > 0) {
+              detailNote += '; ' + belumTerbaca
+                + ' dokumen selebihnya belum dibaca detailnya';
+            }
             detailNote += '.';
           }
           return '<section class="hero">' + head
@@ -1023,7 +1090,9 @@
           + ' dokumen RTF Pending. Jumlah per tanggal dokumen di bawah ini hasil cek ulang'
           + ' ERP; '
           + (documents().length
-              ? 'item per dokumen di luar snapshot lama belum dibaca, jadi tidak ditampilkan.'
+              ? 'detail yang tercatat ' + documents().length + ' dokumen, '
+                + 'selisih ' + Math.max(Number(snap.total) - documents().length, 0)
+                + ' dokumen pada cek ulang ini belum dibaca detailnya.'
               : 'detail item per dokumen belum dicek, jadi tidak ditampilkan.')
           + esc(note) + '</p>'
           + '<ul class="bar-grid">'
@@ -1044,8 +1113,9 @@
       // ---------- Cabang tujuan + detail yang belum dicek ----------
       function renderDestinations() {
         var snap = brandData().pendingSnapshot;
-        // Detail lengkap: rekap per cabang di bawah sudah memuat jumlah per cabang.
-        if (detailComplete()) return '';
+        // Detail per dokumen ada: rekap per cabang di bawah sudah memuat
+        // jumlah per cabang, jadi daftar destination tanpa angka ini dobel.
+        if (documents().length) return '';
         if (!snap || !(snap.destinations || []).length) return '';
         return '<section class="section" aria-labelledby="cabang-tujuan">'
           + '<h2 id="cabang-tujuan">Cabang tujuan · cek ' + formatDate(snap.checkedDate) + '</h2>'
@@ -1107,11 +1177,12 @@
           desc += ' Satuan apa adanya per item; Request Qty sama dengan Deliver Qty'
             + ' karena belum ada GD.';
         } else {
-          desc = 'Dari ' + docs.length + ' dokumen yang itemnya terbaca'
+          desc = 'Dari ' + readableDocs().length + ' dokumen yang itemnya terbaca penuh'
             + ' pada cek ' + formatDate(brandData().documentsCheckedDate)
-            + '. Item dokumen di luar snapshot itu belum dibaca pada cek ulang'
+            + '. Dokumen Pending selebihnya pada cek ulang'
             + (brandData().pendingSnapshot && brandData().pendingSnapshot.checkedDate
-                ? ' ' + formatDateShort(brandData().pendingSnapshot.checkedDate) : '') + '.';
+                ? ' ' + formatDateShort(brandData().pendingSnapshot.checkedDate) : '')
+            + ' belum dibaca detail itemnya, jadi tidak ikut dihitung.';
         }
         var shown = compact ? 12 : items.length;
         return '<section class="section" aria-labelledby="total-item">'

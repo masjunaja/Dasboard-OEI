@@ -1780,6 +1780,897 @@
           "gdDate": "2026-12-12",
           "gdNumber": "GD202612120126",
           "items": []
+        },
+        {
+          "cdNumber": "CD202612230002",
+          "closeDate": "2026-12-23",
+          "destination": "018 SBI PARUNG",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-23",
+          "gdNumber": "GD202612230205",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612260001",
+          "closeDate": "2026-12-26",
+          "destination": "018 SBI PARUNG",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-26",
+          "gdNumber": "GD202612260082",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612260002",
+          "closeDate": "2026-12-26",
+          "destination": "018 SBI PARUNG",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-26",
+          "gdNumber": "GD202612260083",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120003",
+          "closeDate": "2026-12-12",
+          "destination": "012 SBI JATIWARNA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120114",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120004",
+          "closeDate": "2026-12-12",
+          "destination": "012 SBI JATIWARNA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120123",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612160004",
+          "closeDate": "2026-12-16",
+          "destination": "012 SBI JATIWARNA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-16",
+          "gdNumber": "GD202612160116",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612190001",
+          "closeDate": "2026-12-19",
+          "destination": "012 SBI JATIWARNA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190173",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612190002",
+          "closeDate": "2026-12-19",
+          "destination": "012 SBI JATIWARNA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190188",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612230003",
+          "closeDate": "2026-12-23",
+          "destination": "012 SBI JATIWARNA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-23",
+          "gdNumber": "GD202612230215",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612230004",
+          "closeDate": "2026-12-23",
+          "destination": "012 SBI JATIWARNA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-23",
+          "gdNumber": "GD202612230218",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612260003",
+          "closeDate": "2026-12-26",
+          "destination": "012 SBI JATIWARNA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-26",
+          "gdNumber": "GD202612260121",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612260004",
+          "closeDate": "2026-12-26",
+          "destination": "012 SBI JATIWARNA",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-26",
+          "gdNumber": "GD202612260131",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120005",
+          "closeDate": "2026-12-12",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120124",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120006",
+          "closeDate": "2026-12-12",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120113",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120007",
+          "closeDate": "2026-12-12",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120125",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120008",
+          "closeDate": "2026-12-12",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120115",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120009",
+          "closeDate": "2026-12-12",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120127",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120010",
+          "closeDate": "2026-12-12",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120116",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120011",
+          "closeDate": "2026-12-12",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120128",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120012",
+          "closeDate": "2026-12-12",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120119",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120013",
+          "closeDate": "2026-12-12",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120129",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120014",
+          "closeDate": "2026-12-12",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120120",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120015",
+          "closeDate": "2026-12-12",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120130",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120016",
+          "closeDate": "2026-12-12",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120121",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120017",
+          "closeDate": "2026-12-12",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120131",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612120018",
+          "closeDate": "2026-12-12",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-12",
+          "gdNumber": "GD202612120122",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612140001",
+          "closeDate": "2026-12-14",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-14",
+          "gdNumber": "GD202612140112",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612140002",
+          "closeDate": "2026-12-14",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-14",
+          "gdNumber": "GD202612140114",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612140003",
+          "closeDate": "2026-12-14",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-14",
+          "gdNumber": "GD202612140116",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612140004",
+          "closeDate": "2026-12-14",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-14",
+          "gdNumber": "GD202612140118",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612140005",
+          "closeDate": "2026-12-14",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-14",
+          "gdNumber": "GD202612140122",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612140006",
+          "closeDate": "2026-12-14",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-14",
+          "gdNumber": "GD202612140110",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612150004",
+          "closeDate": "2026-12-15",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-15",
+          "gdNumber": "GD202612150146",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612150005",
+          "closeDate": "2026-12-15",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-15",
+          "gdNumber": "GD202612150133",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612150006",
+          "closeDate": "2026-12-15",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-15",
+          "gdNumber": "GD202612150149",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612150007",
+          "closeDate": "2026-12-15",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-15",
+          "gdNumber": "GD202612150134",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612150008",
+          "closeDate": "2026-12-15",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-15",
+          "gdNumber": "GD202612150151",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612150009",
+          "closeDate": "2026-12-15",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-15",
+          "gdNumber": "GD202612150135",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612150010",
+          "closeDate": "2026-12-15",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-15",
+          "gdNumber": "GD202612150153",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612150011",
+          "closeDate": "2026-12-15",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-15",
+          "gdNumber": "GD202612150137",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612150012",
+          "closeDate": "2026-12-15",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-15",
+          "gdNumber": "GD202612150154",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612150013",
+          "closeDate": "2026-12-15",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-15",
+          "gdNumber": "GD202612150138",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612150014",
+          "closeDate": "2026-12-15",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-15",
+          "gdNumber": "GD202612150156",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612150015",
+          "closeDate": "2026-12-15",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-15",
+          "gdNumber": "GD202612150143",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612150016",
+          "closeDate": "2026-12-15",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-15",
+          "gdNumber": "GD202612150144",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612160005",
+          "closeDate": "2026-12-16",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-16",
+          "gdNumber": "GD202612160102",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612160006",
+          "closeDate": "2026-12-16",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-16",
+          "gdNumber": "GD202612160114",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612160007",
+          "closeDate": "2026-12-16",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-16",
+          "gdNumber": "GD202612160103",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612160008",
+          "closeDate": "2026-12-16",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-16",
+          "gdNumber": "GD202612160104",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612160009",
+          "closeDate": "2026-12-16",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-16",
+          "gdNumber": "GD202612160105",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612160010",
+          "closeDate": "2026-12-16",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-16",
+          "gdNumber": "GD202612160107",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612160011",
+          "closeDate": "2026-12-16",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-16",
+          "gdNumber": "GD202612160109",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612160012",
+          "closeDate": "2026-12-16",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-16",
+          "gdNumber": "GD202612160100",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612160013",
+          "closeDate": "2026-12-16",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-16",
+          "gdNumber": "GD202612160101",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612160014",
+          "closeDate": "2026-12-16",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-16",
+          "gdNumber": "GD202612160110",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612160015",
+          "closeDate": "2026-12-16",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-16",
+          "gdNumber": "GD202612160113",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612170001",
+          "closeDate": "2026-12-17",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-17",
+          "gdNumber": "GD202612170117",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612170002",
+          "closeDate": "2026-12-17",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-17",
+          "gdNumber": "GD202612170119",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612170003",
+          "closeDate": "2026-12-17",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-17",
+          "gdNumber": "GD202612170109",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612170004",
+          "closeDate": "2026-12-17",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-17",
+          "gdNumber": "GD202612170111",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612170005",
+          "closeDate": "2026-12-17",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-17",
+          "gdNumber": "GD202612170116",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612180003",
+          "closeDate": "2026-12-18",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-18",
+          "gdNumber": "GD202612180117",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612180004",
+          "closeDate": "2026-12-18",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-18",
+          "gdNumber": "GD202612180127",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612180005",
+          "closeDate": "2026-12-18",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-18",
+          "gdNumber": "GD202612180118",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612180006",
+          "closeDate": "2026-12-18",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-18",
+          "gdNumber": "GD202612180131",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612180007",
+          "closeDate": "2026-12-18",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-18",
+          "gdNumber": "GD202612180104",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612180008",
+          "closeDate": "2026-12-18",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-18",
+          "gdNumber": "GD202612180120",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612180009",
+          "closeDate": "2026-12-18",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-18",
+          "gdNumber": "GD202612180106",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612180010",
+          "closeDate": "2026-12-18",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-18",
+          "gdNumber": "GD202612180121",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612180011",
+          "closeDate": "2026-12-18",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-18",
+          "gdNumber": "GD202612180107",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612180012",
+          "closeDate": "2026-12-18",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-18",
+          "gdNumber": "GD202612180123",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612180013",
+          "closeDate": "2026-12-18",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-18",
+          "gdNumber": "GD202612180109",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612180014",
+          "closeDate": "2026-12-18",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-18",
+          "gdNumber": "GD202612180124",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612180015",
+          "closeDate": "2026-12-18",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-18",
+          "gdNumber": "GD202612180115",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612180016",
+          "closeDate": "2026-12-18",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-18",
+          "gdNumber": "GD202612180114",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612180017",
+          "closeDate": "2026-12-18",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-18",
+          "gdNumber": "GD202612180125",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612180018",
+          "closeDate": "2026-12-18",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-18",
+          "gdNumber": "GD202612180126",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612190003",
+          "closeDate": "2026-12-19",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190174",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612190004",
+          "closeDate": "2026-12-19",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190175",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612190005",
+          "closeDate": "2026-12-19",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190176",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612190006",
+          "closeDate": "2026-12-19",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190178",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612190007",
+          "closeDate": "2026-12-19",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190180",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612190008",
+          "closeDate": "2026-12-19",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190181",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612190009",
+          "closeDate": "2026-12-19",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190182",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612190010",
+          "closeDate": "2026-12-19",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190183",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612190011",
+          "closeDate": "2026-12-19",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190185",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612190012",
+          "closeDate": "2026-12-19",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190186",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612190013",
+          "closeDate": "2026-12-19",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190187",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612190014",
+          "closeDate": "2026-12-19",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190190",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612190015",
+          "closeDate": "2026-12-19",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190191",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612190016",
+          "closeDate": "2026-12-19",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190192",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612220001",
+          "closeDate": "2026-12-22",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-22",
+          "gdNumber": "GD202612220041",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612260005",
+          "closeDate": "2026-12-26",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-26",
+          "gdNumber": "GD202612260079",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612260006",
+          "closeDate": "2026-12-26",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-26",
+          "gdNumber": "GD202612260084",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612260007",
+          "closeDate": "2026-12-26",
+          "destination": "Destination tidak dicatat",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-26",
+          "gdNumber": "GD202612260085",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612260008",
+          "closeDate": "2026-12-26",
+          "destination": "028 SBI CIKEAS",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-26",
+          "gdNumber": "GD202612260130",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612260009",
+          "closeDate": "2026-12-26",
+          "destination": "028 SBI CIKEAS",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-26",
+          "gdNumber": "GD202612260123",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612230005",
+          "closeDate": "2026-12-23",
+          "destination": "028 SBI CIKEAS",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-23",
+          "gdNumber": "GD202612230224",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612230006",
+          "closeDate": "2026-12-23",
+          "destination": "028 SBI CIKEAS",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-23",
+          "gdNumber": "GD202612230223",
+          "items": []
         }
       ],
       "closeFailures": [
@@ -1812,6 +2703,20 @@
           "gdDate": "2026-12-08",
           "gdNumber": "GD202612080147",
           "reason": "Cannot close delivery"
+        }
+      ],
+      "closeSkipped": [
+        {
+          "destination": "012 SBI JATIWARNA",
+          "gdDate": "2026-12-07",
+          "gdNumber": "GD202612070104",
+          "reason": "Authorized"
+        },
+        {
+          "destination": "012 SBI JATIWARNA",
+          "gdDate": "2026-12-09",
+          "gdNumber": "GD202612090127",
+          "reason": "Authorized"
         }
       ],
       "code": "SBI",
@@ -7567,32 +8472,31 @@
             "date": "2026-12-27"
           },
           {
-            "count": 15,
+            "count": 16,
             "date": "2026-12-28"
           }
         ],
-        "total": 87
+        "total": 88
       },
       "receivingSnapshot": {
-        "batchClosed": 50,
-        "batchStartTotal": 135,
         "checkedDate": "2026-12-28",
+        "checkedNote": "malam",
         "dateFrom": "2026-12-01",
         "dateTo": "2026-12-27",
-        "estimatedAfterClose": 90,
         "filter": "Additional Information rtf, Status Receiving, tanggal 01-12-2026 s.d. 27-12-2026",
-        "totalBeforeClose": 136,
-        "verifiedAfterClose": false,
-        "workedThroughDate": "2026-12-12"
+        "totalAfterClose": 0,
+        "verifiedAfterClose": true
       },
       "shortName": "Sambal Bakar Indonesia",
       "statusTotals": {
-        "authorized": null,
-        "checkedDate": null,
-        "finished": null,
-        "new": null,
-        "pending": null,
-        "receiving": null
+        "authorized": 28,
+        "checkedDate": "2026-12-28",
+        "checkedNote": "malam",
+        "filter": "Filter Additional Information \u201crtf\u201d, dokumen 1\u201328 Des 2026",
+        "finished": 185,
+        "new": 0,
+        "pending": 88,
+        "receiving": 0
       }
     }
   },
