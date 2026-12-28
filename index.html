@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <link rel="icon" type="image/webp" href="assets/IMG-20261227-WA0014.jpg" />
+    <link rel="icon" type="image/jpeg" href="assets/IMG-20261227-WA0014.jpg" />
     <title>Dasbor Laporan GD RTF</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -50,6 +50,23 @@
           --emerald-text: #6ee7b7;
         }
       }
+      /* Brand SBI: aksen merah sambal, struktur sama dengan OEI */
+      body[data-brand="sbi"] {
+        --accent: #b3261e;
+        --accent-strong: #c93a2e;
+        --on-accent: #ffffff;
+        --oseng: #b3261e;
+        --hero-bg: #221511;
+      }
+      @media (prefers-color-scheme: dark) {
+        body[data-brand="sbi"] {
+          --accent: #ff9d8a;
+          --accent-strong: #d84a3a;
+          --on-accent: #ffffff;
+          --oseng: #ff9d8a;
+          --hero-bg: #180d0b;
+        }
+      }
       * { box-sizing: border-box; }
       body {
         margin: 0;
@@ -93,6 +110,52 @@
         background: var(--emerald-soft); color: var(--emerald-text);
         font-size: 12px; font-weight: 600; vertical-align: middle;
       }
+
+      /* Switch brand OEI / SBI */
+      .brand-switch {
+        display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
+        padding: 6px; border-radius: 16px; background: var(--surface-2);
+      }
+      .brand-btn {
+        border: none; border-radius: 11px; background: transparent;
+        padding: 10px 14px; text-align: left; color: var(--dim);
+      }
+      .brand-btn .brand-code {
+        display: block; font-family: var(--font-display);
+        font-size: 22px; font-weight: 800; line-height: 1.15; letter-spacing: 0.02em;
+      }
+      .brand-btn .brand-name {
+        display: block; margin-top: 2px; font-size: 13px; font-weight: 600;
+        line-height: 1.35; overflow-wrap: anywhere;
+      }
+      .brand-btn .brand-meta {
+        display: block; margin-top: 2px; font-size: 12px;
+        font-variant-numeric: tabular-nums;
+      }
+      .brand-btn[aria-pressed="true"] {
+        background: var(--surface); color: var(--text);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.14);
+      }
+      .brand-btn[aria-pressed="true"] .brand-code { color: var(--accent); }
+      .brand-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .hero-monogram {
+        width: 56px; height: 56px; border-radius: 999px; flex: none;
+        display: flex; align-items: center; justify-content: center;
+        background: var(--accent-strong); color: var(--on-accent);
+        font-family: var(--font-display); font-size: 17px; font-weight: 800;
+        letter-spacing: 0.03em;
+      }
+      /* Daftar cabang tujuan (tanpa angka per cabang) */
+      .branch-grid {
+        margin-top: 12px; display: grid; gap: 8px;
+        grid-template-columns: repeat(auto-fill, minmax(158px, 1fr));
+      }
+      .branch-chip {
+        background: var(--surface); border-radius: 10px; padding: 10px 12px;
+        font-size: 14px; font-weight: 600; overflow-wrap: anywhere;
+      }
+      .detail-empty { padding: 20px; }
+      @media (min-width: 640px) { .detail-empty { padding-left: 28px; padding-right: 28px; } }
 
       /* Status eksekusi hari ini */
       .status-card { padding: 20px; margin-top: 16px; }
@@ -304,7 +367,43 @@
       ];
 
       var DATA = null;
+      var activeBrand = (location.hash || '').toLowerCase().indexOf('sbi') >= 0 ? 'sbi' : 'oei';
+      document.body.setAttribute('data-brand', activeBrand);
       var state = { branch: 'semua', date: 'semua', search: '' };
+      var BRAND_DEFAULTS = {
+        oei: { code: 'OEI', name: 'PT Oseng Endok Indonesia', shortName: 'Oseng Endok Indonesia' },
+        sbi: { code: 'SBI', name: 'PT Sambal Bakar Indonesia', shortName: 'Sambal Bakar Indonesia' }
+      };
+      // data.json baru: { brands: { oei: {...}, sbi: {...} } }.
+      // File lama satu brand tetap terbaca sebagai OEI.
+      function normalizeData(data) {
+        data = data || {};
+        if (!data.brands) {
+          data = {
+            updatedAt: data.updatedAt || null,
+            brands: { oei: {
+              executions: data.executions || [],
+              pendingSnapshot: data.pendingSnapshot || null,
+              documentsCheckedDate: data.documentsCheckedDate || null,
+              documents: data.documents || []
+            } }
+          };
+        }
+        ['oei', 'sbi'].forEach(function (key) {
+          var b = data.brands[key] || (data.brands[key] = {});
+          b.code = b.code || BRAND_DEFAULTS[key].code;
+          b.name = b.name || BRAND_DEFAULTS[key].name;
+          b.shortName = b.shortName || BRAND_DEFAULTS[key].shortName;
+          b.executions = b.executions || [];
+          b.documents = b.documents || [];
+          if (!('pendingSnapshot' in b)) b.pendingSnapshot = null;
+          if (!('documentsCheckedDate' in b)) b.documentsCheckedDate = null;
+        });
+        return data;
+      }
+      function brandData() {
+        return (DATA && DATA.brands && DATA.brands[activeBrand]) || {};
+      }
 
       function esc(s) {
         return String(s == null ? '' : s)
@@ -345,12 +444,12 @@
       }
 
       function executions() {
-        return (DATA.executions || []).slice().sort(function (a, b) {
+        return (brandData().executions || []).slice().sort(function (a, b) {
           if (a.executionDate !== b.executionDate) return a.executionDate < b.executionDate ? 1 : -1;
           return String(a.gdNumber || '').localeCompare(String(b.gdNumber || ''));
         });
       }
-      function documents() { return DATA.documents || []; }
+      function documents() { return brandData().documents || []; }
       function docTotalQty(doc) {
         if (typeof doc.totalQty === 'number') return doc.totalQty;
         return (doc.items || []).reduce(function (s, i) { return s + (Number(i.qty) || 0); }, 0);
@@ -367,6 +466,41 @@
           return Number(i.deliverQty) === 0 && Number(i.requestQty) > 0;
         }).length;
       }
+
+      // ---------- Switch brand ----------
+      function renderBrandSwitch() {
+        return '<nav class="brand-switch" aria-label="Pilih brand">'
+          + ['oei', 'sbi'].map(function (key) {
+              var b = DATA.brands[key];
+              var total = b.pendingSnapshot && Number(b.pendingSnapshot.total) > 0
+                ? Number(b.pendingSnapshot.total)
+                : ((b.documents || []).length || null);
+              var active = key === activeBrand;
+              return '<button type="button" class="brand-btn" data-brand="' + key + '"'
+                + ' aria-pressed="' + active + '"'
+                + ' aria-label="Brand ' + esc(b.code) + ', ' + esc(b.name)
+                + (total !== null ? ', ' + total + ' dokumen Pending' : ', belum dicek') + '">'
+                + '<span class="brand-code">' + esc(b.code) + '</span>'
+                + '<span class="brand-name">' + esc(b.shortName) + '</span>'
+                + '<span class="brand-meta">'
+                + (total !== null ? num(total) + ' dokumen Pending' : 'Belum dicek')
+                + '</span></button>';
+            }).join('')
+          + '</nav>';
+      }
+      function switchBrand(key) {
+        if (!DATA || !DATA.brands[key] || key === activeBrand) return;
+        activeBrand = key;
+        state = { branch: 'semua', date: 'semua', search: '' };
+        if (!overlay.hidden) closeModal();
+        try { history.replaceState(null, '', '#' + key); } catch (err) { /* abaikan */ }
+        render();
+        window.scrollTo(0, 0);
+      }
+      window.addEventListener('hashchange', function () {
+        var key = (location.hash || '').toLowerCase().indexOf('sbi') >= 0 ? 'sbi' : 'oei';
+        switchBrand(key);
+      });
 
       // ---------- Status eksekusi + grup per tanggal ----------
       function renderExecutions() {
@@ -393,16 +527,20 @@
             + list.filter(function (e) { return e.executionDate === lastDate; }).length
             + ' dokumen).';
         } else {
-          desc = 'Belum ada eksekusi GD yang tercatat di dasbor ini.';
+          desc = 'Belum ada eksekusi GD ' + brandData().code
+            + ' yang tercatat di dasbor ini.';
         }
 
+        var statusTitle = done ? 'Sudah di-GD hari ini'
+          : (list.length ? 'Belum di-GD hari ini' : 'Belum ada eksekusi GD tercatat');
         var html = '<section aria-labelledby="status-eksekusi">'
           + '<div class="card status-card">'
-          + '<p class="small dim">Laporan eksekusi GD · hari ini ' + formatDate(today) + '</p>'
+          + '<p class="small dim">Laporan eksekusi GD ' + esc(brandData().code)
+          + ' · hari ini ' + formatDate(today) + '</p>'
           + '<div class="status-head"><span class="dot ' + (done ? 'done' : 'none')
           + '" aria-hidden="true"></span>'
           + '<h2 class="status-title" id="status-eksekusi">'
-          + (done ? 'Sudah di-GD hari ini' : 'Belum di-GD hari ini') + '</h2></div>'
+          + statusTitle + '</h2></div>'
           + '<p class="status-desc">' + esc(desc) + '</p>'
           + '<button type="button" class="btn-accent" id="toggle-form" aria-expanded="false">'
           + 'Catat eksekusi GD</button>'
@@ -452,12 +590,16 @@
 
       // ---------- Hero snapshot Pending ----------
       function renderHero() {
-        var snap = DATA.pendingSnapshot;
+        var brand = brandData();
+        var snap = brand.pendingSnapshot;
         var docs = documents();
         var head = '<div class="hero-top"><div class="grow">'
-          + '<p class="hero-label">Snapshot Pending · Goods Delivery RTF · PT Oseng Endok Indonesia</p>';
-        var logo = '<img class="hero-logo" src="assets/IMG-20261227-WA0014.jpg" alt="Logo Oseng Endok"'
-          + ' onerror="this.style.display=\'none\'" />';
+          + '<p class="hero-label">Snapshot Pending · Goods Delivery RTF · '
+          + esc(brand.name) + '</p>';
+        var logo = activeBrand === 'oei'
+          ? '<img class="hero-logo" src="assets/IMG-20261227-WA0014.jpg" alt="Logo Oseng Endok"'
+            + ' onerror="this.style.display=\'none\'" />'
+          : '<span class="hero-monogram" aria-hidden="true">' + esc(brand.code) + '</span>';
         if (snap && Number(snap.total) > 0) {
           var perDate = (snap.perDate || []).slice().sort(function (a, b) {
             return a.date < b.date ? -1 : 1;
@@ -475,13 +617,25 @@
               + shortGdList(pendingExecs.map(function (e) { return e.gdNumber; }))
               + ') tetapi masih tampil Pending di daftar ERP.'
             : '';
+          var originNote = snap.origin
+            ? ' Asal ' + snap.origin
+              + ((snap.destinations || []).length
+                  ? ' ke ' + snap.destinations.length + ' cabang tujuan' : '') + '.'
+            : '';
           return '<section class="hero">' + head
             + '<div class="hero-big"><span class="hero-num">' + num(snap.total) + '</span>'
             + '<span class="hero-unit">dokumen Pending</span></div>'
             + '<p class="hero-desc">Filter Additional Information “rtf” + Pending'
-            + esc(range) + '.' + esc(note) + '</p>'
+            + esc(range) + '.' + esc(originNote) + esc(note) + '</p>'
             + '<p class="hero-checked">Dicek ulang dari ERP ESB · '
             + formatDate(snap.checkedDate) + '</p>'
+            + '</div>' + logo + '</div></section>';
+        }
+        if (!docs.length) {
+          return '<section class="hero">' + head
+            + '<div class="hero-big"><span class="hero-unit">Snapshot Pending belum dicek</span></div>'
+            + '<p class="hero-desc">Data Goods Delivery RTF ' + esc(brand.code)
+            + ' belum dibaca dari ERP ESB, jadi belum ada angka yang ditampilkan.</p>'
             + '</div>' + logo + '</div></section>';
         }
         var branches = {};
@@ -496,15 +650,15 @@
           + (dates.length ? ' · ' + formatDateShort(dates[0]) + ' – '
               + formatDate(dates[dates.length - 1]) : '')
           + ' · GD Number belum terisi · total ' + num(totalQty) + ' pack</p>'
-          + (DATA.documentsCheckedDate
+          + (brand.documentsCheckedDate
               ? '<p class="hero-checked">Dicek dari ERP ESB · '
-                + formatDate(DATA.documentsCheckedDate) + '</p>' : '')
+                + formatDate(brand.documentsCheckedDate) + '</p>' : '')
           + '</div>' + logo + '</div></section>';
       }
 
       // ---------- Pending per tanggal (cek ulang) ----------
       function renderPendingPerDate() {
-        var snap = DATA.pendingSnapshot;
+        var snap = brandData().pendingSnapshot;
         if (!snap || !(Number(snap.total) > 0) || !(snap.perDate || []).length) return '';
         var perDate = snap.perDate.slice().sort(function (a, b) {
           return a.date < b.date ? -1 : 1;
@@ -525,8 +679,11 @@
           + formatDate(snap.checkedDate) + '</h2>'
           + '<p class="section-desc">Total ' + num(snap.total)
           + ' dokumen RTF Pending. Jumlah per tanggal dokumen di bawah ini hasil cek ulang'
-          + ' ERP; item per dokumen di luar snapshot lama belum dibaca, jadi tidak'
-          + ' ditampilkan.' + esc(note) + '</p>'
+          + ' ERP; '
+          + (documents().length
+              ? 'item per dokumen di luar snapshot lama belum dibaca, jadi tidak ditampilkan.'
+              : 'detail item per dokumen belum dicek, jadi tidak ditampilkan.')
+          + esc(note) + '</p>'
           + '<ul class="bar-grid">'
           + perDate.map(function (r) {
               var isChecked = r.date === snap.checkedDate && pendingExecs.length > 0;
@@ -542,9 +699,41 @@
           + '</ul></section>';
       }
 
+      // ---------- Cabang tujuan + detail yang belum dicek ----------
+      function renderDestinations() {
+        var snap = brandData().pendingSnapshot;
+        if (!snap || !(snap.destinations || []).length) return '';
+        return '<section class="section" aria-labelledby="cabang-tujuan">'
+          + '<h2 id="cabang-tujuan">Cabang tujuan · cek ' + formatDate(snap.checkedDate) + '</h2>'
+          + '<p class="section-desc">' + snap.destinations.length + ' destination unik'
+          + (snap.origin ? ' dari asal ' + esc(snap.origin) : '')
+          + '. Jumlah dokumen per cabang belum dicek, jadi daftar ini tanpa angka'
+          + ' per cabang.</p>'
+          + '<ul class="branch-grid">'
+          + snap.destinations.map(function (name) {
+              return '<li class="branch-chip">' + esc(name) + '</li>';
+            }).join('')
+          + '</ul></section>';
+      }
+      function renderDetailEmpty() {
+        if (documents().length) return '';
+        var brand = brandData();
+        var desc = brand.pendingSnapshot
+          ? 'Untuk ' + brand.code + ', yang sudah dicek baru total Pending, jumlah per'
+            + ' tanggal, dan daftar cabang tujuan. Detail per dokumen dan itemnya belum'
+            + ' dibaca dari ERP, jadi belum ditampilkan di sini.'
+          : 'Detail per dokumen dan item ' + brand.code + ' belum dibaca dari ERP,'
+            + ' jadi belum ditampilkan di sini.';
+        return '<section class="section"><div class="card detail-empty">'
+          + '<h2>Detail dokumen &amp; item belum dicek</h2>'
+          + '<p class="section-desc">' + esc(desc) + '</p>'
+          + '</div></section>';
+      }
+
       // ---------- Detail snapshot lama: total per item, rekap, dokumen ----------
       function checkedShort() {
-        return DATA.documentsCheckedDate ? formatDateShort(DATA.documentsCheckedDate) : '';
+        return brandData().documentsCheckedDate
+          ? formatDateShort(brandData().documentsCheckedDate) : '';
       }
       function itemTotals() {
         var map = {};
@@ -565,10 +754,10 @@
         return '<section class="section" aria-labelledby="total-item">'
           + '<h2 id="total-item">Total per item · detail cek ' + checkedShort() + '</h2>'
           + '<p class="section-desc">Dari ' + docs.length + ' dokumen yang itemnya terbaca'
-          + ' pada cek ' + formatDate(DATA.documentsCheckedDate)
+          + ' pada cek ' + formatDate(brandData().documentsCheckedDate)
           + '. Item dokumen di luar snapshot itu belum dibaca pada cek ulang'
-          + (DATA.pendingSnapshot && DATA.pendingSnapshot.checkedDate
-              ? ' ' + formatDateShort(DATA.pendingSnapshot.checkedDate) : '') + '.</p>'
+          + (brandData().pendingSnapshot && brandData().pendingSnapshot.checkedDate
+              ? ' ' + formatDateShort(brandData().pendingSnapshot.checkedDate) : '') + '.</p>'
           + '<ul class="item-grid">'
           + itemTotals().map(function (item) {
               return '<li class="card item-card"><div class="item-top">'
@@ -750,7 +939,7 @@
         var url = URL.createObjectURL(blob);
         var a = document.createElement('a');
         a.href = url;
-        a.download = 'laporan-gd-rtf-pending.csv';
+        a.download = 'laporan-gd-rtf-' + activeBrand + '-pending.csv';
         document.body.appendChild(a);
         a.click();
         a.remove();
@@ -839,6 +1028,9 @@
       // lalu diunggah menggantikan data.json di GitHub.
       function formHtml() {
         var today = todayJakarta();
+        var presetItems = activeBrand === 'oei' ? PRESET_ITEMS : ['', '', '', '', ''];
+        var destPlaceholder = activeBrand === 'oei'
+          ? '009 OEI KALIMALANG' : '001 SBI PETA BARAT';
         return '<form class="exec-form" id="exec-form">'
           + '<div class="form-grid">'
           + '<div class="field"><label for="f-date">Tanggal eksekusi</label>'
@@ -846,7 +1038,7 @@
           + '<div class="field"><label for="f-reference">Reference</label>'
           + '<input type="text" id="f-reference" placeholder="TF202612290001" /></div>'
           + '<div class="field"><label for="f-destination">Destination</label>'
-          + '<input type="text" id="f-destination" placeholder="009 OEI KALIMALANG" /></div>'
+          + '<input type="text" id="f-destination" placeholder="' + destPlaceholder + '" /></div>'
           + '<div class="field"><label for="f-gd">GD Number</label>'
           + '<input type="text" id="f-gd" placeholder="GD202612290001" /></div>'
           + '</div>'
@@ -855,7 +1047,7 @@
           + '<p class="small" style="margin-top:16px;font-weight:500">Item '
           + '(kosongkan baris yang tidak ada)</p>'
           + '<div class="form-items" id="form-items">'
-          + PRESET_ITEMS.map(function (name, idx) { return formItemHtml(name, idx); }).join('')
+          + presetItems.map(function (name, idx) { return formItemHtml(name, idx); }).join('')
           + '</div>'
           + '<button type="button" class="link-btn" id="add-item-row" style="margin-top:8px">'
           + '+ Tambah baris item</button>'
@@ -923,7 +1115,8 @@
         var gdNumber = document.getElementById('f-gd').value.trim();
         if (!date) return fail('Tanggal eksekusi wajib diisi.');
         if (!reference) return fail('Reference wajib diisi, mis. TF202612290001.');
-        if (!destination) return fail('Destination wajib diisi, mis. 009 OEI KALIMALANG.');
+        if (!destination) return fail('Destination wajib diisi, mis. '
+          + (activeBrand === 'oei' ? '009 OEI KALIMALANG' : '001 SBI PETA BARAT') + '.');
         if (!gdNumber) return fail('GD Number wajib diisi, mis. GD202612290001.');
         var rows = document.querySelectorAll('#form-items .form-item');
         var items = [];
@@ -962,7 +1155,7 @@
           totalDeliverQty: items.reduce(function (s, i) { return s + i.deliverQty; }, 0),
           items: items
         };
-        DATA.executions = (DATA.executions || []).concat([entry]);
+        brandData().executions = (brandData().executions || []).concat([entry]);
         DATA.updatedAt = todayJakarta();
 
         var blob = new Blob([JSON.stringify(DATA, null, 2) + '\n'],
@@ -989,8 +1182,15 @@
 
       // ---------- Render utama ----------
       function render() {
-        app.innerHTML = renderExecutions() + renderHero() + renderPendingPerDate()
+        document.body.setAttribute('data-brand', activeBrand);
+        app.innerHTML = renderBrandSwitch() + renderExecutions() + renderHero()
+          + renderPendingPerDate() + renderDestinations() + renderDetailEmpty()
           + renderItemTotals() + renderRecaps() + renderDocsSection();
+        document.querySelectorAll('[data-brand]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            switchBrand(btn.getAttribute('data-brand'));
+          });
+        });
         wireForm();
         var branchSel = document.getElementById('filter-branch');
         var dateSel = document.getElementById('filter-date');
@@ -1071,7 +1271,7 @@
               return res.json();
             });
           })
-          .then(function (data) { DATA = data; render(); })
+          .then(function (data) { DATA = normalizeData(data); render(); })
           .catch(showError);
       }
 
