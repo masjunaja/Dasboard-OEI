@@ -1228,6 +1228,198 @@
           "stillPendingInErp": true,
           "totalDeliverQty": 5,
           "totalRequestQty": 70
+        },
+        {
+          "additionalInfo": "GD kedatangan 010 OEI SENEN tanggal 29-12-2026",
+          "destination": "010 OEI SENEN",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290010",
+          "items": [
+            {
+              "deliverQty": 0,
+              "name": "002 - OSENG IGA MERCON PCK (600 GR)",
+              "requestQty": 50,
+              "stockQty": 2.8
+            },
+            {
+              "deliverQty": 20,
+              "name": "002 - OSENG TUNJANG GONGSO PCK (540 GR)",
+              "requestQty": 20,
+              "stockQty": 877
+            }
+          ],
+          "location": "RTF",
+          "reference": "TF202612290001",
+          "totalDeliverQty": 20,
+          "totalRequestQty": 70
+        },
+        {
+          "additionalInfo": "GD kedatangan 006 OEI CONDET tanggal 29-12-2026",
+          "destination": "006 OEI CONDET",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290011",
+          "items": [
+            {
+              "deliverQty": 0,
+              "name": "002 - BUMBU GULTIK Pack (260 Gr)",
+              "requestQty": 30,
+              "stockQty": 0.4615
+            },
+            {
+              "deliverQty": 0,
+              "name": "002 - DAGING GULTIK PCK (300 GR)",
+              "requestQty": 30,
+              "stockQty": 1
+            },
+            {
+              "deliverQty": 0,
+              "name": "002 - KALDU GULTIK Pack (650 gr)",
+              "requestQty": 30,
+              "stockQty": 0
+            },
+            {
+              "deliverQty": 0,
+              "name": "002 - OSENG IGA MERCON PCK (600 GR)",
+              "requestQty": 80,
+              "stockQty": 2.8
+            },
+            {
+              "deliverQty": 30,
+              "name": "002 - OSENG TUNJANG GONGSO PCK (540 GR)",
+              "requestQty": 30,
+              "stockQty": 857
+            }
+          ],
+          "location": "RTF",
+          "reference": "TF202612290002",
+          "totalDeliverQty": 30,
+          "totalRequestQty": 200
+        },
+        {
+          "additionalInfo": "GD kedatangan 004 OEI GADING SERPONG tanggal 29-12-2026",
+          "destination": "004 OEI GADING SERPONG",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290012",
+          "items": [
+            {
+              "deliverQty": 0,
+              "name": "002 - BUMBU GULTIK Pack (260 Gr)",
+              "requestQty": 80,
+              "stockQty": 0.4615
+            },
+            {
+              "deliverQty": 0,
+              "name": "002 - DAGING GULTIK PCK (300 GR)",
+              "requestQty": 80,
+              "stockQty": 1
+            },
+            {
+              "deliverQty": 0,
+              "name": "002 - KALDU GULTIK Pack (650 gr)",
+              "requestQty": 80,
+              "stockQty": 0
+            },
+            {
+              "deliverQty": 0,
+              "name": "002 - OSENG IGA MERCON PCK (600 GR)",
+              "requestQty": 200,
+              "stockQty": 2.8
+            },
+            {
+              "deliverQty": 50,
+              "name": "002 - OSENG TUNJANG GONGSO PCK (540 GR)",
+              "requestQty": 50,
+              "stockQty": 827
+            }
+          ],
+          "location": "RTF",
+          "reference": "TF202612290003",
+          "totalDeliverQty": 50,
+          "totalRequestQty": 490
+        },
+        {
+          "additionalInfo": "GD kedatangan 003 OEI CITRA 5 tanggal 29-12-2026",
+          "destination": "003 OEI CITRA 5",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290013",
+          "items": [
+            {
+              "deliverQty": 0,
+              "name": "002 - BUMBU GULTIK Pack (260 Gr)",
+              "requestQty": 25,
+              "stockQty": 0.4615
+            },
+            {
+              "deliverQty": 0,
+              "name": "002 - DAGING GULTIK PCK (300 GR)",
+              "requestQty": 25,
+              "stockQty": 1
+            },
+            {
+              "deliverQty": 0,
+              "name": "002 - KALDU GULTIK Pack (650 gr)",
+              "requestQty": 25,
+              "stockQty": 0
+            },
+            {
+              "deliverQty": 0,
+              "name": "002 - OSENG IGA MERCON PCK (600 GR)",
+              "requestQty": 100,
+              "stockQty": 2.8
+            },
+            {
+              "deliverQty": 40,
+              "name": "002 - OSENG TUNJANG GONGSO PCK (540 GR)",
+              "requestQty": 40,
+              "stockQty": 777
+            }
+          ],
+          "location": "RTF",
+          "reference": "TF202612290004",
+          "totalDeliverQty": 40,
+          "totalRequestQty": 215
+        },
+        {
+          "additionalInfo": "GD kedatangan 002 OEI KARAWACI tanggal 29-12-2026",
+          "destination": "002 OEI KARAWACI",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290014",
+          "items": [
+            {
+              "deliverQty": 0,
+              "name": "002 - BUMBU GULTIK Pack (260 Gr)",
+              "requestQty": 50,
+              "stockQty": 0.4615
+            },
+            {
+              "deliverQty": 0,
+              "name": "002 - DAGING GULTIK PCK (300 GR)",
+              "requestQty": 50,
+              "stockQty": 1
+            },
+            {
+              "deliverQty": 0,
+              "name": "002 - KALDU GULTIK Pack (650 gr)",
+              "requestQty": 50,
+              "stockQty": 0
+            },
+            {
+              "deliverQty": 0,
+              "name": "002 - OSENG IGA MERCON PCK (600 GR)",
+              "requestQty": 150,
+              "stockQty": 2.8
+            },
+            {
+              "deliverQty": 50,
+              "name": "002 - OSENG TUNJANG GONGSO PCK (540 GR)",
+              "requestQty": 50,
+              "stockQty": 737
+            }
+          ],
+          "location": "RTF",
+          "reference": "TF202612290005",
+          "totalDeliverQty": 50,
+          "totalRequestQty": 350
         }
       ],
       "name": "PT Oseng Endok Indonesia",
@@ -2940,6 +3132,51 @@
           "executedDate": "2026-12-28",
           "gdDate": "2026-12-22",
           "gdNumber": "GD202612220045",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612280001",
+          "closeDate": "2026-12-28",
+          "destination": "002 SBI GROGOL",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-28",
+          "gdNumber": "GD202612280081",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612210004",
+          "closeDate": "2026-12-21",
+          "destination": "017 SBI KALIABANG",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-21",
+          "gdNumber": "GD202612210129",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612240004",
+          "closeDate": "2026-12-24",
+          "destination": "017 SBI KALIABANG",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-24",
+          "gdNumber": "GD202612240167",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612280002",
+          "closeDate": "2026-12-28",
+          "destination": "017 SBI KALIABANG",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-28",
+          "gdNumber": "GD202612280075",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612280003",
+          "closeDate": "2026-12-28",
+          "destination": "017 SBI KALIABANG",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-28",
+          "gdNumber": "GD202612280082",
           "items": []
         }
       ],
