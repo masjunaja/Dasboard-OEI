@@ -2923,6 +2923,24 @@
           "gdDate": "2026-12-12",
           "gdNumber": "GD202612120151",
           "items": []
+        },
+        {
+          "cdNumber": "CD202612220003",
+          "closeDate": "2026-12-22",
+          "destination": "030 SBI SENEN",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-22",
+          "gdNumber": "GD202612220055",
+          "items": []
+        },
+        {
+          "cdNumber": "CD202612220004",
+          "closeDate": "2026-12-22",
+          "destination": "030 SBI SENEN",
+          "executedDate": "2026-12-28",
+          "gdDate": "2026-12-22",
+          "gdNumber": "GD202612220045",
+          "items": []
         }
       ],
       "closeFailures": [
@@ -8647,7 +8665,502 @@
         }
       ],
       "documentsCheckedDate": "2026-12-28",
-      "executions": [],
+      "executions": [
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 011 SBI JGC tanggal 28-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "011 SBI JGC",
+          "executionDate": "2026-12-28",
+          "gdNumber": "GD202612280068",
+          "items": [
+            {
+              "deliverQty": 20,
+              "name": "001 - ATI AMPELA UNGKEP",
+              "requestQty": 20,
+              "stockQty": null
+            },
+            {
+              "deliverQty": 80,
+              "name": "001 - AYAM GARANG ASAM KECIL",
+              "requestQty": 80,
+              "stockQty": null
+            },
+            {
+              "deliverQty": 300,
+              "name": "001 - IGA UNGKEP",
+              "requestQty": 300,
+              "stockQty": null
+            },
+            {
+              "deliverQty": 30,
+              "name": "001 - KULIT UNGKEP",
+              "requestQty": 30,
+              "stockQty": -532
+            },
+            {
+              "deliverQty": 80,
+              "name": "003 - BUMBU GARANG ASAM KECIL",
+              "requestQty": 80,
+              "stockQty": null
+            },
+            {
+              "deliverQty": 20,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "requestQty": 20,
+              "stockQty": -55
+            },
+            {
+              "deliverQty": 6,
+              "name": "003 - PREMIX TAHU/TEMPE",
+              "requestQty": 6,
+              "stockQty": -58
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - SAOS KANGKUNG",
+              "requestQty": 5,
+              "stockQty": null
+            },
+            {
+              "deliverQty": 5,
+              "name": "003 - TEPUNG BAKWAN",
+              "requestQty": 5,
+              "stockQty": null
+            },
+            {
+              "deliverQty": 7,
+              "name": "003 - TEPUNG TERONG",
+              "requestQty": 7,
+              "stockQty": null
+            }
+          ],
+          "location": "Gudang FG RTF",
+          "note": "Stok KULIT UNGKEP, KUAH TURUNAN IGA, dan PREMIX TAHU/TEMPE di bawah request saat form dibuka; GD tetap disimpan (Proceed) dengan Deliver = Request.",
+          "reference": "TF202612280057",
+          "totalDeliverQty": 553,
+          "totalRequestQty": 553
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 026 SBI BEC - BANDUNG tanggal 28-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "026 SBI BEC - BANDUNG",
+          "executionDate": "2026-12-28",
+          "gdNumber": "GD202612280069",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612280088"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 024 SBI DAKOTA - BANDUNG tanggal 28-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "024 SBI DAKOTA - BANDUNG",
+          "executionDate": "2026-12-28",
+          "gdNumber": "GD202612280070",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612280038"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 005 SBI DUREN SAWIT tanggal 28-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "005 SBI DUREN SAWIT",
+          "executionDate": "2026-12-28",
+          "gdNumber": "GD202612280071",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612280058"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 002 SBI GROGOL tanggal 28-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "002 SBI GROGOL",
+          "executionDate": "2026-12-28",
+          "gdNumber": "GD202612280072",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612280045"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 031 SBI SLIPI tanggal 28-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "031 SBI SLIPI",
+          "executionDate": "2026-12-28",
+          "gdNumber": "GD202612280073",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612280059"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 026 SBI BEC - BANDUNG tanggal 28-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "026 SBI BEC - BANDUNG",
+          "executionDate": "2026-12-28",
+          "gdNumber": "GD202612280074",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612280051"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 017 SBI KALIABANG tanggal 28-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "017 SBI KALIABANG",
+          "executionDate": "2026-12-28",
+          "gdNumber": "GD202612280075",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612280060"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 026 SBI BEC - BANDUNG tanggal 28-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "026 SBI BEC - BANDUNG",
+          "executionDate": "2026-12-28",
+          "gdNumber": "GD202612280076",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612280052"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 005 SBI DUREN SAWIT tanggal 28-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "005 SBI DUREN SAWIT",
+          "executionDate": "2026-12-28",
+          "gdNumber": "GD202612280077",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612280061"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 031 SBI SLIPI tanggal 28-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "031 SBI SLIPI",
+          "executionDate": "2026-12-28",
+          "gdNumber": "GD202612280078",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612280054"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 011 SBI JGC tanggal 28-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "011 SBI JGC",
+          "executionDate": "2026-12-28",
+          "gdNumber": "GD202612280079",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612280062"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 021 SBI KAPUK tanggal 28-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "021 SBI KAPUK",
+          "executionDate": "2026-12-28",
+          "gdNumber": "GD202612280080",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612280055"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 002 SBI GROGOL tanggal 28-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "002 SBI GROGOL",
+          "executionDate": "2026-12-28",
+          "gdNumber": "GD202612280081",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612280063"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 017 SBI KALIABANG tanggal 28-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "017 SBI KALIABANG",
+          "executionDate": "2026-12-28",
+          "gdNumber": "GD202612280082",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612280056"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 021 SBI KAPUK tanggal 28-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "021 SBI KAPUK",
+          "executionDate": "2026-12-28",
+          "gdNumber": "GD202612280083",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612280064"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 033 SBI PAMULANG tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "033 SBI PAMULANG",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290001",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290026"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 008 SBI CIATER tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "008 SBI CIATER",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290002",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290018"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 030 SBI SENEN tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "030 SBI SENEN",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290003",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290010"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 003 SBI SERANG tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "003 SBI SERANG",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290004",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290025"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 014 SBI PETA BARAT tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "014 SBI PETA BARAT",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290005",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290017"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 030 SBI SENEN tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "030 SBI SENEN",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290006",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290009"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 009 SBI JELUPANG tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "009 SBI JELUPANG",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290007",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290024"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 023 SBI GADING SERPONG tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "023 SBI GADING SERPONG",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290008",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290003"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 009 SBI JELUPANG tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "009 SBI JELUPANG",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290009",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290008"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 022 SBI PESANGGRAHAN tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "022 SBI PESANGGRAHAN",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290010",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290023"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 023 SBI GADING SERPONG tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "023 SBI GADING SERPONG",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290011",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290015"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 003 SBI SERANG tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "003 SBI SERANG",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290012",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290007"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 022 SBI PESANGGRAHAN tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "022 SBI PESANGGRAHAN",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290013",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290016"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 004 SBI PONDOK RANJI tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "004 SBI PONDOK RANJI",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290014",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290022"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 029 SBI ALAM SUTRA tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "029 SBI ALAM SUTRA",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290015",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290014"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 023 SBI GADING SERPONG tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "023 SBI GADING SERPONG",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290016",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290006"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 003 SBI SERANG tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "003 SBI SERANG",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290017",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290033"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 008 SBI CIATER tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "008 SBI CIATER",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290018",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290021"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 035 SBI BINTARO tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "035 SBI BINTARO",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290019",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290013"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 029 SBI ALAM SUTRA tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "029 SBI ALAM SUTRA",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290020",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290005"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 001 SBI VETERAN tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "001 SBI VETERAN",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290021",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290028"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 033 SBI PAMULANG tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "033 SBI PAMULANG",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290022",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290020"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 035 SBI BINTARO tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "035 SBI BINTARO",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290023",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290012"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 035 SBI BINTARO tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "035 SBI BINTARO",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290024",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290004"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 014 SBI PETA BARAT tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "014 SBI PETA BARAT",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290025",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290027"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 001 SBI VETERAN tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "001 SBI VETERAN",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290026",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290019"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 004 SBI PONDOK RANJI tanggal 29-12-2026",
+          "deliverEqualsRequest": true,
+          "destination": "004 SBI PONDOK RANJI",
+          "executionDate": "2026-12-29",
+          "gdNumber": "GD202612290027",
+          "items": [],
+          "location": "Gudang FG RTF",
+          "reference": "TF202612290011"
+        }
+      ],
       "name": "PT Sambal Bakar Indonesia",
       "pendingSnapshot": {
         "checkedDate": "2026-12-28",
@@ -8747,5 +9260,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-29"
 }

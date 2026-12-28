@@ -904,7 +904,37 @@
         var lastDate = list.length ? list[0].executionDate : null;
 
         var desc;
-        if (done) {
+        if (done && todays.every(function (e) { return e.deliverEqualsRequest; })) {
+          // Batch GD SBI: Deliver = Request, detail item sebagian besar
+          // tidak dicatat, jadi tidak ada total qty yang ditampilkan.
+          var dests = [];
+          todays.forEach(function (e) {
+            if (dests.indexOf(e.destination) < 0) dests.push(e.destination);
+          });
+          var locations = [];
+          todays.forEach(function (e) {
+            if (e.location && locations.indexOf(e.location) < 0) locations.push(e.location);
+          });
+          var noItems = todays.filter(function (e) { return !(e.items || []).length; }).length;
+          desc = todays.length + ' dokumen tersimpan hari ini'
+            + (todays.length > 6
+                ? ' (' + todays[0].gdNumber + '–' + todays[todays.length - 1].gdNumber + ')'
+                : ': ' + todays.map(function (e) { return e.gdNumber; }).join(', '))
+            + ' ke ' + dests.length + ' destination.'
+            + (locations.length === 1 ? ' Location ' + locations[0] + '.' : '')
+            + ' Deliver Qty sama dengan Request Qty di semua item.'
+            + (noItems
+                ? ' Detail item tidak dicatat untuk ' + noItems + ' dokumen hari ini.'
+                : '');
+          if (list.some(function (e) { return e.executionDate !== today; })) {
+            var prevDate = list.filter(function (e) {
+              return e.executionDate !== today;
+            })[0].executionDate;
+            desc += ' Riwayat ' + formatDate(prevDate) + ': '
+              + list.filter(function (e) { return e.executionDate === prevDate; }).length
+              + ' dokumen, daftarnya di bawah.';
+          }
+        } else if (done) {
           var del = todays.reduce(function (s, e) { return s + execTotals(e).del; }, 0);
           var req = todays.reduce(function (s, e) { return s + execTotals(e).req; }, 0);
           desc = todays.length + ' dokumen tersimpan hari ini: '
@@ -949,21 +979,32 @@
         byDate.forEach(function (g) {
           var gDel = g.items.reduce(function (s, e) { return s + execTotals(e).del; }, 0);
           var gReq = g.items.reduce(function (s, e) { return s + execTotals(e).req; }, 0);
+          var gDeliverEquals = g.items.every(function (e) { return e.deliverEqualsRequest; });
           html += '<div class="exec-group"><div class="group-head">'
             + '<h3>Eksekusi ' + formatDate(g.date)
             + (g.date === today ? '<span class="pill">hari ini</span>' : '') + '</h3>'
-            + '<p class="small dim tnum">' + g.items.length + ' dokumen · deliver '
-            + num(gDel) + ' dari request ' + num(gReq) + ' pack</p></div>'
-            + '<ul class="rows">'
+            + '<p class="small dim tnum">' + g.items.length + ' dokumen · '
+            + (gDeliverEquals ? 'Deliver = Request'
+                : 'deliver ' + num(gDel) + ' dari request ' + num(gReq) + ' pack')
+            + '</p></div>'
+            + '<ul class="rows' + (g.items.length > 6 ? ' close-rows' : '') + '">'
             + g.items.map(function (e) {
                 var t = execTotals(e), z = zeroedCount(e);
+                var hasItems = (e.items || []).length > 0;
+                var qtyText = e.deliverEqualsRequest ? 'Deliver = Request'
+                  : 'deliver ' + num(t.del) + ' / request ' + num(t.req) + ' pack';
+                var ariaQty = e.deliverEqualsRequest
+                  ? 'Deliver Qty sama dengan Request Qty'
+                    + (hasItems ? ', ' + e.items.length + ' item. Lihat detail item'
+                        : ', detail item tidak dicatat. Lihat keterangan')
+                  : 'deliver ' + t.del + ' dari request ' + t.req
+                    + ' pack. Lihat detail item';
                 return '<li class="card row-card"><button type="button" class="row-btn"'
                   + ' data-exec="' + esc(e.gdNumber) + '" aria-haspopup="dialog"'
-                  + ' aria-label="' + esc(e.gdNumber + ', ' + e.destination + ', deliver '
-                    + t.del + ' dari request ' + t.req + ' pack. Lihat detail item') + '">'
+                  + ' aria-label="' + esc(e.gdNumber + ', ' + e.destination + ', ' + ariaQty)
+                  + '">'
                   + '<span class="row-top"><span class="row-id gd mono">' + esc(e.gdNumber) + '</span>'
-                  + '<span class="row-qty">deliver ' + num(t.del) + ' / request ' + num(t.req)
-                  + ' pack</span></span>'
+                  + '<span class="row-qty">' + qtyText + '</span></span>'
                   + '<span class="row-sub"><span class="row-name">' + esc(e.destination) + '</span>'
                   + '<span aria-hidden="true">·</span><span class="mono">' + esc(e.reference) + '</span>'
                   + (e.location ? '<span aria-hidden="true">·</span><span>Location '
@@ -1454,6 +1495,16 @@
           + '<p class="modal-badge"><span class="pill">'
           + (e.stillPendingInErp ? 'Sudah di-GD · masih Pending di ERP' : 'Tersimpan')
           + '</span></p>';
+        if (!(e.items || []).length) {
+          openModal(e.destination, meta,
+            '<p class="modal-meta" style="margin-top:16px">Detail item dokumen ini'
+            + ' tidak dicatat.'
+            + (e.deliverEqualsRequest
+                ? ' Saat GD disimpan, Deliver Qty sama dengan Request Qty di semua item.'
+                : '')
+            + '</p>');
+          return;
+        }
         var body = '<table><thead><tr><th scope="col">Item</th>'
           + '<th scope="col" class="num">Stock</th><th scope="col" class="num">Request</th>'
           + '<th scope="col" class="num">Deliver</th></tr></thead><tbody>'
@@ -1469,7 +1520,11 @@
           + '<tr class="total"><td>Total</td><td class="num"></td>'
           + '<td class="num">' + num(t.req) + '</td>'
           + '<td class="num big-num">' + num(t.del) + '</td></tr>'
-          + '</tbody></table>';
+          + '</tbody></table>'
+          + (e.deliverEqualsRequest
+              ? '<p class="modal-meta" style="margin-top:12px">Deliver Qty sama dengan'
+                + ' Request Qty di semua item.</p>'
+              : '');
         openModal(e.destination, meta, body);
       }
       function showCloseDetail(c) {
@@ -1691,8 +1746,10 @@
           reference: reference,
           destination: destination,
           gdNumber: gdNumber,
-          location: 'RTF',
-          additionalInfo: 'GD kedatangan ' + destination + ' tanggal '
+          location: activeBrand === 'sbi' ? 'Gudang FG RTF' : 'RTF',
+          additionalInfo: (activeBrand === 'sbi'
+              ? 'Pengiriman FG rtf ke ' + destination + ' tanggal '
+              : 'GD kedatangan ' + destination + ' tanggal ')
             + date.split('-').reverse().join('-'),
           stillPendingInErp: document.getElementById('f-pending').checked,
           totalRequestQty: items.reduce(function (s, i) { return s + i.requestQty; }, 0),
@@ -1727,8 +1784,8 @@
       // ---------- Render utama ----------
       function render() {
         document.body.setAttribute('data-brand', activeBrand);
-        app.innerHTML = renderBrandSwitch() + renderCloseDeliveries()
-          + renderExecutions() + renderHero()
+        app.innerHTML = renderBrandSwitch() + renderExecutions()
+          + renderCloseDeliveries() + renderHero()
           + renderPendingPerDate() + renderDestinations() + renderDetailEmpty()
           + renderItemTotals() + renderRecaps() + renderDocsSection();
         document.querySelectorAll('[data-brand]').forEach(function (btn) {
