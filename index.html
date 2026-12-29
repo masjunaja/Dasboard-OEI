@@ -570,9 +570,13 @@
         return parts.join('/');
       }
 
+      // Tanggal GD dokumennya; executionDate lama = tanggal GD juga.
+      // Batch yang dikerjakan sehari sebelumnya (GD 30 Des dikerjakan
+      // 29 Des) mencatat executedDate terpisah.
+      function execGdDate(e) { return e.gdDate || e.executionDate; }
       function executions() {
         return (brandData().executions || []).slice().sort(function (a, b) {
-          if (a.executionDate !== b.executionDate) return a.executionDate < b.executionDate ? 1 : -1;
+          if (execGdDate(a) !== execGdDate(b)) return execGdDate(a) < execGdDate(b) ? 1 : -1;
           return String(a.gdNumber || '').localeCompare(String(b.gdNumber || ''));
         });
       }
@@ -973,7 +977,9 @@
           + '<p class="status-desc"><strong>Aturan RTF:</strong> dokumen yang tidak ada'
           + ' keterangan RTF di Additional Information jangan diproses dan tidak'
           + ' dimasukkan ke dasbor ini, kecuali yang Bos perintahkan eksplisit untuk'
-          + ' di-close dan dimasukkan seperti 5 dokumen Sawangan/Slipi di daftar ini.</p>'
+          + ' di-close dan dimasukkan seperti 5 dokumen Sawangan/Slipi serta'
+          + ' GD202612220053 (Jelupang) dan GD202612230213 (Cibinong) di daftar ini'
+          + ' — pengecualiannya ditandai di detail dokumennya.</p>'
           + stats
           + '</div>'
           + renderStatusTotals()
@@ -1004,9 +1010,19 @@
       function renderExecutions() {
         var list = executions();
         var today = todayJakarta();
-        var todays = list.filter(function (e) { return e.executionDate === today; });
+        // Batch GD bertanggal sesudah hari ini yang sudah dikerjakan hari
+        // ini (GD 30 Des dikerjakan 29 Des) adalah status hari ini.
+        var lastDate = list.length ? execGdDate(list[0]) : null;
+        var latestBatch = list.filter(function (e) { return execGdDate(e) === lastDate; });
+        var latestDoneToday = latestBatch.some(function (e) {
+          return e.executedDate === today;
+        });
+        var todays = latestDoneToday ? latestBatch
+          : list.filter(function (e) { return e.executionDate === today; });
         var done = todays.length > 0;
-        var lastDate = list.length ? list[0].executionDate : null;
+        var statusNote = brandData().execStatusNote;
+        var batchNote = latestDoneToday && statusNote && statusNote.gdDate === lastDate
+          ? ' ' + statusNote.text : '';
 
         var desc;
         if (done && todays.every(function (e) { return e.deliverEqualsRequest; })) {
@@ -1028,34 +1044,41 @@
                 ? ' (' + todays[0].gdNumber + '–' + todays[todays.length - 1].gdNumber + ')'
                 : ': ' + todays.map(function (e) { return e.gdNumber; }).join(', '))
             + ' ke ' + dests.length + ' destination.'
+            + (latestDoneToday && lastDate !== today
+                ? ' GD tanggal ' + formatDate(lastDate) + '.' : '')
             + (locations.length === 1 ? ' Location ' + locations[0] + '.' : '')
             + ' Deliver Qty sama dengan Request Qty di semua item.'
             + (noItems
                 ? ' Detail item tidak dicatat untuk ' + noItems + ' dokumen hari ini.'
                 : ' Total deliver ' + num(todayDel) + ' dari request '
-                  + num(todayReq) + '. Ketuk baris GD untuk melihat isi itemnya.');
-          if (list.some(function (e) { return e.executionDate !== today; })) {
-            var prevDate = list.filter(function (e) {
-              return e.executionDate !== today;
-            })[0].executionDate;
+                  + num(todayReq) + '. Ketuk baris GD untuk melihat isi itemnya.')
+            + batchNote;
+          var prevDates = list.map(execGdDate).filter(function (d) {
+            return d < execGdDate(todays[0]);
+          });
+          if (prevDates.length) {
+            var prevDate = prevDates[0];
             desc += ' Riwayat ' + formatDate(prevDate) + ': '
-              + list.filter(function (e) { return e.executionDate === prevDate; }).length
+              + list.filter(function (e) { return execGdDate(e) === prevDate; }).length
               + ' dokumen, daftarnya terlipat di bawah.';
           }
         } else if (done) {
           var del = todays.reduce(function (s, e) { return s + execTotals(e).del; }, 0);
           var req = todays.reduce(function (s, e) { return s + execTotals(e).req; }, 0);
-          desc = todays.length + ' dokumen tersimpan hari ini: '
-            + todays.map(function (e) { return e.gdNumber; }).join(', ')
+          desc = todays.length + ' dokumen tersimpan hari ini'
+            + (latestDoneToday && lastDate !== today
+                ? ' untuk GD tanggal ' + formatDate(lastDate) : '')
+            + ': ' + todays.map(function (e) { return e.gdNumber; }).join(', ')
             + ' · total deliver ' + num(del) + ' pack dari request ' + num(req) + ' pack.';
-          if (todays.some(function (e) { return e.stillPendingInErp; })) {
+          if (!batchNote && todays.some(function (e) { return e.stillPendingInErp; })) {
             desc += ' Dokumennya masih tampil Pending di daftar ERP, jadi status Pending'
               + ' di sana bukan berarti belum di-GD.';
           }
+          desc += batchNote;
         } else if (list.length) {
           desc = 'Belum ada eksekusi GD yang tercatat untuk ' + formatDate(today)
             + '. Eksekusi terakhir tercatat ' + formatDate(lastDate) + ' ('
-            + list.filter(function (e) { return e.executionDate === lastDate; }).length
+            + list.filter(function (e) { return execGdDate(e) === lastDate; }).length
             + ' dokumen).';
         } else {
           desc = 'Belum ada eksekusi GD ' + brandData().code
@@ -1080,8 +1103,8 @@
 
         var byDate = [];
         list.forEach(function (e) {
-          var g = byDate.filter(function (x) { return x.date === e.executionDate; })[0];
-          if (!g) { g = { date: e.executionDate, items: [] }; byDate.push(g); }
+          var g = byDate.filter(function (x) { return x.date === execGdDate(e); })[0];
+          if (!g) { g = { date: execGdDate(e), items: [] }; byDate.push(g); }
           g.items.push(e);
         });
         if (byDate.length) {
@@ -1107,7 +1130,9 @@
           html += '<div class="exec-group folded">'
             + foldButton(id, 'exec',
                 'Eksekusi ' + formatDate(g.date)
-                + (g.date === today ? '<span class="pill">hari ini</span>' : ''),
+                + (g.date === today ? '<span class="pill">hari ini</span>'
+                    : (g.items.some(function (e) { return e.executedDate === today; })
+                        ? '<span class="pill">dikerjakan hari ini</span>' : '')),
                 g.items.length + ' dokumen · '
                 + (gDeliverEquals && !gTotalsRecorded ? 'Deliver = Request'
                     : 'deliver ' + num(gDel) + ' / request ' + num(gReq) + gUnitSuffix),
@@ -1632,7 +1657,13 @@
         var meta = '<p class="modal-meta"><span class="mono">' + esc(e.gdNumber) + '</span>'
           + ' · <span class="mono">' + esc(e.reference) + '</span>'
           + (execLocation(e) ? ' · Location ' + esc(execLocation(e)) : '')
-          + ' · ' + formatDate(e.executionDate) + '</p>'
+          + ' · ' + (e.gdDate
+              ? 'GD ' + formatDate(e.gdDate)
+                + (e.executedDate && e.executedDate !== e.gdDate
+                    ? ' · dikerjakan ' + formatDate(e.executedDate) : '')
+                + (e.branch ? ' · Branch ' + esc(e.branch) : '')
+              : formatDate(e.executionDate))
+          + '</p>'
           + (additionalInfo
               ? '<p class="modal-meta">Additional Information: “' + esc(additionalInfo) + '”</p>'
               : '')
@@ -1697,6 +1728,7 @@
               ? '<p class="modal-meta">Additional Information: '
                 + (c.additionalInfo ? '“' + esc(c.additionalInfo) + '”' : 'kosong') + '</p>'
               : '')
+          + (c.note ? '<p class="modal-meta">' + esc(c.note) + '</p>' : '')
           + '<p class="modal-badge"><span class="pill">Sudah close delivery</span></p>';
         if (!(c.items || []).length) {
           openModal(c.destination, meta,
