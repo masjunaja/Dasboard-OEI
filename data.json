@@ -3382,6 +3382,231 @@
               "unit": "Pack (1Kg)"
             }
           ]
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 003 SBI SERANG tanggal 29-12-2026",
+          "branch": "CENTRAL KITCHEN & DC",
+          "cdNumber": "CD202612290001",
+          "closeDate": "2026-12-29",
+          "destination": "003 SBI SERANG",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-29",
+          "gdNumber": "GD202612290017",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "003 - SAMBAL LAMONGAN",
+              "outstandingQty": 25,
+              "returnQty": 25,
+              "unit": "Pack (1Kg)"
+            }
+          ],
+          "reference": "TF202612290033"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 003 SBI SERANG tanggal 29-12-2026",
+          "branch": "CENTRAL KITCHEN & DC",
+          "cdNumber": "CD202612290002",
+          "closeDate": "2026-12-29",
+          "destination": "003 SBI SERANG",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-29",
+          "gdNumber": "GD202612290012",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "001 - AYAM SATUAN (POTONG)",
+              "outstandingQty": 100,
+              "returnQty": 100,
+              "unit": "Pack (4Pcs)"
+            }
+          ],
+          "reference": "TF202612290007"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 003 SBI SERANG tanggal 29-12-2026",
+          "branch": "CENTRAL KITCHEN & DC",
+          "cdNumber": "CD202612290003",
+          "closeDate": "2026-12-29",
+          "destination": "003 SBI SERANG",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-29",
+          "gdNumber": "GD202612290004",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "007 - KUAH KALDU SBI",
+              "outstandingQty": 20,
+              "returnQty": 20,
+              "unit": "Pack (3Kg)"
+            }
+          ],
+          "reference": "TF202612290025"
+        },
+        {
+          "additionalInfo": "(PAKAI INI) PO RTF SBI FIX 031 SBI SLIPI KEDATANGAN 10 Des 2026 - PR202612100058 - TF202612100049",
+          "branch": "CENTRAL KITCHEN & DC",
+          "cdNumber": "CD202612100014",
+          "closeDate": "2026-12-10",
+          "destination": "031 SBI SLIPI",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-10",
+          "gdNumber": "GD202612100139",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "001 - AYAM SATUAN (POTONG)",
+              "outstandingQty": 75,
+              "returnQty": 75,
+              "unit": "Pack (4Pcs)"
+            },
+            {
+              "costQty": 0,
+              "name": "001 - AYAM SATUAN (POTONG)",
+              "outstandingQty": 280,
+              "returnQty": 280,
+              "unit": "Pcs"
+            },
+            {
+              "costQty": 0,
+              "name": "002 - AYAM BAKAR UTUH",
+              "outstandingQty": 10,
+              "returnQty": 10,
+              "unit": "Pcs"
+            },
+            {
+              "costQty": 0,
+              "name": "003 - SAMBAL LAMONGAN",
+              "outstandingQty": 30,
+              "returnQty": 30,
+              "unit": "Pack (1Kg)"
+            },
+            {
+              "costQty": 0,
+              "name": "005 - KREMES",
+              "outstandingQty": 100,
+              "returnQty": 100,
+              "unit": "Pack (1Kg)"
+            },
+            {
+              "costQty": 0,
+              "name": "006 - SAMBAL BAWANG",
+              "outstandingQty": 6,
+              "returnQty": 6,
+              "unit": "Pack (1Kg)"
+            },
+            {
+              "costQty": 0,
+              "name": "007 - KUAH KALDU SBI",
+              "outstandingQty": 10,
+              "returnQty": 10,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "costQty": 0,
+              "name": "008 - KREMES BASAH",
+              "outstandingQty": 75,
+              "returnQty": 75,
+              "unit": "Pack (1Kg)"
+            },
+            {
+              "costQty": 0,
+              "name": "010 - SAMBAL BAKAR",
+              "outstandingQty": 8,
+              "returnQty": 8,
+              "unit": "Pack (1Kg)"
+            },
+            {
+              "costQty": 0,
+              "name": "011 - SAMBAL NAGIH",
+              "outstandingQty": 5,
+              "returnQty": 5,
+              "unit": "Pack (1Kg)"
+            },
+            {
+              "costQty": 0,
+              "name": "014 - SAMBAL MATAH SBI",
+              "outstandingQty": 12,
+              "returnQty": 12,
+              "unit": "Pack (1Kg)"
+            },
+            {
+              "costQty": 0,
+              "name": "016 - SAMBAL BAKAR KECAP",
+              "outstandingQty": 1,
+              "returnQty": 1,
+              "unit": "Pack (1Kg)"
+            },
+            {
+              "costQty": 0,
+              "name": "017 - SERUNDENG",
+              "outstandingQty": 3,
+              "returnQty": 3,
+              "unit": "Pack (1Kg)"
+            }
+          ],
+          "reference": "TF202612100049"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 031 SBI SLIPI tanggal 28-12-2026",
+          "branch": "CENTRAL KITCHEN & DC",
+          "cdNumber": "CD202612280005",
+          "closeDate": "2026-12-28",
+          "destination": "031 SBI SLIPI",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-28",
+          "gdNumber": "GD202612280078",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "001 - AYAM SATUAN (POTONG)",
+              "outstandingQty": 91,
+              "returnQty": 91,
+              "unit": "Pack (4Pcs)"
+            },
+            {
+              "costQty": 0,
+              "name": "006 - SAMBAL BAWANG",
+              "outstandingQty": 8,
+              "returnQty": 8,
+              "unit": "Pack (1Kg)"
+            },
+            {
+              "costQty": 0,
+              "name": "007 - KUAH KALDU SBI",
+              "outstandingQty": 2,
+              "returnQty": 2,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "costQty": 0,
+              "name": "014 - SAMBAL MATAH SBI",
+              "outstandingQty": 5,
+              "returnQty": 5,
+              "unit": "Pack (1Kg)"
+            }
+          ],
+          "reference": "TF202612280054"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 031 SBI SLIPI tanggal 28-12-2026",
+          "branch": "CENTRAL KITCHEN & DC",
+          "cdNumber": "CD202612280006",
+          "closeDate": "2026-12-28",
+          "destination": "031 SBI SLIPI",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-28",
+          "gdNumber": "GD202612280073",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "001 - AYAM SATUAN (POTONG)",
+              "outstandingQty": 250,
+              "returnQty": 250,
+              "unit": "Pack (4Pcs)"
+            }
+          ],
+          "reference": "TF202612280059"
         }
       ],
       "closeFailures": [
