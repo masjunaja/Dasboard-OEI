@@ -4345,6 +4345,26 @@
             }
           ],
           "reference": "TF202612150066"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 012 SBI JATIWARNA tanggal 27-12-2026",
+          "branch": "CENTRAL KITCHEN & DC",
+          "cdNumber": "CD202612290012",
+          "closeDate": "2026-12-29",
+          "destination": "012 SBI JATIWARNA",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-29",
+          "gdNumber": "GD202612290042",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "001 - AYAM PEJANTAN UNGKEP",
+              "outstandingQty": 100,
+              "returnQty": 100,
+              "unit": "Pack (4Pcs)"
+            }
+          ],
+          "reference": "TF202612270106"
         }
       ],
       "closeFailures": [
