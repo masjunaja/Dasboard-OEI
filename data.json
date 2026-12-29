@@ -3749,6 +3749,26 @@
             }
           ],
           "reference": "TF202612240031"
+        },
+        {
+          "additionalInfo": "Pengiriman FG rtf ke 029 SBI ALAM SUTRA tanggal 29-12-2026",
+          "branch": "CENTRAL KITCHEN & DC",
+          "cdNumber": "CD202612290004",
+          "closeDate": "2026-12-29",
+          "destination": "029 SBI ALAM SUTRA",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-29",
+          "gdNumber": "GD202612290020",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "001 - AYAM UNGKEP",
+              "outstandingQty": 250,
+              "returnQty": 250,
+              "unit": "Pack (4Pcs)"
+            }
+          ],
+          "reference": "TF202612290005"
         }
       ],
       "closeFailures": [
