@@ -3607,6 +3607,148 @@
             }
           ],
           "reference": "TF202612280059"
+        },
+        {
+          "additionalInfo": "",
+          "branch": "CENTRAL KITCHEN & DC",
+          "cdNumber": "CD202612230012",
+          "closeDate": "2026-12-23",
+          "destination": "010 SBI SAWANGAN",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-23",
+          "gdNumber": "GD202612230221",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "001 - AYAM UNGKEP",
+              "outstandingQty": 100,
+              "returnQty": 100,
+              "unit": "Pack (4Pcs)"
+            }
+          ],
+          "reference": "TF202612230052"
+        },
+        {
+          "additionalInfo": "",
+          "branch": "CENTRAL KITCHEN & DC",
+          "cdNumber": "CD202612230013",
+          "closeDate": "2026-12-23",
+          "destination": "010 SBI SAWANGAN",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-23",
+          "gdNumber": "GD202612230217",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "001 - KULIT UNGKEP",
+              "outstandingQty": 20,
+              "returnQty": 20,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "costQty": 0,
+              "name": "001 - IGA UNGKEP",
+              "outstandingQty": 20,
+              "returnQty": 20,
+              "unit": "Pack (165 gr)"
+            },
+            {
+              "costQty": 0,
+              "name": "001 - AMPELA UNGKEP",
+              "outstandingQty": 10,
+              "returnQty": 10,
+              "unit": "Pack (150 gr)"
+            }
+          ],
+          "reference": "TF202612230008"
+        },
+        {
+          "additionalInfo": "",
+          "branch": "CENTRAL KITCHEN & DC",
+          "cdNumber": "CD202612240006",
+          "closeDate": "2026-12-24",
+          "destination": "031 SBI SLIPI",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-24",
+          "gdNumber": "GD202612240160",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "001 - AYAM UNGKEP",
+              "outstandingQty": 41,
+              "returnQty": 41,
+              "unit": "Pack (4Pcs)"
+            }
+          ],
+          "reference": "TF202612240037"
+        },
+        {
+          "additionalInfo": "",
+          "branch": "CENTRAL KITCHEN & DC",
+          "cdNumber": "CD202612210005",
+          "closeDate": "2026-12-21",
+          "destination": "031 SBI SLIPI",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-21",
+          "gdNumber": "GD202612210133",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "001 - AYAM UNGKEP",
+              "outstandingQty": 40,
+              "returnQty": 40,
+              "unit": "Pack (4Pcs)"
+            },
+            {
+              "costQty": 0,
+              "name": "005 - KREMES",
+              "outstandingQty": 40,
+              "returnQty": 40,
+              "unit": "Pack (1Kg)"
+            },
+            {
+              "costQty": 0,
+              "name": "017 - SERUNDENG",
+              "outstandingQty": 3,
+              "returnQty": 3,
+              "unit": "Pack (1Kg)"
+            }
+          ],
+          "reference": "TF202612210087"
+        },
+        {
+          "additionalInfo": "",
+          "branch": "CENTRAL KITCHEN & DC",
+          "cdNumber": "CD202612240007",
+          "closeDate": "2026-12-24",
+          "destination": "031 SBI SLIPI",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-24",
+          "gdNumber": "GD202612240157",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "001 - KULIT UNGKEP",
+              "outstandingQty": 4,
+              "returnQty": 4,
+              "unit": "Pack (1,4kg)"
+            },
+            {
+              "costQty": 0,
+              "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+              "outstandingQty": 3,
+              "returnQty": 3,
+              "unit": "Pack (3Kg)"
+            },
+            {
+              "costQty": 0,
+              "name": "003 - SAOS KANGKUNG",
+              "outstandingQty": 2,
+              "returnQty": 2,
+              "unit": "Pack (3 Kg)"
+            }
+          ],
+          "reference": "TF202612240031"
         }
       ],
       "closeFailures": [
