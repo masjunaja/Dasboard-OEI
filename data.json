@@ -3178,6 +3178,210 @@
           "gdDate": "2026-12-28",
           "gdNumber": "GD202612280082",
           "items": []
+        },
+        {
+          "cdNumber": "CD202612280004",
+          "closeDate": "2026-12-28",
+          "destination": "005 SBI DUREN SAWIT",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-28",
+          "gdNumber": "GD202612280071",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "015 - KUAH TURUNAN IGA",
+              "outstandingQty": 10,
+              "returnQty": 10,
+              "unit": "Pack (3Kg)"
+            }
+          ]
+        },
+        {
+          "cdNumber": "CD202612190017",
+          "closeDate": "2026-12-19",
+          "destination": "032 SBI BEKASI",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-19",
+          "gdNumber": "GD202612190184",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "001 - AYAM GARANG ASEM",
+              "outstandingQty": 30,
+              "returnQty": 30,
+              "unit": "Pack (3 Pcs)"
+            },
+            {
+              "costQty": 0,
+              "name": "001 - AYAM UNGKEP KHAS SAMBAK",
+              "outstandingQty": 50,
+              "returnQty": 50,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "costQty": 0,
+              "name": "001 - BEBEK UNGKEP KHAS SAMBAK",
+              "outstandingQty": 30,
+              "returnQty": 30,
+              "unit": "Pack (2 Pcs)"
+            },
+            {
+              "costQty": 0,
+              "name": "001 - BEBEK UNGKEP SAMBAK (KECIL)",
+              "outstandingQty": 20,
+              "returnQty": 20,
+              "unit": "Pack (2 Pcs)"
+            },
+            {
+              "costQty": 0,
+              "name": "001 - IGA SAPI MARINADE",
+              "outstandingQty": 10,
+              "returnQty": 10,
+              "unit": "Pack (2 Pcs)"
+            },
+            {
+              "costQty": 0,
+              "name": "002 - AYAM KAMPUNG UNGKEP",
+              "outstandingQty": 20,
+              "returnQty": 20,
+              "unit": "Pack (1 Ekor)"
+            },
+            {
+              "costQty": 0,
+              "name": "002 - AYAM KAMPUNG UNGKEP (KECIL)",
+              "outstandingQty": 10,
+              "returnQty": 10,
+              "unit": "Pack (1 Ekor)"
+            }
+          ]
+        },
+        {
+          "cdNumber": "CD202612110024",
+          "closeDate": "2026-12-11",
+          "destination": "032 SBI BEKASI",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-11",
+          "gdNumber": "GD202612110147",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "001 - AYAM GARANG ASEM",
+              "outstandingQty": 20,
+              "returnQty": 20,
+              "unit": "Pack (3 Pcs)"
+            },
+            {
+              "costQty": 0,
+              "name": "015 - BUMBU GARANG ASEM KHAS SAMBAK",
+              "outstandingQty": 20,
+              "returnQty": 20,
+              "unit": "Pack (90gr)"
+            }
+          ]
+        },
+        {
+          "cdNumber": "CD202612090016",
+          "closeDate": "2026-12-09",
+          "destination": "032 SBI BEKASI",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-09",
+          "gdNumber": "GD202612090122",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "001 - AYAM GARANG ASEM",
+              "outstandingQty": 30,
+              "returnQty": 30,
+              "unit": "Pack (3 Pcs)"
+            },
+            {
+              "costQty": 0,
+              "name": "001 - AYAM UNGKEP KHAS SAMBAK",
+              "outstandingQty": 30,
+              "returnQty": 30,
+              "unit": "Pack (4 Pcs)"
+            },
+            {
+              "costQty": 0,
+              "name": "001 - BEBEK UNGKEP KHAS SAMBAK",
+              "outstandingQty": 30,
+              "returnQty": 30,
+              "unit": "Pack (2 Pcs)"
+            },
+            {
+              "costQty": 0,
+              "name": "001 - BEBEK UNGKEP SAMBAK (KECIL)",
+              "outstandingQty": 20,
+              "returnQty": 20,
+              "unit": "Pack (2 Pcs)"
+            },
+            {
+              "costQty": 0,
+              "name": "001 - IGA SAPI MARINADE",
+              "outstandingQty": 10,
+              "returnQty": 10,
+              "unit": "Pack (2 Pcs)"
+            },
+            {
+              "costQty": 0,
+              "name": "002 - AYAM KAMPUNG UNGKEP",
+              "outstandingQty": 20,
+              "returnQty": 20,
+              "unit": "Pack (1 Ekor)"
+            },
+            {
+              "costQty": 0,
+              "name": "002 - AYAM KAMPUNG UNGKEP (KECIL)",
+              "outstandingQty": 10,
+              "returnQty": 10,
+              "unit": "Pack (1 Ekor)"
+            },
+            {
+              "costQty": 0,
+              "name": "002 - BEBEK UNGKEP (1 EKOR)",
+              "outstandingQty": 10,
+              "returnQty": 10,
+              "unit": "Pack (1 Ekor)"
+            }
+          ]
+        },
+        {
+          "cdNumber": "CD202612090017",
+          "closeDate": "2026-12-09",
+          "destination": "032 SBI BEKASI",
+          "executedDate": "2026-12-29",
+          "gdDate": "2026-12-09",
+          "gdNumber": "GD202612090118",
+          "items": [
+            {
+              "costQty": 0,
+              "name": "003 - SAMBAL BARRA",
+              "outstandingQty": 20,
+              "returnQty": 20,
+              "unit": "Kg"
+            },
+            {
+              "costQty": 0,
+              "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+              "outstandingQty": 15,
+              "returnQty": 15,
+              "unit": "Kg"
+            },
+            {
+              "costQty": 0,
+              "name": "003 - SAMBAL GAJJA",
+              "outstandingQty": 10,
+              "returnQty": 10,
+              "unit": "Kg"
+            },
+            {
+              "costQty": 0,
+              "name": "003 - SAMBAL LAMONGAN",
+              "outstandingQty": 11,
+              "returnQty": 11,
+              "unit": "Pack (1Kg)"
+            }
+          ]
         }
       ],
       "closeFailures": [
