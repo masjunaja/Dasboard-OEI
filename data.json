@@ -14307,15 +14307,15 @@
    },
    "shortName": "Sambal Bakar Indonesia",
    "statusTotals": {
-    "authorized": 35,
-    "receiving": 12,
+    "authorized": 27,
+    "receiving": 10,
     "new": 0,
-    "pending": 63,
+    "pending": 62,
     "finished": 195,
     "checkedDate": "2026-12-30",
-    "checkedNote": "11.47 WIB",
+    "checkedNote": "13.52 WIB",
     "filter": "Filter Additional Information “rtf”, dokumen 1–31 Des 2026",
-    "note": "Total kelima status 305 dokumen."
+    "note": "Total kelima status 294 dokumen."
    }
   }
  },
