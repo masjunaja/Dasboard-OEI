@@ -4365,6 +4365,438 @@
       }
      ],
      "reference": "TF202612270106"
+    },
+    {
+     "gdNumber": "GD202612180105",
+     "cdNumber": "CD202612180020",
+     "destination": "004 SBI PONDOK RANJI",
+     "gdDate": "2026-12-18",
+     "closeDate": "2026-12-18",
+     "executedDate": "2026-12-30",
+     "items": [
+      {
+       "name": "003 - SAMBAL BARRA",
+       "outstandingQty": 15,
+       "returnQty": 15,
+       "costQty": 0,
+       "unit": "Kg"
+      }
+     ]
+    },
+    {
+     "gdNumber": "GD202612170115",
+     "cdNumber": "CD202612170006",
+     "destination": "002 SBI GROGOL",
+     "gdDate": "2026-12-17",
+     "closeDate": "2026-12-17",
+     "executedDate": "2026-12-30",
+     "items": [
+      {
+       "name": "001 - AYAM PEJANTAN UNGKEP",
+       "outstandingQty": 150,
+       "returnQty": 150,
+       "costQty": 0,
+       "unit": "Pack (4Pcs)"
+      }
+     ]
+    },
+    {
+     "gdNumber": "GD202612180129",
+     "cdNumber": "CD202612180021",
+     "destination": "014 SBI PETA BARAT",
+     "gdDate": "2026-12-18",
+     "closeDate": "2026-12-18",
+     "executedDate": "2026-12-30",
+     "items": [
+      {
+       "name": "001 - AYAM GARANG ASAM KECIL",
+       "outstandingQty": 10,
+       "returnQty": 10,
+       "costQty": 0,
+       "unit": "Pack 3pcs"
+      },
+      {
+       "name": "003 - BUMBU GARANG ASAM KECIL",
+       "outstandingQty": 10,
+       "returnQty": 10,
+       "costQty": 0,
+       "unit": "Pack 90g"
+      },
+      {
+       "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+       "outstandingQty": 10,
+       "returnQty": 10,
+       "costQty": 0,
+       "unit": "Pack (3Kg)"
+      },
+      {
+       "name": "003 - PREMIX TAHU/TEMPE",
+       "outstandingQty": 2,
+       "returnQty": 2,
+       "costQty": 0,
+       "unit": "Pack (540 gr)"
+      },
+      {
+       "name": "003 - SAOS KANGKUNG",
+       "outstandingQty": 1,
+       "returnQty": 1,
+       "costQty": 0,
+       "unit": "Pack (3 Kg)"
+      }
+     ]
+    },
+    {
+     "gdNumber": "GD202612080168",
+     "cdNumber": "CD202612080012",
+     "destination": "014 SBI PETA BARAT",
+     "gdDate": "2026-12-08",
+     "closeDate": "2026-12-08",
+     "executedDate": "2026-12-30",
+     "items": [
+      {
+       "name": "003 - SAMBAL BAKAR",
+       "outstandingQty": 15,
+       "returnQty": 15,
+       "costQty": 0,
+       "unit": "Kg"
+      },
+      {
+       "name": "003 - SAMBAL BARRA",
+       "outstandingQty": 15,
+       "returnQty": 15,
+       "costQty": 0,
+       "unit": "Kg"
+      },
+      {
+       "name": "003 - SAMBAL BAKAR PUTIH",
+       "outstandingQty": 10,
+       "returnQty": 10,
+       "costQty": 0,
+       "unit": "Kg"
+      },
+      {
+       "name": "001 - AYAM PEJANTAN UNGKEP",
+       "outstandingQty": 1,
+       "returnQty": 1,
+       "costQty": 0,
+       "unit": "Pack (4Pcs)"
+      }
+     ]
+    },
+    {
+     "gdNumber": "GD202612180128",
+     "cdNumber": "CD202612180022",
+     "destination": "014 SBI PETA BARAT",
+     "gdDate": "2026-12-18",
+     "closeDate": "2026-12-18",
+     "executedDate": "2026-12-30",
+     "items": [
+      {
+       "name": "001 - AYAM PEJANTAN UNGKEP",
+       "outstandingQty": 50,
+       "returnQty": 50,
+       "costQty": 0,
+       "unit": "Pack (4Pcs)"
+      },
+      {
+       "name": "003 - SAMBAL BARRA",
+       "outstandingQty": 15,
+       "returnQty": 15,
+       "costQty": 0,
+       "unit": "Kg"
+      },
+      {
+       "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+       "outstandingQty": 10,
+       "returnQty": 10,
+       "costQty": 0,
+       "unit": "Kg"
+      },
+      {
+       "name": "003 - SAMBAL GAJJA",
+       "outstandingQty": 15,
+       "returnQty": 15,
+       "costQty": 0,
+       "unit": "Kg"
+      },
+      {
+       "name": "003 - SAMBAL LAMONGAN",
+       "outstandingQty": 15,
+       "returnQty": 15,
+       "costQty": 0,
+       "unit": "Pack (1Kg)"
+      }
+     ]
+    },
+    {
+     "gdNumber": "GD202612170113",
+     "cdNumber": "CD202612170007",
+     "destination": "021 SBI KAPUK",
+     "gdDate": "2026-12-17",
+     "closeDate": "2026-12-17",
+     "executedDate": "2026-12-30",
+     "items": [
+      {
+       "name": "001 - AYAM PEJANTAN UNGKEP",
+       "outstandingQty": 150,
+       "returnQty": 150,
+       "costQty": 0,
+       "unit": "Pack (4Pcs)"
+      },
+      {
+       "name": "003 - SAMBAL BARRA",
+       "outstandingQty": 20,
+       "returnQty": 20,
+       "costQty": 0,
+       "unit": "Kg"
+      },
+      {
+       "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+       "outstandingQty": 10,
+       "returnQty": 10,
+       "costQty": 0,
+       "unit": "Kg"
+      },
+      {
+       "name": "003 - SAMBAL GAJJA",
+       "outstandingQty": 10,
+       "returnQty": 10,
+       "costQty": 0,
+       "unit": "Kg"
+      },
+      {
+       "name": "003 - SAMBAL LAMONGAN",
+       "outstandingQty": 20,
+       "returnQty": 20,
+       "costQty": 0,
+       "unit": "Pack (1Kg)"
+      }
+     ]
+    },
+    {
+     "gdNumber": "GD202612150160",
+     "cdNumber": "CD202612150019",
+     "destination": "014 SBI PETA BARAT",
+     "gdDate": "2026-12-15",
+     "closeDate": "2026-12-15",
+     "executedDate": "2026-12-30",
+     "items": [
+      {
+       "name": "003 - SAMBAL BARRA",
+       "outstandingQty": 25,
+       "returnQty": 25,
+       "costQty": 0,
+       "unit": "Kg"
+      },
+      {
+       "name": "003 - SAMBAL GAJJA",
+       "outstandingQty": 25,
+       "returnQty": 25,
+       "costQty": 0,
+       "unit": "Kg"
+      },
+      {
+       "name": "003 - SAMBAL LAMONGAN",
+       "outstandingQty": 10,
+       "returnQty": 10,
+       "costQty": 0,
+       "unit": "Pack (1Kg)"
+      },
+      {
+       "name": "003 - SAOS KANGKUNG",
+       "outstandingQty": 2,
+       "returnQty": 2,
+       "costQty": 0,
+       "unit": "Pack (3 Kg)"
+      }
+     ]
+    },
+    {
+     "gdNumber": "GD202612140121",
+     "cdNumber": "CD202612140007",
+     "destination": "020 SBI GATOT SUBROTO - BALI",
+     "gdDate": "2026-12-14",
+     "closeDate": "2026-12-14",
+     "executedDate": "2026-12-30",
+     "items": [
+      {
+       "name": "003 - SAMBAL LAMONGAN",
+       "outstandingQty": 150,
+       "returnQty": 150,
+       "costQty": 0,
+       "unit": "Pack (1Kg)"
+      }
+     ]
+    },
+    {
+     "gdNumber": "GD202612110150",
+     "cdNumber": "CD202612110026",
+     "destination": "001 SBI VETERAN",
+     "gdDate": "2026-12-11",
+     "closeDate": "2026-12-11",
+     "executedDate": "2026-12-30",
+     "items": [
+      {
+       "name": "003 - SAMBAL DADAK RAMPAI",
+       "outstandingQty": 10,
+       "returnQty": 10,
+       "costQty": 0,
+       "unit": "Kg"
+      }
+     ]
+    },
+    {
+     "gdNumber": "GD202612110126",
+     "cdNumber": "CD202612110027",
+     "destination": "004 SBI PONDOK RANJI",
+     "gdDate": "2026-12-11",
+     "closeDate": "2026-12-11",
+     "executedDate": "2026-12-30",
+     "items": [
+      {
+       "name": "002 - DAGING RENDANG UNGKEP",
+       "outstandingQty": 10,
+       "returnQty": 10,
+       "costQty": 0,
+       "unit": "Pack (150 gr)"
+      },
+      {
+       "name": "002 - TELUR PINDANG",
+       "outstandingQty": 28,
+       "returnQty": 28,
+       "costQty": 0,
+       "unit": "Pack (3 Butir)"
+      },
+      {
+       "name": "002 - TEMPE BAKAR/OREK",
+       "outstandingQty": 28,
+       "returnQty": 28,
+       "costQty": 0,
+       "unit": "Pack (200gr)"
+      },
+      {
+       "name": "003 - BUMBU RENDANG",
+       "outstandingQty": 10,
+       "returnQty": 10,
+       "costQty": 0,
+       "unit": "Pack (800 gr)"
+      },
+      {
+       "name": "003 - BUMBU TELUR PINDANG",
+       "outstandingQty": 1,
+       "returnQty": 1,
+       "costQty": 0,
+       "unit": "Pack (90gr)"
+      },
+      {
+       "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+       "outstandingQty": 4,
+       "returnQty": 4,
+       "costQty": 0,
+       "unit": "Kg"
+      },
+      {
+       "name": "003 - SAMBAL GAJJA",
+       "outstandingQty": 4,
+       "returnQty": 4,
+       "costQty": 0,
+       "unit": "Kg"
+      }
+     ]
+    },
+    {
+     "gdNumber": "GD202612100144",
+     "cdNumber": "CD202612100015",
+     "destination": "002 SBI GROGOL",
+     "gdDate": "2026-12-10",
+     "closeDate": "2026-12-10",
+     "executedDate": "2026-12-30",
+     "items": [
+      {
+       "name": "001 - AMPELA UNGKEP",
+       "outstandingQty": 30,
+       "returnQty": 30,
+       "costQty": 0,
+       "unit": "Pack (150 gr)"
+      },
+      {
+       "name": "001 - ATI AYAM UNGKEP",
+       "outstandingQty": 10,
+       "returnQty": 10,
+       "costQty": 0,
+       "unit": "Pack (75g)"
+      },
+      {
+       "name": "001 - AYAM GARANG ASAM KECIL",
+       "outstandingQty": 50,
+       "returnQty": 50,
+       "costQty": 0,
+       "unit": "Pack 3pcs"
+      },
+      {
+       "name": "001 - IGA UNGKEP",
+       "outstandingQty": 100,
+       "returnQty": 100,
+       "costQty": 0,
+       "unit": "Pack (165 gr)"
+      },
+      {
+       "name": "001 - KULIT UNGKEP",
+       "outstandingQty": 15,
+       "returnQty": 15,
+       "costQty": 0,
+       "unit": "Pack (1,4kg)"
+      },
+      {
+       "name": "001 - PARU UNGKEP",
+       "outstandingQty": 80,
+       "returnQty": 80,
+       "costQty": 0,
+       "unit": "Pack (160 gr)"
+      },
+      {
+       "name": "003 - BUMBU GARANG ASAM KECIL",
+       "outstandingQty": 50,
+       "returnQty": 50,
+       "costQty": 0,
+       "unit": "Pack 90g"
+      },
+      {
+       "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+       "outstandingQty": 10,
+       "returnQty": 10,
+       "costQty": 0,
+       "unit": "Pack (3Kg)"
+      },
+      {
+       "name": "003 - PREMIX BARENDO",
+       "outstandingQty": 7,
+       "returnQty": 7,
+       "costQty": 0,
+       "unit": "Pack (500 Gr)"
+      },
+      {
+       "name": "003 - SAOS KANGKUNG",
+       "outstandingQty": 2,
+       "returnQty": 2,
+       "costQty": 0,
+       "unit": "Pack (3 Kg)"
+      },
+      {
+       "name": "003 - TEPUNG BAKWAN",
+       "outstandingQty": 3,
+       "returnQty": 3,
+       "costQty": 0,
+       "unit": "Pack (5 Kg)"
+      },
+      {
+       "name": "003 - TEPUNG TERONG",
+       "outstandingQty": 4,
+       "returnQty": 4,
+       "costQty": 0,
+       "unit": "Pack (5 Kg)"
+      }
+     ]
     }
    ],
    "closeFailures": [
