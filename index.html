@@ -427,6 +427,193 @@
 
       .msg-card { margin-top: 16px; padding: 24px 20px; text-align: center; }
       .msg-card .btn-accent { margin-top: 12px; }
+
+      /* ===== Tampilan ringkas: baris kecil, banyak muat dalam satu layar ===== */
+      :root { --radius: 10px; }
+      main { padding: 10px 12px 36px; }
+      @media (min-width: 640px) { main { padding-left: 20px; padding-right: 20px; } }
+      h2 { font-size: 17px; }
+      h3 { font-size: 15px; }
+      button, select, input:not([type="checkbox"]) { min-height: 34px; }
+      .btn-plain { padding: 4px 10px; font-size: 13px; }
+      .btn-accent { padding: 7px 14px; }
+      .brand-switch { gap: 4px; padding: 4px; border-radius: 12px; }
+      .brand-btn { padding: 7px 10px; border-radius: 9px; }
+      .brand-btn .brand-code { font-size: 17px; }
+      .brand-btn .brand-name { font-size: 12px; margin-top: 0; }
+      .brand-btn .brand-meta { font-size: 11.5px; margin-top: 0; }
+      /* Ringkasan atas: kartu kecil sebaris */
+      .summary-strip {
+        margin-top: 10px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;
+      }
+      .summary-card { background: var(--surface); border-radius: 10px; padding: 8px 10px; min-width: 0; }
+      .summary-card .stat-num {
+        display: block; font-family: var(--font-display); font-size: 20px;
+        font-weight: 800; line-height: 1.15; font-variant-numeric: tabular-nums;
+      }
+      .summary-card.done .stat-num { color: var(--emerald-text); }
+      .summary-card .stat-label { display: block; margin-top: 1px; font-size: 11px; line-height: 1.35; color: var(--dim); }
+      .status-card { padding: 12px 14px; margin-top: 10px; }
+      .status-head { margin-top: 4px; }
+      .dot { width: 10px; height: 10px; }
+      .status-title { font-size: 20px; }
+      @media (min-width: 640px) { .status-title { font-size: 24px; } }
+      .status-desc { margin-top: 6px; font-size: 13px; }
+      .status-card .btn-accent { margin-top: 10px; }
+      .close-stats { margin-top: 12px; gap: 6px; grid-template-columns: repeat(auto-fit, minmax(74px, 1fr)); }
+      .close-stat { padding: 8px 10px; }
+      .close-stat .stat-num { font-size: 20px; }
+      .close-stat .stat-label { font-size: 10.5px; }
+      .status-totals { padding: 12px 14px; margin-top: 10px; }
+      .status-total-grid { margin-top: 10px; gap: 6px; grid-template-columns: repeat(auto-fit, minmax(60px, 1fr)); }
+      .status-total { padding: 8px 6px; }
+      .status-total .stat-num { font-size: 17px; }
+      .status-total .stat-num.unknown { font-size: 12.5px; }
+      .status-total .stat-label { font-size: 10px; }
+      .failed-card { padding: 12px 14px; margin-top: 10px; }
+      .failed-list { margin-top: 10px; gap: 6px; }
+      .failed-item { padding: 8px 10px; font-size: 13px; }
+      .failed-card .fold-btn .fold-title { font-size: 14.5px; }
+      /* Filter ringkas sebaris */
+      .close-filters { margin-top: 12px; gap: 8px; grid-template-columns: 140px 1fr; }
+      @media (min-width: 640px) { .close-filters { grid-template-columns: 210px 1fr; } }
+      .filters { margin-top: 12px; gap: 8px; grid-template-columns: 1fr 1fr; }
+      .filters .field:last-child { grid-column: span 2; }
+      @media (min-width: 640px) {
+        .filters { grid-template-columns: 1fr 1fr 1fr; }
+        .filters .field:last-child { grid-column: auto; }
+      }
+      .field label { font-size: 12px; margin-bottom: 2px; }
+      .field select, .field input { padding: 6px 8px; border-radius: 7px; font-size: 15px; }
+      .doc-status { margin-top: 8px; font-size: 12.5px; }
+      /* Lipatan jadi baris kecil satu baris */
+      .fold-toolbar { margin-top: 14px; margin-bottom: 2px; }
+      .fold-toolbar .fold-hint, .fold-hint { font-size: 12.5px; color: var(--dim); }
+      .exec-group.folded { margin-top: 6px; }
+      .fold-btn { padding: 8px 10px; border-radius: 9px; gap: 8px; }
+      .fold-btn .fold-main { display: flex; flex-wrap: wrap; align-items: baseline; gap: 1px 8px; }
+      .fold-btn .fold-title { font-size: 14.5px; }
+      .fold-btn .fold-sub { font-size: 12.5px; margin-top: 0; }
+      .fold-btn .fold-chev { font-size: 15px; }
+      .fold-body .rows { margin-top: 6px; }
+      .inline-fold { margin-top: 8px; }
+      .inline-fold .fold-btn { background: var(--surface-2); padding: 7px 10px; }
+      .inline-fold .fold-btn .fold-title { font-size: 13.5px; }
+      .section-fold { margin-top: 22px; }
+      /* Baris tanggal ala tabel: tanggal | dokumen | angka */
+      .date-head, .fold-btn.date-row {
+        display: grid; grid-template-columns: 1fr 46px 96px 16px;
+        align-items: center; gap: 8px;
+      }
+      .fold-btn.date-row.exec { grid-template-columns: 1fr 46px 118px 16px; }
+      .date-head { padding: 6px 10px 2px; font-size: 11.5px; color: var(--dim); }
+      .date-head .date-num, .date-row .date-num { text-align: right; font-variant-numeric: tabular-nums; }
+      .date-row .date-cell {
+        font-family: var(--font-display); font-size: 14.5px; font-weight: 700;
+        min-width: 0; overflow-wrap: anywhere;
+      }
+      .date-row .date-num { font-size: 14px; font-weight: 600; }
+      .date-row .date-num .dim { font-weight: 400; font-size: 12px; }
+      /* Baris dokumen kompak */
+      .rows { margin-top: 8px; gap: 6px; }
+      .row-btn { padding: 7px 10px; line-height: 1.35; }
+      .row-id { font-size: 13px; }
+      .row-qty { font-size: 12.5px; }
+      .row-sub { margin-top: 2px; font-size: 12.5px; }
+      .hero { margin-top: 12px; padding: 14px; }
+      .hero-logo, .hero-monogram { width: 40px; height: 40px; font-size: 13px; }
+      .hero-label { font-size: 12.5px; }
+      .hero-big { margin-top: 4px; }
+      .hero-num { font-size: 38px; }
+      .hero-unit { font-size: 16px; }
+      .hero-desc { margin-top: 8px; font-size: 13px; }
+      .hero-checked { font-size: 12.5px; }
+      .section { margin-top: 22px; }
+      .section-desc { font-size: 13px; margin-top: 3px; }
+      .bar-grid { margin-top: 10px; gap: 2px 24px; }
+      .bar-row { padding: 5px 8px; }
+      .bar-name { font-size: 13px; }
+      .bar-val { font-size: 12.5px; }
+      .bar-track { height: 5px; margin-top: 4px; }
+      .item-grid { margin-top: 10px; gap: 6px; }
+      .item-card { padding: 10px 12px; }
+      .item-qty { font-size: 24px; }
+      .item-name { font-size: 13px; }
+      .item-grid.compact { grid-template-columns: 1fr 1fr; }
+      @media (min-width: 640px) { .item-grid.compact { grid-template-columns: repeat(3, 1fr); } }
+      .item-grid.compact .item-card { padding: 8px 10px; }
+      .item-grid.compact .item-qty { font-size: 19px; }
+      .show-more { margin-top: 8px; }
+      .recap-grid { margin-top: 22px; gap: 18px; }
+      .recap-list { margin-top: 8px; gap: 2px; }
+      .docs-section { margin-top: 26px; }
+      .docs-fold { margin-top: 8px; }
+      .empty { margin-top: 12px; padding: 16px; }
+      .branch-grid { margin-top: 10px; gap: 6px; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+      .branch-chip { padding: 7px 10px; font-size: 13px; }
+      .detail-empty { padding: 14px; }
+      .modal { padding: 16px; }
+      .modal-title { font-size: 18px; }
+      /* Rekap Tidak Fulfillment */
+      .nf-section { margin-top: 22px; }
+      .nf-card { padding: 12px 14px; }
+      .nf-sub { font-size: 13px; color: var(--dim); margin-top: 3px; max-width: 78ch; }
+      .nf-stats { margin-top: 10px; }
+      .nf-top-grid { margin-top: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; }
+      .nf-top h3 { font-size: 13.5px; margin-bottom: 4px; }
+      .nf-row {
+        display: flex; width: 100%; align-items: baseline; justify-content: space-between;
+        gap: 8px; border: none; background: none; border-radius: 7px;
+        padding: 5px 6px; text-align: left; font-size: 13px; min-height: 0;
+      }
+      .nf-row:hover, .nf-row:focus-visible { background: var(--surface-2); }
+      .nf-row .nf-name { min-width: 0; overflow-wrap: anywhere; }
+      .nf-row .nf-qty {
+        flex: none; font-family: var(--font-display); font-weight: 700;
+        font-variant-numeric: tabular-nums;
+      }
+      .nf-extra[hidden] { display: none; }
+      .nf-more { margin-top: 4px; font-size: 12.5px; }
+      .nf-search { margin-top: 12px; display: flex; gap: 8px; align-items: center; }
+      .nf-search input {
+        flex: 1; min-width: 0; border: 1px solid var(--border); border-radius: 7px;
+        background: var(--bg); padding: 6px 8px; font-size: 15px;
+      }
+      .nf-status { margin-top: 8px; font-size: 12.5px; color: var(--dim); }
+      .nf-detail-fold { margin-top: 8px; }
+      .nf-detail-fold > .fold-btn { background: var(--surface-2); }
+      .nf-list { margin-top: 6px; background: var(--surface); border-radius: 10px; padding: 4px 0 8px; }
+      .nf-doc-head {
+        display: flex; flex-wrap: wrap; align-items: baseline; gap: 1px 8px;
+        padding: 8px 10px 1px; font-size: 13px; line-height: 1.35;
+      }
+      .nf-doc-head .gd { color: var(--accent); font-weight: 700; }
+      .nf-doc-head .outlet { font-weight: 600; }
+      .nf-doc-head .total { margin-left: auto; font-variant-numeric: tabular-nums; color: var(--dim); }
+      .nf-item-row {
+        display: grid; grid-template-columns: 1fr auto; gap: 8px; width: 100%;
+        border: none; background: none; text-align: left; padding: 5px 10px 5px 18px;
+        min-height: 0; border-radius: 7px; line-height: 1.35;
+      }
+      .nf-item-row:hover, .nf-item-row:focus-visible { background: var(--surface-2); }
+      .nf-item-row .nf-item-name { display: block; font-size: 13px; font-weight: 500; overflow-wrap: anywhere; }
+      .nf-item-row .nf-item-sub { display: block; font-size: 12px; color: var(--dim); font-variant-numeric: tabular-nums; }
+      .nf-item-row .nf-item-qty {
+        font-family: var(--font-display); font-size: 15px; font-weight: 800;
+        font-variant-numeric: tabular-nums; text-align: right;
+      }
+      .nf-item-row .nf-item-unit { display: block; font-size: 11px; font-weight: 400; color: var(--dim); }
+      .nf-detail-item { margin-top: 14px; font-weight: 600; overflow-wrap: anywhere; }
+      .nf-detail-rows { margin-top: 10px; display: grid; gap: 2px; }
+      .nf-detail-rows li {
+        display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+        padding: 7px 10px; border-radius: 8px; background: var(--surface-2); font-size: 14px;
+      }
+      .nf-detail-rows .val {
+        font-family: var(--font-display); font-size: 16px; font-weight: 800;
+        font-variant-numeric: tabular-nums;
+      }
+      .nf-detail-rows li.hot .val { color: var(--oseng); }
     </style>
   </head>
   <body>
@@ -464,6 +651,7 @@
       document.body.setAttribute('data-brand', activeBrand);
       var state = { branch: 'semua', date: 'semua', search: '' };
       var closeState = { date: 'semua', search: '' };
+      var nfState = { search: '' };
       // Lipatan laporan panjang: semua grup terlipat secara bawaan, yang
       // dibuka pengguna diingat selama halaman terbuka (per brand).
       var openGroups = {};
@@ -477,11 +665,25 @@
           + ' data-fold-group="' + esc(group) + '"'
           + ' aria-expanded="' + open + '" aria-controls="fold-' + esc(id) + '">'
           + '<span class="fold-main"><span class="fold-title">' + titleHtml + '</span>'
-          + '<span class="fold-sub">'
-          + (metaHtml ? metaHtml + ' · ' : '')
-          + '<span class="fold-action">' + (open ? 'Ketuk untuk melipat' : 'Ketuk untuk membuka')
-          + '</span></span></span>'
+          + (metaHtml ? '<span class="fold-sub">' + metaHtml + '</span>' : '')
+          + '</span>'
           + '<span class="fold-chev" aria-hidden="true">▸</span></button>';
+      }
+      // Baris tanggal kompak ala tabel: tanggal | jumlah dokumen | angka kanan.
+      function dateFoldButton(id, group, dateHtml, docCount, valueHtml, open, extraClass, ariaLabel) {
+        return '<button type="button" class="fold-btn date-row' + (extraClass ? ' ' + extraClass : '')
+          + '" data-fold="' + esc(id) + '" data-fold-group="' + esc(group) + '"'
+          + ' aria-expanded="' + open + '" aria-controls="fold-' + esc(id) + '"'
+          + (ariaLabel ? ' aria-label="' + esc(ariaLabel) + '"' : '') + '>'
+          + '<span class="date-cell">' + dateHtml + '</span>'
+          + '<span class="date-num">' + docCount + '</span>'
+          + '<span class="date-num">' + valueHtml + '</span>'
+          + '<span class="fold-chev" aria-hidden="true">▸</span></button>';
+      }
+      function dateHead(valueLabel, extraClass) {
+        return '<div class="date-head' + (extraClass ? ' ' + extraClass : '') + '" aria-hidden="true">'
+          + '<span>Tanggal GD</span><span class="date-num">Dok</span>'
+          + '<span class="date-num">' + esc(valueLabel) + '</span><span></span></div>';
       }
       function foldToolbar(group, hint) {
         return '<div class="fold-toolbar"><p class="fold-hint">' + esc(hint) + '</p>'
@@ -520,6 +722,7 @@
           b.closeDeliveries = b.closeDeliveries || [];
           b.closeFailures = b.closeFailures || [];
           b.closeSkipped = b.closeSkipped || [];
+          if (!('nonFulfillment' in b)) b.nonFulfillment = null;
           if (!('statusTotals' in b)) b.statusTotals = null;
           b.documents = b.documents || [];
           if (!('receivingSnapshot' in b)) b.receivingSnapshot = null;
@@ -655,19 +858,22 @@
         return '<nav class="brand-switch" aria-label="Pilih brand">'
           + ['oei', 'sbi'].map(function (key) {
               var b = DATA.brands[key];
-              var total = b.pendingSnapshot && Number(b.pendingSnapshot.total) > 0
-                ? Number(b.pendingSnapshot.total)
-                : ((b.documents || []).length || null);
+              var metaParts = [];
+              if ((b.closeDeliveries || []).length) {
+                metaParts.push(num(b.closeDeliveries.length) + ' close');
+              }
+              if ((b.executions || []).length) {
+                metaParts.push(num(b.executions.length) + ' GD dibuat');
+              }
+              var meta = metaParts.length ? metaParts.join(' · ') : 'Belum dicek';
               var active = key === activeBrand;
               return '<button type="button" class="brand-btn" data-brand="' + key + '"'
                 + ' aria-pressed="' + active + '"'
                 + ' aria-label="Brand ' + esc(b.code) + ', ' + esc(b.name)
-                + (total !== null ? ', ' + total + ' dokumen Pending' : ', belum dicek') + '">'
+                + ', ' + esc(meta) + '">'
                 + '<span class="brand-code">' + esc(b.code) + '</span>'
                 + '<span class="brand-name">' + esc(b.shortName) + '</span>'
-                + '<span class="brand-meta">'
-                + (total !== null ? num(total) + ' dokumen Pending' : 'Belum dicek')
-                + '</span></button>';
+                + '<span class="brand-meta">' + esc(meta) + '</span></button>';
             }).join('')
           + '</nav>';
       }
@@ -676,6 +882,7 @@
         activeBrand = key;
         state = { branch: 'semua', date: 'semua', search: '' };
         closeState = { date: 'semua', search: '' };
+        nfState = { search: '' };
         if (!overlay.hidden) closeModal();
         try { history.replaceState(null, '', '#' + key); } catch (err) { /* abaikan */ }
         render();
@@ -686,23 +893,62 @@
         switchBrand(key);
       });
 
+
+      // ---------- Ringkasan atas: kartu kecil sebaris ----------
+      function renderSummary() {
+        var brand = brandData();
+        var cds = brand.closeDeliveries || [];
+        var execs = brand.executions || [];
+        var totals = brand.statusTotals;
+        var snap = brand.pendingSnapshot;
+        var pending = null;
+        if (totals && typeof totals.pending === 'number') {
+          pending = { value: totals.pending, label: 'Pending RTF · cek ' + formatDateShort(totals.checkedDate) };
+        } else if (snap && Number(snap.total) > 0) {
+          pending = { value: snap.total, label: 'Pending RTF · cek ' + formatDateShort(snap.checkedDate) };
+        }
+        var cards = [
+          { value: cds.length, label: 'Close Delivery tercatat', done: cds.length > 0 },
+          { value: execs.length, label: 'GD dibuat tercatat' }
+        ];
+        if (pending && pending.value > 0) {
+          cards.push(pending);
+        } else if (totals && typeof totals.finished === 'number') {
+          cards.push({ value: totals.finished,
+            label: 'Finished GD · cek ' + formatDateShort(totals.checkedDate) });
+        }
+        if (totals && typeof totals.receiving === 'number') {
+          cards.push({ value: totals.receiving, label: 'Receiving RTF · cek ' + formatDateShort(totals.checkedDate) });
+        } else if ((brand.documents || []).length) {
+          cards.push({ value: brand.documents.length, label: 'Detail dokumen Pending' });
+        }
+        return '<div class="summary-strip" aria-label="Ringkasan ' + esc(brand.code) + '">'
+          + cards.map(function (c) {
+              return '<div class="summary-card' + (c.done ? ' done' : '') + '">'
+                + '<span class="stat-num">' + num(c.value) + '</span>'
+                + '<span class="stat-label">' + esc(c.label) + '</span></div>';
+            }).join('')
+          + '</div>';
+      }
+
       // ---------- Laporan Close Delivery (SBI) ----------
       function renderStatusTotals() {
         var totals = brandData().statusTotals;
         if (!totals) return '';
         var fields = [
-          ['pending', 'GD Pending'], ['new', 'GD New'],
-          ['receiving', 'GD Receiving'], ['finished', 'GD Finished'],
-          ['authorized', 'GD Authorized']
-        ];
+          ['finished', 'Finished'], ['closed', 'Closed'],
+          ['authorized', 'Authorized'], ['receiving', 'Receiving'],
+          ['pending', 'Pending'], ['new', 'New']
+        ].filter(function (f) { return typeof totals[f[0]] === 'number'; });
         var anyKnown = fields.some(function (f) { return typeof totals[f[0]] === 'number'; });
         return '<div class="card status-totals">'
-          + '<h3>Total GD per status</h3>'
+          + '<h3>Snapshot status GD'
+          + (totals.checkedDate ? ' · cek ' + formatDate(totals.checkedDate)
+              + (totals.checkedNote ? ' ' + esc(totals.checkedNote) : '') : '')
+          + '</h3>'
           + '<p class="section-desc">'
           + (anyKnown
-              ? (totals.filter ? esc(totals.filter) + ' · ' : '')
-                + 'dicek dari ERP ' + formatDate(totals.checkedDate)
-                + (totals.checkedNote ? ' ' + esc(totals.checkedNote) : '') + '.'
+              ? (totals.filter ? esc(totals.filter) + '.' : '')
                 + (totals.note ? ' ' + esc(totals.note) : '')
               : 'Belum dibaca dari ERP sesudah batch Close Delivery ini, jadi angkanya'
                 + ' belum ditampilkan. Snapshot Pending RTF di bawah hasil cek terpisah,'
@@ -789,14 +1035,23 @@
         // hasilnya kelihatan. Tanpa filter, grup terlipat kecuali yang
         // sudah dibuka pengguna.
         var filtering = q !== '' || closeState.date !== 'semua';
+        var recorded = list.filter(function (c) { return (c.items || []).length > 0; }).length;
         el.innerHTML = (filtering ? '' : foldToolbar('close',
-            'Daftar per tanggal GD terlipat — ketuk tanggal untuk membuka.'))
+            'Ketuk tanggal untuk membuka dokumennya.'))
+          + '<p class="fold-hint">Return tercatat = total return dari dokumen yang detail'
+          + ' itemnya tercatat (' + recorded + ' dari ' + list.length + '); sisanya'
+          + ' Return = Outstanding tanpa angka detail.</p>'
+          + dateHead('Return tercatat')
           + byDate.map(function (g) {
           var id = 'close-' + g.date;
           var open = foldOpen(id, filtering);
+          var gRecorded = g.items.filter(function (c) { return (c.items || []).length > 0; });
+          var gReturn = gRecorded.reduce(function (s, c) { return s + closeTotals(c).ret; }, 0);
           return '<div class="exec-group folded">'
-            + foldButton(id, 'close', 'GD ' + formatDate(g.date),
-                g.items.length + ' dokumen sudah close', open)
+            + dateFoldButton(id, 'close', 'GD ' + formatDate(g.date), g.items.length,
+                gRecorded.length ? num(gReturn) : '<span class="dim">—</span>', open, '',
+                'GD ' + formatDate(g.date) + ', ' + g.items.length + ' dokumen sudah close'
+                + (gRecorded.length ? ', return tercatat ' + gReturn : ''))
             + '<div class="fold-body" id="fold-' + esc(id) + '"'
             + (open ? '' : ' hidden') + '>'
             + '<ul class="rows close-rows">'
@@ -821,7 +1076,6 @@
                   + esc(c.gdNumber) + '</span>'
                   + (c.reference ? '<span aria-hidden="true">·</span><span class="mono">'
                       + esc(c.reference) + '</span>' : '')
-                  + '<span class="row-status ok">Sudah close</span>'
                   + '<span class="chev" aria-hidden="true">▸</span></span>'
                   + '</button></li>';
               }).join('')
@@ -965,6 +1219,7 @@
           if (gdDateOptions.indexOf(c.gdDate) < 0) gdDateOptions.push(c.gdDate);
         });
         gdDateOptions.sort();
+        var ruleOpen = foldOpen('close-rule', false);
         var html = '<section aria-labelledby="status-close-delivery">'
           + '<div class="card status-card">'
           + '<p class="small dim">Laporan Close Delivery ' + esc(brandData().code)
@@ -974,21 +1229,23 @@
           + '<h2 class="status-title" id="status-close-delivery">'
           + statusTitle + '</h2></div>'
           + '<p class="status-desc">' + esc(desc) + '</p>'
-          + '<p class="status-desc"><strong>Aturan RTF:</strong> dokumen yang tidak ada'
-          + ' keterangan RTF di Additional Information jangan diproses dan tidak'
-          + ' dimasukkan ke dasbor ini, kecuali yang Bos perintahkan eksplisit untuk'
-          + ' di-close dan dimasukkan seperti 5 dokumen Sawangan/Slipi serta'
-          + ' GD202612220053 (Jelupang) dan GD202612230213 (Cibinong) di daftar ini'
-          + ' — pengecualiannya ditandai di detail dokumennya.</p>'
+          + '<div class="inline-fold">'
+          + foldButton('close-rule', 'close-rule', 'Aturan RTF &amp; pengecualian', '', ruleOpen)
+          + '<div class="fold-body" id="fold-close-rule"' + (ruleOpen ? '' : ' hidden') + '>'
+          + '<p class="status-desc">Dokumen yang tidak ada keterangan RTF di Additional'
+          + ' Information jangan diproses dan tidak dimasukkan ke dasbor ini, kecuali yang'
+          + ' Bos perintahkan eksplisit untuk di-close dan dimasukkan seperti 5 dokumen'
+          + ' Sawangan/Slipi serta GD202612220053 (Jelupang) dan GD202612230213 (Cibinong)'
+          + ' di daftar ini — pengecualiannya ditandai di detail dokumennya.</p>'
+          + '</div></div>'
           + stats
           + '</div>'
-          + renderStatusTotals()
           + renderCloseFailures()
           + renderCloseSkipped()
           + (list.length
               ? '<div class="close-filters">'
                 + '<div class="field"><label for="close-filter-date">Tanggal GD</label>'
-                + '<select id="close-filter-date"><option value="semua">Semua tanggal GD</option>'
+                + '<select id="close-filter-date"><option value="semua">Semua tanggal</option>'
                 + gdDateOptions.map(function (d) {
                     return '<option value="' + esc(d) + '">GD ' + formatDate(d)
                       + ' (' + list.filter(function (c) { return c.gdDate === d; }).length
@@ -1108,8 +1365,8 @@
           g.items.push(e);
         });
         if (byDate.length) {
-          html += foldToolbar('exec',
-            'Daftar eksekusi per tanggal terlipat — ketuk tanggal untuk membuka.');
+          html += foldToolbar('exec', 'Ketuk tanggal untuk membuka dokumennya.')
+            + dateHead('Deliver/Request', 'exec');
         }
         byDate.forEach(function (g) {
           var gDel = g.items.reduce(function (s, e) { return s + execTotals(e).del; }, 0);
@@ -1128,15 +1385,18 @@
           var id = 'exec-' + g.date;
           var open = foldOpen(id, false);
           html += '<div class="exec-group folded">'
-            + foldButton(id, 'exec',
-                'Eksekusi ' + formatDate(g.date)
+            + dateFoldButton(id, 'exec',
+                formatDate(g.date)
                 + (g.date === today ? '<span class="pill">hari ini</span>'
                     : (g.items.some(function (e) { return e.executedDate === today; })
                         ? '<span class="pill">dikerjakan hari ini</span>' : '')),
-                g.items.length + ' dokumen · '
-                + (gDeliverEquals && !gTotalsRecorded ? 'Deliver = Request'
-                    : 'deliver ' + num(gDel) + ' / request ' + num(gReq) + gUnitSuffix),
-                open)
+                g.items.length,
+                gDeliverEquals && !gTotalsRecorded ? 'Deliver = Request'
+                  : num(gDel) + '/' + num(gReq) + (gUnitSuffix ? ' <span class="dim">pack</span>' : ''),
+                open, 'exec',
+                'Eksekusi ' + formatDate(g.date) + ', ' + g.items.length + ' dokumen, '
+                + (gDeliverEquals && !gTotalsRecorded ? 'Deliver sama dengan Request'
+                    : 'deliver ' + gDel + ' dari request ' + gReq + gUnitSuffix))
             + '<div class="fold-body" id="fold-' + esc(id) + '"'
             + (open ? '' : ' hidden') + '>'
             + '<ul class="rows">'
@@ -1170,18 +1430,209 @@
                   + '<span class="row-qty">' + qtyText + '</span></span>'
                   + '<span class="row-sub"><span class="row-name">' + esc(e.destination) + '</span>'
                   + '<span aria-hidden="true">·</span><span class="mono">' + esc(e.reference) + '</span>'
-                  + (execLocation(e) ? '<span aria-hidden="true">·</span><span>Location '
-                      + esc(execLocation(e)) + '</span>' : '')
                   + (z > 0 ? '<span aria-hidden="true">·</span><span>' + z
                       + ' item deliver 0 (stock &lt; request)</span>' : '')
-                  + '<span class="row-status ok">' + esc(execStatusText(e))
-                  + '</span><span class="chev" aria-hidden="true">▸</span></span>'
+                  + (e.stillPendingInErp
+                      ? '<span class="row-status pending">masih Pending di ERP</span>' : '')
+                  + '<span class="chev" aria-hidden="true">▸</span></span>'
                   + '</button></li>';
               }).join('')
             + '</ul></div></div>';
         });
         html += '</section>';
         return html;
+      }
+
+
+      // ---------- Rekap Tidak Fulfillment (item tidak terkirim) ----------
+      function nfData() { return brandData().nonFulfillment || null; }
+      function nfRows() {
+        var nf = nfData();
+        return (nf && nf.rows) || [];
+      }
+      function nfAggregate(keyFn) {
+        var map = {};
+        nfRows().forEach(function (r) {
+          var k = keyFn(r);
+          var row = map[k] || (map[k] = { key: k, qty: 0, baris: 0, docs: {}, outlets: {} });
+          row.qty += Number(r.notDeliveredQty) || 0;
+          row.baris += 1;
+          row.docs[r.gdNumber] = true;
+          row.outlets[r.outlet] = true;
+        });
+        return Object.keys(map).map(function (k) { return map[k]; })
+          .sort(function (a, b) { return b.qty - a.qty || String(a.key).localeCompare(String(b.key)); });
+      }
+      function nfTopList(kind, title, agg) {
+        var shown = 5;
+        return '<div class="nf-top"><h3>' + esc(title) + '</h3><ul>'
+          + agg.map(function (r, idx) {
+              var docs = Object.keys(r.docs).length;
+              return '<li' + (idx >= shown ? ' class="nf-extra nf-extra-' + kind + '" hidden' : '') + '>'
+                + '<button type="button" class="nf-row" data-nf-filter="' + esc(r.key) + '"'
+                + ' aria-label="' + esc(r.key + ', tidak terkirim ' + num(r.qty)
+                    + ', ' + r.baris + ' baris di ' + docs + ' dokumen GD. Lihat detailnya') + '">'
+                + '<span class="nf-name">'
+                + esc(kind === 'item' ? r.key.replace(/^\d{3} - /, '') : r.key)
+                + '</span>'
+                + '<span class="nf-qty">' + num(r.qty) + '</span></button></li>';
+            }).join('')
+          + '</ul>'
+          + (agg.length > shown
+              ? '<button type="button" class="link-btn nf-more" data-nf-more="' + kind + '"'
+                + ' aria-expanded="false">Lihat semua ' + agg.length + ' '
+                + (kind === 'item' ? 'item' : 'outlet') + '</button>'
+              : '')
+          + '</div>';
+      }
+      function renderNonFulfillment() {
+        var nf = nfData();
+        var rows = nfRows();
+        if (!nf || !rows.length) return '';
+        var totalQty = rows.reduce(function (sum, r) {
+          return sum + (Number(r.notDeliveredQty) || 0);
+        }, 0);
+        var docs = {}, outlets = {};
+        rows.forEach(function (r) { docs[r.gdNumber] = true; outlets[r.outlet] = true; });
+        var items = nfAggregate(function (r) { return r.item; });
+        var outletAgg = nfAggregate(function (r) { return r.outlet; });
+        var statusAgg = nfAggregate(function (r) { return r.status || 'Closed'; })
+          .sort(function (a, b) { return b.baris - a.baris; });
+        var statusText = statusAgg.map(function (s) {
+          return s.key + ' ' + num(s.baris) + ' baris/' + num(s.qty);
+        }).join(' · ');
+        var detailOpen = foldOpen('nf-detail', nfState.search.trim() !== '');
+        var stats = [
+          { value: totalQty, label: 'Qty tidak terkirim' },
+          { value: rows.length, label: 'Baris item' },
+          { value: Object.keys(docs).length, label: 'Dokumen GD' },
+          { value: Object.keys(outlets).length, label: 'Outlet' }
+        ];
+        return '<section class="nf-section" aria-labelledby="rekap-tidak-fulfillment">'
+          + '<div class="card nf-card">'
+          + '<h2 id="rekap-tidak-fulfillment">Rekap Tidak Fulfillment'
+          + (nf.periodLabel ? ' · ' + esc(nf.periodLabel) : '') + '</h2>'
+          + '<p class="nf-sub">Item tidak terkirim dari PO/PR outlet–GD–GR. Rumus: '
+          + esc(nf.formula || 'Qty GD − Receipt/GR − Returned')
+          + '. Per status: ' + esc(statusText) + '.'
+          + (nf.source ? ' Sumber: ' + esc(nf.source) + '.' : '') + '</p>'
+          + '<div class="summary-strip nf-stats">'
+          + stats.map(function (c) {
+              return '<div class="summary-card"><span class="stat-num">' + num(c.value)
+                + '</span><span class="stat-label">' + esc(c.label) + '</span></div>';
+            }).join('')
+          + '</div>'
+          + '<div class="nf-top-grid">'
+          + nfTopList('item', 'Item terbesar tidak terkirim', items)
+          + nfTopList('outlet', 'Outlet terbesar tidak terkirim', outletAgg)
+          + '</div>'
+          + '<p class="nf-sub">Ketuk item/outlet untuk melihat detailnya di bawah.</p>'
+          + '<div class="nf-search">'
+          + '<input type="search" id="nf-search-input" aria-label="Cari detail tidak fulfillment"'
+          + ' placeholder="Cari GD, outlet, atau item" value="' + esc(nfState.search) + '" />'
+          + '<button type="button" class="btn-plain" id="nf-clear">Reset</button></div>'
+          + '<p class="nf-status" id="nf-status" role="status"></p>'
+          + '<div class="nf-detail-fold" id="nf-detail-anchor">'
+          + foldButton('nf-detail', 'nf', 'Detail per GD',
+              rows.length + ' baris · ' + Object.keys(docs).length + ' dokumen', detailOpen)
+          + '<div class="fold-body" id="fold-nf-detail"' + (detailOpen ? '' : ' hidden') + '>'
+          + '<div id="nf-list"></div>'
+          + '</div></div>'
+          + '</div></section>';
+      }
+      function renderNfList() {
+        var rows = nfRows();
+        var listEl = document.getElementById('nf-list');
+        if (!listEl) return;
+        var q = nfState.search.trim().toLowerCase();
+        var filtered = rows.filter(function (r) {
+          if (q === '') return true;
+          return [r.gdNumber, r.outlet, r.item, r.reference, r.pr, r.gr, r.code, r.status]
+            .some(function (v) {
+              return String(v || '').toLowerCase().indexOf(q) >= 0;
+            });
+        });
+        var qty = filtered.reduce(function (sum, r) {
+          return sum + (Number(r.notDeliveredQty) || 0);
+        }, 0);
+        var docSet = {};
+        filtered.forEach(function (r) { docSet[r.gdNumber] = true; });
+        var statusEl = document.getElementById('nf-status');
+        if (statusEl) {
+          statusEl.textContent = 'Menampilkan ' + filtered.length + ' dari ' + rows.length
+            + ' baris · ' + Object.keys(docSet).length + ' GD · qty tidak terkirim '
+            + num(qty) + '.';
+        }
+        if (q !== '') {
+          var btn = document.querySelector('[data-fold="nf-detail"]');
+          if (btn && btn.getAttribute('aria-expanded') !== 'true') setFold(btn, true);
+        }
+        if (!filtered.length) {
+          listEl.innerHTML = '<p class="card empty">Tidak ada baris tidak fulfillment'
+            + ' yang cocok dengan pencarian ini.</p>';
+          return;
+        }
+        var sorted = filtered.slice().sort(function (a, b) {
+          if (a.gdDate !== b.gdDate) return a.gdDate < b.gdDate ? -1 : 1;
+          if (a.outlet !== b.outlet) return String(a.outlet).localeCompare(String(b.outlet));
+          return String(a.gdNumber).localeCompare(String(b.gdNumber));
+        });
+        var groups = [];
+        sorted.forEach(function (r) {
+          var g = groups.filter(function (x) { return x.gd === r.gdNumber; })[0];
+          if (!g) {
+            g = { gd: r.gdNumber, date: r.gdDate, outlet: r.outlet, rows: [], qty: 0 };
+            groups.push(g);
+          }
+          g.rows.push(r);
+          g.qty += Number(r.notDeliveredQty) || 0;
+        });
+        listEl.innerHTML = '<div class="nf-list">' + groups.map(function (g) {
+          return '<div class="nf-doc-head"><span class="gd mono">' + esc(g.gd) + '</span>'
+            + '<span class="outlet">' + esc(g.outlet) + '</span>'
+            + '<span class="dim">' + formatDate(g.date) + '</span>'
+            + '<span class="total">tidak terkirim ' + num(g.qty) + '</span></div>'
+            + g.rows.map(function (r) {
+                return '<button type="button" class="nf-item-row" data-nf-row="'
+                  + rows.indexOf(r) + '" aria-haspopup="dialog" aria-label="'
+                  + esc(r.item + ', tidak terkirim ' + num(r.notDeliveredQty) + ' '
+                      + (r.unit || '') + ', ' + g.gd + ' ' + g.outlet
+                      + '. Lihat detail') + '">'
+                  + '<span><span class="nf-item-name">' + esc(r.item) + '</span>'
+                  + '<span class="nf-item-sub">Qty GD ' + num(r.qtyGd)
+                  + ' · Receipt/GR ' + num(r.receiptQty)
+                  + ' · Returned ' + num(r.returnedQty) + '</span></span>'
+                  + '<span class="nf-item-qty">' + num(r.notDeliveredQty)
+                  + '<span class="nf-item-unit">' + esc(r.unit || '') + '</span></span>'
+                  + '</button>';
+              }).join('');
+        }).join('') + '</div>';
+      }
+      function showNfDetail(r) {
+        var meta = '<p class="modal-meta"><span class="mono">' + esc(r.gdNumber) + '</span>'
+          + ' · GD ' + formatDate(r.gdDate) + ' · ' + esc(r.status || 'Closed') + '</p>'
+          + '<p class="modal-meta">'
+          + [r.reference, r.pr, r.gr].filter(Boolean).map(function (v) {
+              return '<span class="mono">' + esc(v) + '</span>';
+            }).join(' · ')
+          + '</p>'
+          + (r.additionalInfo
+              ? '<p class="modal-meta">Additional Information: “' + esc(r.additionalInfo) + '”</p>'
+              : '')
+          + '<p class="modal-badge"><span class="pill">Tidak fulfillment</span></p>';
+        var body = '<p class="nf-detail-item">' + esc(r.item)
+          + '<span class="small dim" style="display:block;font-weight:400">'
+          + esc([r.code, r.unit].filter(Boolean).join(' · ')) + '</span></p>'
+          + '<ul class="nf-detail-rows">'
+          + '<li><span>Qty GD</span><span class="val">' + num(r.qtyGd) + '</span></li>'
+          + '<li><span>Receipt/GR</span><span class="val">' + num(r.receiptQty) + '</span></li>'
+          + '<li><span>Returned</span><span class="val">' + num(r.returnedQty) + '</span></li>'
+          + '<li class="hot"><span>Tidak terkirim</span><span class="val">'
+          + num(r.notDeliveredQty) + '</span></li>'
+          + '</ul>'
+          + '<p class="modal-meta" style="margin-top:12px">Tidak terkirim = Qty GD'
+          + ' − Receipt/GR − Returned.</p>';
+        openModal(r.outlet, meta, body);
       }
 
       // ---------- Hero snapshot Pending ----------
@@ -1288,9 +1739,13 @@
             + formatDateShort(snap.checkedDate)
             + ' sudah di-GD tetapi masih tampil Pending di daftar ERP.'
           : '';
-        return '<section class="section" aria-labelledby="pending-per-tanggal">'
-          + '<h2 id="pending-per-tanggal">Pending per tanggal · cek ulang '
-          + formatDate(snap.checkedDate) + '</h2>'
+        var pendingOpen = foldOpen('pending-per-date', false);
+        return '<section class="section-fold" aria-label="Pending per tanggal">'
+          + foldButton('pending-per-date', 'pending-per-date',
+              'Pending per tanggal · cek ulang ' + formatDate(snap.checkedDate),
+              num(snap.total) + ' dokumen', pendingOpen)
+          + '<div class="fold-body" id="fold-pending-per-date"'
+          + (pendingOpen ? '' : ' hidden') + '>'
           + '<p class="section-desc">Total ' + num(snap.total)
           + ' dokumen RTF Pending. Jumlah per tanggal dokumen di bawah ini hasil cek ulang'
           + ' ERP; '
@@ -1312,7 +1767,7 @@
                 + (isChecked ? ' emerald' : '')
                 + '" style="width:' + ((Number(r.count) || 0) / max * 100) + '%"></div></div></li>';
             }).join('')
-          + '</ul></section>';
+          + '</ul></div></section>';
       }
 
       // ---------- Cabang tujuan + detail yang belum dicek ----------
@@ -1389,9 +1844,14 @@
                 ? ' ' + formatDateShort(brandData().pendingSnapshot.checkedDate) : '')
             + ' belum dibaca detail itemnya, jadi tidak ikut dihitung.';
         }
-        var shown = compact ? 12 : items.length;
-        return '<section class="section" aria-labelledby="total-item">'
-          + '<h2 id="total-item">Total per item · detail cek ' + checkedShort() + '</h2>'
+        var shown = compact ? 8 : items.length;
+        var itemOpen = foldOpen('item-totals', false);
+        return '<section class="section-fold" aria-label="Total per item">'
+          + foldButton('item-totals', 'item-totals',
+              'Total per item · detail cek ' + checkedShort(),
+              items.length + ' item', itemOpen)
+          + '<div class="fold-body" id="fold-item-totals"'
+          + (itemOpen ? '' : ' hidden') + '>'
           + '<p class="section-desc">' + esc(desc) + '</p>'
           + '<ul class="item-grid' + (compact ? ' compact' : '') + '">'
           + items.map(function (item, idx) {
@@ -1407,7 +1867,7 @@
               ? '<button type="button" class="btn-plain show-more" id="toggle-items"'
                 + ' aria-expanded="false">Lihat semua ' + items.length + ' item</button>'
               : '')
-          + '</section>';
+          + '</div></section>';
       }
 
       function recap(key) {
@@ -1440,21 +1900,31 @@
             + '" style="display:block;width:' + (r.docs / max * 100) + '%"></span></span>'
             + '</button></li>';
         }
+        var branchOpen = foldOpen('recap-branch-fold', false);
+        var dateOpen = foldOpen('recap-date-fold', false);
         return '<div class="recap-grid' + (branchRows.length > 12 ? ' many' : '') + '">'
-          + '<section aria-labelledby="rekap-cabang"><h2 id="rekap-cabang">Rekap per cabang'
-          + ' · detail cek ' + checkedShort() + '</h2>'
-          + '<p class="section-desc">Ketuk cabang untuk menyaring tabel.</p>'
+          + '<section aria-label="Rekap per cabang">'
+          + foldButton('recap-branch-fold', 'recap-branch-fold',
+              'Rekap per cabang · detail cek ' + checkedShort(),
+              branchRows.length + ' cabang', branchOpen)
+          + '<div class="fold-body" id="fold-recap-branch-fold"'
+          + (branchOpen ? '' : ' hidden') + '>'
+          + '<p class="section-desc">Ketuk cabang untuk menyaring tabel dokumen.</p>'
           + '<ul class="recap-list" id="recap-branch">'
           + branchRows.map(function (r) { return rowHtml(r, 'branch', r.key, maxB, ''); }).join('')
-          + '</ul></section>'
-          + '<section aria-labelledby="rekap-tanggal"><h2 id="rekap-tanggal">Rekap per tanggal'
-          + ' · detail cek ' + checkedShort() + '</h2>'
-          + '<p class="section-desc">Ketuk tanggal untuk menyaring tabel.</p>'
+          + '</ul></div></section>'
+          + '<section aria-label="Rekap per tanggal">'
+          + foldButton('recap-date-fold', 'recap-date-fold',
+              'Rekap per tanggal · detail cek ' + checkedShort(),
+              dateRows.length + ' tanggal', dateOpen)
+          + '<div class="fold-body" id="fold-recap-date-fold"'
+          + (dateOpen ? '' : ' hidden') + '>'
+          + '<p class="section-desc">Ketuk tanggal untuk menyaring tabel dokumen.</p>'
           + '<ul class="recap-list" id="recap-date">'
           + dateRows.map(function (r) {
               return rowHtml(r, 'date', formatDate(r.key), maxD, 'oseng');
             }).join('')
-          + '</ul></section></div>';
+          + '</ul></div></section></div>';
       }
 
       function filteredDocs() {
@@ -1972,8 +2442,9 @@
       // ---------- Render utama ----------
       function render() {
         document.body.setAttribute('data-brand', activeBrand);
-        app.innerHTML = renderBrandSwitch() + renderExecutions()
-          + renderCloseDeliveries() + renderHero()
+        app.innerHTML = renderBrandSwitch() + renderSummary() + renderExecutions()
+          + renderStatusTotals()
+          + renderCloseDeliveries() + renderNonFulfillment() + renderHero()
           + renderPendingPerDate() + renderDestinations() + renderDetailEmpty()
           + renderItemTotals() + renderRecaps() + renderDocsSection();
         document.querySelectorAll('[data-brand]').forEach(function (btn) {
@@ -1991,6 +2462,17 @@
           closeState.search = closeSearch.value; renderCloseList();
         });
         renderCloseList();
+        var nfSearch = document.getElementById('nf-search-input');
+        if (nfSearch) nfSearch.addEventListener('input', function () {
+          nfState.search = nfSearch.value; renderNfList();
+        });
+        var nfClear = document.getElementById('nf-clear');
+        if (nfClear) nfClear.addEventListener('click', function () {
+          nfState.search = '';
+          if (nfSearch) nfSearch.value = '';
+          renderNfList();
+        });
+        renderNfList();
         var branchSel = document.getElementById('filter-branch');
         var dateSel = document.getElementById('filter-date');
         var searchInput = document.getElementById('filter-search');
@@ -2040,6 +2522,41 @@
         var foldBtn = ev.target.closest('[data-fold]');
         if (foldBtn) {
           setFold(foldBtn, foldBtn.getAttribute('aria-expanded') !== 'true');
+          return;
+        }
+        var nfMoreBtn = ev.target.closest('[data-nf-more]');
+        if (nfMoreBtn) {
+          var kind = nfMoreBtn.getAttribute('data-nf-more');
+          var expanded = nfMoreBtn.getAttribute('aria-expanded') === 'true';
+          document.querySelectorAll('.nf-extra-' + kind).forEach(function (el) {
+            el.hidden = expanded;
+          });
+          nfMoreBtn.setAttribute('aria-expanded', String(!expanded));
+          if (expanded) {
+            var total = kind === 'item'
+              ? nfAggregate(function (r) { return r.item; }).length
+              : nfAggregate(function (r) { return r.outlet; }).length;
+            nfMoreBtn.textContent = 'Lihat semua ' + total + ' '
+              + (kind === 'item' ? 'item' : 'outlet');
+          } else {
+            nfMoreBtn.textContent = 'Tampilkan lebih sedikit';
+          }
+          return;
+        }
+        var nfFilterBtn = ev.target.closest('[data-nf-filter]');
+        if (nfFilterBtn) {
+          nfState.search = nfFilterBtn.getAttribute('data-nf-filter');
+          var nfInput = document.getElementById('nf-search-input');
+          if (nfInput) nfInput.value = nfState.search;
+          renderNfList();
+          var anchor = document.getElementById('nf-detail-anchor');
+          if (anchor && anchor.scrollIntoView) anchor.scrollIntoView({ block: 'start' });
+          return;
+        }
+        var nfRowBtn = ev.target.closest('[data-nf-row]');
+        if (nfRowBtn) {
+          var nfRow = nfRows()[Number(nfRowBtn.getAttribute('data-nf-row'))];
+          if (nfRow) showNfDetail(nfRow);
           return;
         }
         var closeBtn = ev.target.closest('[data-close]');
