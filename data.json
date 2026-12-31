@@ -1105,9 +1105,22 @@
     }
    ],
    "documentsCheckedDate": "2026-12-27",
+   "execFailures": [
+    {
+     "destination": "001 OEI KARANG TENGAH",
+     "executedDate": "2026-12-31",
+     "executionDate": "2026-12-31",
+     "gdDate": "2026-12-31",
+     "reason": "Semua item deliver 0, ditolak ERP: “Minimum 1 product must be delivered”",
+     "reference": "TF202612310020",
+     "stillPendingInErp": true,
+     "totalDeliverQty": 0,
+     "totalRequestQty": 75
+    }
+   ],
    "execStatusNote": {
-    "gdDate": "2026-12-30",
-    "text": "Dari 38 dokumen Pending tanggal 30 Des 2026 hanya 2 yang berlabel rtf; kedua TF masih tampil Pending karena item yang stoknya kurang terkirim 0 — sudah di-GD, sisa itemnya menggantung."
+    "gdDate": "2026-12-31",
+    "text": "TF202612310020 Karang Tengah gagal dibuat GD karena semua item deliver 0 (ditolak ERP: “Minimum 1 product must be delivered”), request 75 deliver 0, tetap Pending."
    },
    "executions": [
     {
@@ -1518,6 +1531,98 @@
      "stillPendingInErp": true,
      "totalDeliverQty": 10,
      "totalRequestQty": 54
+    },
+    {
+     "additionalInfo": "GD kedatangan 009 OEI KALIMALANG tanggal 31-12-2026",
+     "branch": "CENTRAL KITCHEN & DC",
+     "destination": "009 OEI KALIMALANG",
+     "executedDate": "2026-12-31",
+     "executionDate": "2026-12-31",
+     "gdDate": "2026-12-31",
+     "gdNumber": "GD202612310036",
+     "items": [
+      {
+       "deliverQty": 0,
+       "name": "002 - BUMBU GULTIK Pack (260 Gr)",
+       "requestQty": 5,
+       "stockQty": 0.4615
+      },
+      {
+       "deliverQty": 0,
+       "name": "002 - DAGING GULTIK PCK (300 GR)",
+       "requestQty": 5,
+       "stockQty": 1
+      },
+      {
+       "deliverQty": 0,
+       "name": "002 - KALDU GULTIK Pack (650 gr)",
+       "requestQty": 5,
+       "stockQty": 0
+      },
+      {
+       "deliverQty": 0,
+       "name": "002 - OSENG IGA MERCON PCK (600 GR)",
+       "requestQty": 20,
+       "stockQty": 0.8
+      },
+      {
+       "deliverQty": 5,
+       "name": "002 - TUNJANG GULTIK Porsi",
+       "requestQty": 5,
+       "stockQty": 635,
+       "unit": "PAX"
+      }
+     ],
+     "location": "RTF",
+     "reference": "TF202612310021",
+     "totalDeliverQty": 5,
+     "totalRequestQty": 40
+    },
+    {
+     "additionalInfo": "GD kedatangan 007 OEI PEKAYON BEKASI tanggal 31-12-2026",
+     "branch": "CENTRAL KITCHEN & DC",
+     "destination": "007 OEI PEKAYON BEKASI",
+     "executedDate": "2026-12-31",
+     "executionDate": "2026-12-31",
+     "gdDate": "2026-12-31",
+     "gdNumber": "GD202612310037",
+     "items": [
+      {
+       "deliverQty": 0,
+       "name": "002 - BUMBU GULTIK Pack (260 Gr)",
+       "requestQty": 5,
+       "stockQty": 0.4615
+      },
+      {
+       "deliverQty": 0,
+       "name": "002 - DAGING GULTIK PCK (300 GR)",
+       "requestQty": 5,
+       "stockQty": 1
+      },
+      {
+       "deliverQty": 0,
+       "name": "002 - KALDU GULTIK Pack (650 gr)",
+       "requestQty": 5,
+       "stockQty": 0
+      },
+      {
+       "deliverQty": 0,
+       "name": "002 - OSENG IGA MERCON PCK (600 GR)",
+       "requestQty": 20,
+       "stockQty": 0.8
+      },
+      {
+       "deliverQty": 5,
+       "name": "002 - TUNJANG GULTIK Porsi",
+       "requestQty": 5,
+       "stockQty": 630,
+       "unit": "PAX"
+      }
+     ],
+     "location": "RTF",
+     "reference": "TF202612310022",
+     "totalDeliverQty": 5,
+     "totalRequestQty": 40
     }
    ],
    "name": "PT Oseng Endok Indonesia",
@@ -5055,6 +5160,26 @@
       }
      ],
      "reference": "TF202612300032"
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 010 SBI SAWANGAN tanggal 30-12-2026",
+     "branch": "CENTRAL KITCHEN & DC",
+     "cdNumber": "CD202612300008",
+     "closeDate": "2026-12-30",
+     "destination": "010 SBI SAWANGAN",
+     "executedDate": "2026-12-30",
+     "gdDate": "2026-12-30",
+     "gdNumber": "GD202612300024",
+     "items": [
+      {
+       "costQty": 0,
+       "name": "001 - AYAM UNGKEP",
+       "outstandingQty": 50,
+       "returnQty": 50,
+       "unit": "Pack (4Pcs)"
+      }
+     ],
+     "reference": "TF202612300042"
     }
    ],
    "closeFailures": [

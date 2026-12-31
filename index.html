@@ -719,6 +719,7 @@
           b.name = b.name || BRAND_DEFAULTS[key].name;
           b.shortName = b.shortName || BRAND_DEFAULTS[key].shortName;
           b.executions = b.executions || [];
+          b.execFailures = b.execFailures || [];
           b.closeDeliveries = b.closeDeliveries || [];
           b.closeFailures = b.closeFailures || [];
           b.closeSkipped = b.closeSkipped || [];
@@ -1263,6 +1264,33 @@
         return html;
       }
 
+      // TF yang gagal dibuat GD (mis. semua item deliver 0 ditolak ERP):
+      // dicatat terpisah dari eksekusi berhasil, statusnya tetap Pending.
+      function renderExecFailures() {
+        var failed = brandData().execFailures || [];
+        if (!failed.length) return '';
+        var id = 'exec-failed';
+        var open = foldOpen(id, false);
+        return '<div class="card failed-card">'
+          + foldButton(id, 'exec-failed',
+              'Gagal dibuat GD · tetap Pending (' + failed.length + ' dokumen)', '', open)
+          + '<div class="fold-body" id="fold-' + id + '"' + (open ? '' : ' hidden') + '>'
+          + '<p class="section-desc">Dokumen ini sudah dicoba dibuat GD, tapi ERP'
+          + ' menolaknya, jadi belum ada GD yang tersimpan dan TF-nya tetap Pending.</p>'
+          + '<ul class="failed-list">'
+          + failed.map(function (f) {
+              return '<li class="failed-item"><span class="row-name">' + esc(f.destination)
+                + '</span><span class="failed-meta"><span class="mono">' + esc(f.reference)
+                + '</span> · GD ' + formatDate(f.gdDate || f.executionDate)
+                + (typeof f.totalRequestQty === 'number'
+                    ? ' · request ' + num(f.totalRequestQty)
+                      + ' deliver ' + num(f.totalDeliverQty || 0) : '')
+                + ' · ' + esc(f.reason || 'Gagal dibuat GD')
+                + ' · tetap Pending</span></li>';
+            }).join('')
+          + '</ul></div></div>';
+      }
+
       // ---------- Status eksekusi + grup per tanggal ----------
       function renderExecutions() {
         var list = executions();
@@ -1356,7 +1384,8 @@
           + '<button type="button" class="btn-accent" id="toggle-form" aria-expanded="false">'
           + 'Catat eksekusi GD</button>'
           + '<div id="form-slot"></div>'
-          + '</div>';
+          + '</div>'
+          + renderExecFailures();
 
         var byDate = [];
         list.forEach(function (e) {
