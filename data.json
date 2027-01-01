@@ -1119,8 +1119,8 @@
     }
    ],
    "execStatusNote": {
-    "gdDate": "2027-01-01",
-    "text": "Pending rtf tanggal 1 Jan 2027 sisa 0 (filter GD/Reference Date 01-01-2027, Status Pending, Additional Information rtf; dicek 01.11-01.13 WIB). Tidak ada GD OEI dibuat."
+    "gdDate": "2027-01-02",
+    "text": "GD 2 Jan 2027 belum dikerjakan: menunggu login Bos akun OEI Agus (oeickmanager); login tersimpan yang terisi adalah akun SBI, jadi form tidak dikirim untuk OEI. OEI belum dicek (bukan nol dokumen)."
    },
    "executions": [
     {
@@ -11209,8 +11209,8 @@
    ],
    "documentsCheckedDate": "2026-12-28",
    "execStatusNote": {
-    "gdDate": "2027-01-01",
-    "text": "GD 1 Jan 2027 belum dikerjakan: menunggu login Bos untuk akun SBI AGUSTINO (login SBI tidak tersimpan)."
+    "gdDate": "2027-01-02",
+    "text": "GD 2 Jan 2027 selesai: 18 dokumen Pending rtf dibuat menjadi GD202701020029 dan GD202701020031-GD202701020047, Deliver/Request 7.187/7.187, sisa Pending rtf 2 Jan 2027 = 0 (filter GD/Reference Date 02-01-2027, Status Pending, Additional Information rtf; dicek ulang sekitar 00.30 WIB)."
    },
    "executions": [
     {
@@ -15569,6 +15569,1176 @@
      "reference": "TF202612310022",
      "totalDeliverQty": 87,
      "totalRequestQty": 87
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 018 SBI PARUNG tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "018 SBI PARUNG",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020029",
+     "items": [
+      {
+       "deliverQty": 100,
+       "name": "001 - AYAM UNGKEP",
+       "requestQty": 100,
+       "unit": "Pack (4Pcs)"
+      },
+      {
+       "deliverQty": 10,
+       "name": "003 - SAMBAL BARRA",
+       "requestQty": 10,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 5,
+       "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+       "requestQty": 5,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 5,
+       "name": "003 - SAMBAL LAMONGAN",
+       "requestQty": 5,
+       "unit": "Pack (1Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020059",
+     "totalDeliverQty": 120,
+     "totalRequestQty": 120
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 007 SBI CIBINONG tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "007 SBI CIBINONG",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020031",
+     "items": [
+      {
+       "deliverQty": 10,
+       "name": "001 - AMPELA UNGKEP",
+       "requestQty": 10,
+       "unit": "Pack (150 gr)"
+      },
+      {
+       "deliverQty": 10,
+       "name": "001 - ATI AYAM UNGKEP",
+       "requestQty": 10,
+       "unit": "Pack (75g)"
+      },
+      {
+       "deliverQty": 85,
+       "name": "001 - AYAM GARANG ASAM KECIL",
+       "requestQty": 85,
+       "unit": "Pack 3pcs"
+      },
+      {
+       "deliverQty": 300,
+       "name": "001 - IGA UNGKEP",
+       "requestQty": 300,
+       "unit": "Pack (165 gr)"
+      },
+      {
+       "deliverQty": 40,
+       "name": "001 - KULIT UNGKEP",
+       "requestQty": 40,
+       "unit": "Pack (1,4kg)"
+      },
+      {
+       "deliverQty": 50,
+       "name": "001 - PARU UNGKEP",
+       "requestQty": 50,
+       "unit": "Pack (160 gr)"
+      },
+      {
+       "deliverQty": 85,
+       "name": "003 - BUMBU GARANG ASAM KECIL",
+       "requestQty": 85,
+       "unit": "Pack 90g"
+      },
+      {
+       "deliverQty": 20,
+       "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+       "requestQty": 20,
+       "unit": "Pack (3Kg)"
+      },
+      {
+       "deliverQty": 4,
+       "name": "003 - PREMIX BARENDO",
+       "requestQty": 4,
+       "unit": "Pack (500 Gr)"
+      },
+      {
+       "deliverQty": 7,
+       "name": "003 - PREMIX TAHU/TEMPE",
+       "requestQty": 7,
+       "unit": "Pack (540 gr)"
+      },
+      {
+       "deliverQty": 12,
+       "name": "003 - SAOS KANGKUNG",
+       "requestQty": 12,
+       "unit": "Pack (3 Kg)"
+      },
+      {
+       "deliverQty": 8,
+       "name": "003 - TEPUNG BAKWAN",
+       "requestQty": 8,
+       "unit": "Pack (5 Kg)"
+      },
+      {
+       "deliverQty": 8,
+       "name": "003 - TEPUNG TERONG",
+       "requestQty": 8,
+       "unit": "Pack (5 Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020051",
+     "totalDeliverQty": 639,
+     "totalRequestQty": 639
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 012 SBI JATIWARNA tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "012 SBI JATIWARNA",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020032",
+     "items": [
+      {
+       "deliverQty": 100,
+       "name": "001 - AYAM PEJANTAN UNGKEP",
+       "requestQty": 100,
+       "unit": "Pack (4Pcs)"
+      },
+      {
+       "deliverQty": 20,
+       "name": "003 - SAMBAL BARRA",
+       "requestQty": 20,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 15,
+       "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+       "requestQty": 15,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 10,
+       "name": "003 - SAMBAL GAJJA",
+       "requestQty": 10,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 20,
+       "name": "003 - SAMBAL LAMONGAN",
+       "requestQty": 20,
+       "unit": "Pack (1Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020056",
+     "totalDeliverQty": 165,
+     "totalRequestQty": 165
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 027 SBI GDC tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "027 SBI GDC",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020033",
+     "items": [
+      {
+       "deliverQty": 10,
+       "name": "001 - ATI AYAM UNGKEP",
+       "requestQty": 10,
+       "unit": "Pack (75g)"
+      },
+      {
+       "deliverQty": 95,
+       "name": "001 - AYAM GARANG ASAM KECIL",
+       "requestQty": 95,
+       "unit": "Pack 3pcs"
+      },
+      {
+       "deliverQty": 650,
+       "name": "001 - IGA UNGKEP",
+       "requestQty": 650,
+       "unit": "Pack (165 gr)"
+      },
+      {
+       "deliverQty": 70,
+       "name": "001 - KULIT UNGKEP",
+       "requestQty": 70,
+       "unit": "Pack (1,4kg)"
+      },
+      {
+       "deliverQty": 90,
+       "name": "001 - PARU UNGKEP",
+       "requestQty": 90,
+       "unit": "Pack (160 gr)"
+      },
+      {
+       "deliverQty": 95,
+       "name": "003 - BUMBU GARANG ASAM KECIL",
+       "requestQty": 95,
+       "unit": "Pack 90g"
+      },
+      {
+       "deliverQty": 10,
+       "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+       "requestQty": 10,
+       "unit": "Pack (3Kg)"
+      },
+      {
+       "deliverQty": 10,
+       "name": "003 - PREMIX BARENDO",
+       "requestQty": 10,
+       "unit": "Pack (500 Gr)"
+      },
+      {
+       "deliverQty": 13,
+       "name": "003 - PREMIX TAHU/TEMPE",
+       "requestQty": 13,
+       "unit": "Pack (540 gr)"
+      },
+      {
+       "deliverQty": 24,
+       "name": "003 - SAOS KANGKUNG",
+       "requestQty": 24,
+       "unit": "Pack (3 Kg)"
+      },
+      {
+       "deliverQty": 14,
+       "name": "003 - TEPUNG BAKWAN",
+       "requestQty": 14,
+       "unit": "Pack (5 Kg)"
+      },
+      {
+       "deliverQty": 10,
+       "name": "003 - TEPUNG TERONG",
+       "requestQty": 10,
+       "unit": "Pack (5 Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020048",
+     "totalDeliverQty": 1091,
+     "totalRequestQty": 1091
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 015 SBI CIBUBUR tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "015 SBI CIBUBUR",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020034",
+     "items": [
+      {
+       "deliverQty": 200,
+       "name": "001 - AYAM PEJANTAN UNGKEP",
+       "requestQty": 200,
+       "unit": "Pack (4Pcs)"
+      },
+      {
+       "deliverQty": 250,
+       "name": "001 - AYAM UNGKEP",
+       "requestQty": 250,
+       "unit": "Pack (4Pcs)"
+      },
+      {
+       "deliverQty": 35,
+       "name": "003 - SAMBAL BARRA",
+       "requestQty": 35,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 25,
+       "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+       "requestQty": 25,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 10,
+       "name": "003 - SAMBAL GAJJA",
+       "requestQty": 10,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 20,
+       "name": "003 - SAMBAL LAMONGAN",
+       "requestQty": 20,
+       "unit": "Pack (1Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020055",
+     "totalDeliverQty": 540,
+     "totalRequestQty": 540
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 010 SBI SAWANGAN tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "010 SBI SAWANGAN",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020035",
+     "items": [
+      {
+       "deliverQty": 10,
+       "name": "001 - ATI AYAM UNGKEP",
+       "requestQty": 10,
+       "unit": "Pack (75g)"
+      },
+      {
+       "deliverQty": 45,
+       "name": "001 - AYAM GARANG ASAM KECIL",
+       "requestQty": 45,
+       "unit": "Pack 3pcs"
+      },
+      {
+       "deliverQty": 150,
+       "name": "001 - IGA UNGKEP",
+       "requestQty": 150,
+       "unit": "Pack (165 gr)"
+      },
+      {
+       "deliverQty": 15,
+       "name": "001 - KULIT UNGKEP",
+       "requestQty": 15,
+       "unit": "Pack (1,4kg)"
+      },
+      {
+       "deliverQty": 50,
+       "name": "001 - PARU UNGKEP",
+       "requestQty": 50,
+       "unit": "Pack (160 gr)"
+      },
+      {
+       "deliverQty": 45,
+       "name": "003 - BUMBU GARANG ASAM KECIL",
+       "requestQty": 45,
+       "unit": "Pack 90g"
+      },
+      {
+       "deliverQty": 2,
+       "name": "003 - PREMIX BARENDO",
+       "requestQty": 2,
+       "unit": "Pack (500 Gr)"
+      },
+      {
+       "deliverQty": 5,
+       "name": "003 - PREMIX TAHU/TEMPE",
+       "requestQty": 5,
+       "unit": "Pack (540 gr)"
+      },
+      {
+       "deliverQty": 6,
+       "name": "003 - SAOS KANGKUNG",
+       "requestQty": 6,
+       "unit": "Pack (3 Kg)"
+      },
+      {
+       "deliverQty": 3,
+       "name": "003 - TEPUNG BAKWAN",
+       "requestQty": 3,
+       "unit": "Pack (5 Kg)"
+      },
+      {
+       "deliverQty": 4,
+       "name": "003 - TEPUNG TERONG",
+       "requestQty": 4,
+       "unit": "Pack (5 Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020047",
+     "totalDeliverQty": 335,
+     "totalRequestQty": 335
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 027 SBI GDC tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "027 SBI GDC",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020036",
+     "items": [
+      {
+       "deliverQty": 200,
+       "name": "001 - AYAM PEJANTAN UNGKEP",
+       "requestQty": 200,
+       "unit": "Pack (4Pcs)"
+      },
+      {
+       "deliverQty": 150,
+       "name": "001 - AYAM UNGKEP",
+       "requestQty": 150,
+       "unit": "Pack (4Pcs)"
+      },
+      {
+       "deliverQty": 30,
+       "name": "003 - SAMBAL BARRA",
+       "requestQty": 30,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 20,
+       "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+       "requestQty": 20,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 15,
+       "name": "003 - SAMBAL GAJJA",
+       "requestQty": 15,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 20,
+       "name": "003 - SAMBAL LAMONGAN",
+       "requestQty": 20,
+       "unit": "Pack (1Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020054",
+     "totalDeliverQty": 435,
+     "totalRequestQty": 435
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 012 SBI JATIWARNA tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "012 SBI JATIWARNA",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020037",
+     "items": [
+      {
+       "deliverQty": 50,
+       "name": "001 - ATI AYAM UNGKEP",
+       "requestQty": 50,
+       "unit": "Pack (75g)"
+      },
+      {
+       "deliverQty": 60,
+       "name": "001 - AYAM GARANG ASAM KECIL",
+       "requestQty": 60,
+       "unit": "Pack 3pcs"
+      },
+      {
+       "deliverQty": 350,
+       "name": "001 - IGA UNGKEP",
+       "requestQty": 350,
+       "unit": "Pack (165 gr)"
+      },
+      {
+       "deliverQty": 27,
+       "name": "001 - KULIT UNGKEP",
+       "requestQty": 27,
+       "unit": "Pack (1,4kg)"
+      },
+      {
+       "deliverQty": 70,
+       "name": "001 - PARU UNGKEP",
+       "requestQty": 70,
+       "unit": "Pack (160 gr)"
+      },
+      {
+       "deliverQty": 60,
+       "name": "003 - BUMBU GARANG ASAM KECIL",
+       "requestQty": 60,
+       "unit": "Pack 90g"
+      },
+      {
+       "deliverQty": 15,
+       "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+       "requestQty": 15,
+       "unit": "Pack (3Kg)"
+      },
+      {
+       "deliverQty": 2,
+       "name": "003 - PREMIX BARENDO",
+       "requestQty": 2,
+       "unit": "Pack (500 Gr)"
+      },
+      {
+       "deliverQty": 10,
+       "name": "003 - PREMIX TAHU/TEMPE",
+       "requestQty": 10,
+       "unit": "Pack (540 gr)"
+      },
+      {
+       "deliverQty": 5,
+       "name": "003 - SAOS KANGKUNG",
+       "requestQty": 5,
+       "unit": "Pack (3 Kg)"
+      },
+      {
+       "deliverQty": 4,
+       "name": "003 - TEPUNG BAKWAN",
+       "requestQty": 4,
+       "unit": "Pack (5 Kg)"
+      },
+      {
+       "deliverQty": 8,
+       "name": "003 - TEPUNG TERONG",
+       "requestQty": 8,
+       "unit": "Pack (5 Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020046",
+     "totalDeliverQty": 661,
+     "totalRequestQty": 661
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 019 SBI DRAMAGA tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "019 SBI DRAMAGA",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020038",
+     "items": [
+      {
+       "deliverQty": 150,
+       "name": "001 - AYAM PEJANTAN UNGKEP",
+       "requestQty": 150,
+       "unit": "Pack (4Pcs)"
+      },
+      {
+       "deliverQty": 150,
+       "name": "001 - AYAM UNGKEP",
+       "requestQty": 150,
+       "unit": "Pack (4Pcs)"
+      },
+      {
+       "deliverQty": 25,
+       "name": "003 - SAMBAL BARRA",
+       "requestQty": 25,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 15,
+       "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+       "requestQty": 15,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 10,
+       "name": "003 - SAMBAL GAJJA",
+       "requestQty": 10,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 20,
+       "name": "003 - SAMBAL LAMONGAN",
+       "requestQty": 20,
+       "unit": "Pack (1Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020052",
+     "totalDeliverQty": 370,
+     "totalRequestQty": 370
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 007 SBI CIBINONG tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "007 SBI CIBINONG",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020039",
+     "items": [
+      {
+       "deliverQty": 150,
+       "name": "001 - AYAM PEJANTAN UNGKEP",
+       "requestQty": 150,
+       "unit": "Pack (4Pcs)"
+      },
+      {
+       "deliverQty": 200,
+       "name": "001 - AYAM UNGKEP",
+       "requestQty": 200,
+       "unit": "Pack (4Pcs)"
+      },
+      {
+       "deliverQty": 20,
+       "name": "003 - SAMBAL BARRA",
+       "requestQty": 20,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 15,
+       "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+       "requestQty": 15,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 15,
+       "name": "003 - SAMBAL GAJJA",
+       "requestQty": 15,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 15,
+       "name": "003 - SAMBAL LAMONGAN",
+       "requestQty": 15,
+       "unit": "Pack (1Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020053",
+     "totalDeliverQty": 415,
+     "totalRequestQty": 415
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 018 SBI PARUNG tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "018 SBI PARUNG",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020040",
+     "items": [
+      {
+       "deliverQty": 10,
+       "name": "001 - ATI AYAM UNGKEP",
+       "requestQty": 10,
+       "unit": "Pack (75g)"
+      },
+      {
+       "deliverQty": 60,
+       "name": "001 - AYAM GARANG ASAM KECIL",
+       "requestQty": 60,
+       "unit": "Pack 3pcs"
+      },
+      {
+       "deliverQty": 160,
+       "name": "001 - IGA UNGKEP",
+       "requestQty": 160,
+       "unit": "Pack (165 gr)"
+      },
+      {
+       "deliverQty": 36,
+       "name": "001 - KULIT UNGKEP",
+       "requestQty": 36,
+       "unit": "Pack (1,4kg)"
+      },
+      {
+       "deliverQty": 60,
+       "name": "001 - PARU UNGKEP",
+       "requestQty": 60,
+       "unit": "Pack (160 gr)"
+      },
+      {
+       "deliverQty": 60,
+       "name": "003 - BUMBU GARANG ASAM KECIL",
+       "requestQty": 60,
+       "unit": "Pack 90g"
+      },
+      {
+       "deliverQty": 15,
+       "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+       "requestQty": 15,
+       "unit": "Pack (3Kg)"
+      },
+      {
+       "deliverQty": 5,
+       "name": "003 - PREMIX BARENDO",
+       "requestQty": 5,
+       "unit": "Pack (500 Gr)"
+      },
+      {
+       "deliverQty": 10,
+       "name": "003 - PREMIX TAHU/TEMPE",
+       "requestQty": 10,
+       "unit": "Pack (540 gr)"
+      },
+      {
+       "deliverQty": 13,
+       "name": "003 - SAOS KANGKUNG",
+       "requestQty": 13,
+       "unit": "Pack (3 Kg)"
+      },
+      {
+       "deliverQty": 6,
+       "name": "003 - TEPUNG BAKWAN",
+       "requestQty": 6,
+       "unit": "Pack (5 Kg)"
+      },
+      {
+       "deliverQty": 8,
+       "name": "003 - TEPUNG TERONG",
+       "requestQty": 8,
+       "unit": "Pack (5 Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020045",
+     "totalDeliverQty": 443,
+     "totalRequestQty": 443
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 028 SBI CIKEAS tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "028 SBI CIKEAS",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020041",
+     "items": [
+      {
+       "deliverQty": 100,
+       "name": "001 - AYAM PEJANTAN UNGKEP",
+       "requestQty": 100,
+       "unit": "Pack (4Pcs)"
+      },
+      {
+       "deliverQty": 150,
+       "name": "001 - AYAM UNGKEP",
+       "requestQty": 150,
+       "unit": "Pack (4Pcs)"
+      },
+      {
+       "deliverQty": 5,
+       "name": "003 - SAMBAL BARRA",
+       "requestQty": 5,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 5,
+       "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+       "requestQty": 5,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 10,
+       "name": "003 - SAMBAL DADAK RAMPAI",
+       "requestQty": 10,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 5,
+       "name": "003 - SAMBAL GAJJA",
+       "requestQty": 5,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 5,
+       "name": "003 - SAMBAL LAMONGAN",
+       "requestQty": 5,
+       "unit": "Pack (1Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020060",
+     "totalDeliverQty": 280,
+     "totalRequestQty": 280
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 032 SBI BEKASI tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "032 SBI BEKASI",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020042",
+     "items": [
+      {
+       "deliverQty": 35,
+       "name": "001 - AYAM GARANG ASAM KECIL",
+       "requestQty": 35,
+       "unit": "Pack 3pcs"
+      },
+      {
+       "deliverQty": 120,
+       "name": "001 - IGA UNGKEP",
+       "requestQty": 120,
+       "unit": "Pack (165 gr)"
+      },
+      {
+       "deliverQty": 35,
+       "name": "001 - KULIT UNGKEP",
+       "requestQty": 35,
+       "unit": "Pack (1,4kg)"
+      },
+      {
+       "deliverQty": 40,
+       "name": "001 - PARU UNGKEP",
+       "requestQty": 40,
+       "unit": "Pack (160 gr)"
+      },
+      {
+       "deliverQty": 35,
+       "name": "003 - BUMBU GARANG ASAM KECIL",
+       "requestQty": 35,
+       "unit": "Pack 90g"
+      },
+      {
+       "deliverQty": 10,
+       "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+       "requestQty": 10,
+       "unit": "Pack (3Kg)"
+      },
+      {
+       "deliverQty": 6,
+       "name": "003 - SAOS KANGKUNG",
+       "requestQty": 6,
+       "unit": "Pack (3 Kg)"
+      },
+      {
+       "deliverQty": 3,
+       "name": "003 - TEPUNG BAKWAN",
+       "requestQty": 3,
+       "unit": "Pack (5 Kg)"
+      },
+      {
+       "deliverQty": 4,
+       "name": "003 - TEPUNG TERONG",
+       "requestQty": 4,
+       "unit": "Pack (5 Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020043",
+     "totalDeliverQty": 288,
+     "totalRequestQty": 288
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 028 SBI CIKEAS tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "028 SBI CIKEAS",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020043",
+     "items": [
+      {
+       "deliverQty": 30,
+       "name": "001 - ATI AYAM UNGKEP",
+       "requestQty": 30,
+       "unit": "Pack (75g)"
+      },
+      {
+       "deliverQty": 250,
+       "name": "001 - IGA UNGKEP",
+       "requestQty": 250,
+       "unit": "Pack (165 gr)"
+      },
+      {
+       "deliverQty": 32,
+       "name": "001 - KULIT UNGKEP",
+       "requestQty": 32,
+       "unit": "Pack (1,4kg)"
+      },
+      {
+       "deliverQty": 13,
+       "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+       "requestQty": 13,
+       "unit": "Pack (3Kg)"
+      },
+      {
+       "deliverQty": 3,
+       "name": "003 - PREMIX BARENDO",
+       "requestQty": 3,
+       "unit": "Pack (500 Gr)"
+      },
+      {
+       "deliverQty": 3,
+       "name": "003 - PREMIX TAHU/TEMPE",
+       "requestQty": 3,
+       "unit": "Pack (540 gr)"
+      },
+      {
+       "deliverQty": 9,
+       "name": "003 - SAOS KANGKUNG",
+       "requestQty": 9,
+       "unit": "Pack (3 Kg)"
+      },
+      {
+       "deliverQty": 5,
+       "name": "003 - TEPUNG BAKWAN",
+       "requestQty": 5,
+       "unit": "Pack (5 Kg)"
+      },
+      {
+       "deliverQty": 2,
+       "name": "003 - TEPUNG TERONG",
+       "requestQty": 2,
+       "unit": "Pack (5 Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020044",
+     "totalDeliverQty": 347,
+     "totalRequestQty": 347
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 032 SBI BEKASI tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "032 SBI BEKASI",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020044",
+     "items": [
+      {
+       "deliverQty": 5,
+       "name": "003 - SAMBAL DADAK KHAS SAMBAK",
+       "requestQty": 5,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 10,
+       "name": "003 - SAMBAL DADAK RAMPAI",
+       "requestQty": 10,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 5,
+       "name": "003 - SAMBAL GAJJA",
+       "requestQty": 5,
+       "unit": "Kg"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020058",
+     "totalDeliverQty": 20,
+     "totalRequestQty": 20
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 019 SBI DRAMAGA tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "019 SBI DRAMAGA",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020045",
+     "items": [
+      {
+       "deliverQty": 30,
+       "name": "001 - AMPELA UNGKEP",
+       "requestQty": 30,
+       "unit": "Pack (150 gr)"
+      },
+      {
+       "deliverQty": 20,
+       "name": "001 - ATI AYAM UNGKEP",
+       "requestQty": 20,
+       "unit": "Pack (75g)"
+      },
+      {
+       "deliverQty": 100,
+       "name": "001 - AYAM GARANG ASAM KECIL",
+       "requestQty": 100,
+       "unit": "Pack 3pcs"
+      },
+      {
+       "deliverQty": 350,
+       "name": "001 - IGA UNGKEP",
+       "requestQty": 350,
+       "unit": "Pack (165 gr)"
+      },
+      {
+       "deliverQty": 35,
+       "name": "001 - KULIT UNGKEP",
+       "requestQty": 35,
+       "unit": "Pack (1,4kg)"
+      },
+      {
+       "deliverQty": 60,
+       "name": "001 - PARU UNGKEP",
+       "requestQty": 60,
+       "unit": "Pack (160 gr)"
+      },
+      {
+       "deliverQty": 100,
+       "name": "003 - BUMBU GARANG ASAM KECIL",
+       "requestQty": 100,
+       "unit": "Pack 90g"
+      },
+      {
+       "deliverQty": 20,
+       "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+       "requestQty": 20,
+       "unit": "Pack (3Kg)"
+      },
+      {
+       "deliverQty": 4,
+       "name": "003 - PREMIX BARENDO",
+       "requestQty": 4,
+       "unit": "Pack (500 Gr)"
+      },
+      {
+       "deliverQty": 10,
+       "name": "003 - PREMIX TAHU/TEMPE",
+       "requestQty": 10,
+       "unit": "Pack (540 gr)"
+      },
+      {
+       "deliverQty": 14,
+       "name": "003 - SAOS KANGKUNG",
+       "requestQty": 14,
+       "unit": "Pack (3 Kg)"
+      },
+      {
+       "deliverQty": 4,
+       "name": "003 - TEPUNG BAKWAN",
+       "requestQty": 4,
+       "unit": "Pack (5 Kg)"
+      },
+      {
+       "deliverQty": 4,
+       "name": "003 - TEPUNG TERONG",
+       "requestQty": 4,
+       "unit": "Pack (5 Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020050",
+     "totalDeliverQty": 751,
+     "totalRequestQty": 751
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 010 SBI SAWANGAN tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "010 SBI SAWANGAN",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020046",
+     "items": [
+      {
+       "deliverQty": 50,
+       "name": "001 - AYAM UNGKEP",
+       "requestQty": 50,
+       "unit": "Pack (4Pcs)"
+      },
+      {
+       "deliverQty": 5,
+       "name": "003 - SAMBAL BARRA",
+       "requestQty": 5,
+       "unit": "Kg"
+      },
+      {
+       "deliverQty": 5,
+       "name": "003 - SAMBAL LAMONGAN",
+       "requestQty": 5,
+       "unit": "Pack (1Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020057",
+     "totalDeliverQty": 60,
+     "totalRequestQty": 60
+    },
+    {
+     "additionalInfo": "Pengiriman FG rtf ke 015 SBI CIBUBUR tanggal 02-01-2027",
+     "branch": "CENTRAL KITCHEN & DC",
+     "deliverEqualsRequest": true,
+     "destination": "015 SBI CIBUBUR",
+     "executedDate": "2027-01-02",
+     "executionDate": "2027-01-02",
+     "gdDate": "2027-01-02",
+     "gdNumber": "GD202701020047",
+     "items": [
+      {
+       "deliverQty": 10,
+       "name": "001 - AYAM GARANG ASAM KECIL",
+       "requestQty": 10,
+       "unit": "Pack 3pcs"
+      },
+      {
+       "deliverQty": 150,
+       "name": "001 - IGA UNGKEP",
+       "requestQty": 150,
+       "unit": "Pack (165 gr)"
+      },
+      {
+       "deliverQty": 5,
+       "name": "001 - KULIT UNGKEP",
+       "requestQty": 5,
+       "unit": "Pack (1,4kg)"
+      },
+      {
+       "deliverQty": 10,
+       "name": "001 - PARU UNGKEP",
+       "requestQty": 10,
+       "unit": "Pack (160 gr)"
+      },
+      {
+       "deliverQty": 10,
+       "name": "003 - BUMBU GARANG ASAM KECIL",
+       "requestQty": 10,
+       "unit": "Pack 90g"
+      },
+      {
+       "deliverQty": 20,
+       "name": "003 - KUAH TURUNAN IGA 1 PACK (3 KG)",
+       "requestQty": 20,
+       "unit": "Pack (3Kg)"
+      },
+      {
+       "deliverQty": 4,
+       "name": "003 - PREMIX BARENDO",
+       "requestQty": 4,
+       "unit": "Pack (500 Gr)"
+      },
+      {
+       "deliverQty": 6,
+       "name": "003 - PREMIX TAHU/TEMPE",
+       "requestQty": 6,
+       "unit": "Pack (540 gr)"
+      },
+      {
+       "deliverQty": 4,
+       "name": "003 - SAOS KANGKUNG",
+       "requestQty": 4,
+       "unit": "Pack (3 Kg)"
+      },
+      {
+       "deliverQty": 8,
+       "name": "003 - TEPUNG TERONG",
+       "requestQty": 8,
+       "unit": "Pack (5 Kg)"
+      }
+     ],
+     "location": "Gudang FG RTF",
+     "reference": "TF202701020049",
+     "totalDeliverQty": 227,
+     "totalRequestQty": 227
     }
    ],
    "name": "PT Sambal Bakar Indonesia",
@@ -23257,5 +24427,5 @@
    }
   }
  },
- "updatedAt": "2027-01-01"
+ "updatedAt": "2027-01-02"
 }
