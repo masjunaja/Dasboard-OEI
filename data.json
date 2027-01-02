@@ -1119,8 +1119,8 @@
     }
    ],
    "execStatusNote": {
-    "gdDate": "2027-01-02",
-    "text": "GD 2 Jan 2027 belum dikerjakan: menunggu login Bos akun OEI Agus (oeickmanager); login tersimpan yang terisi adalah akun SBI, jadi form tidak dikirim untuk OEI. OEI belum dicek (bukan nol dokumen)."
+    "gdDate": "2027-01-03",
+    "text": "GD 3 Jan 2027 belum dikerjakan: menunggu login Bos akun OEI Agus; sesi aktif adalah SBI AGUSTINO dan login tersimpan tidak diganti. OEI belum dicek (bukan nol dokumen)."
    },
    "executions": [
     {
@@ -11209,8 +11209,8 @@
    ],
    "documentsCheckedDate": "2026-12-28",
    "execStatusNote": {
-    "gdDate": "2027-01-02",
-    "text": "GD 2 Jan 2027 selesai: 18 dokumen Pending rtf dibuat menjadi GD202701020029 dan GD202701020031-GD202701020047, Deliver/Request 7.187/7.187, sisa Pending rtf 2 Jan 2027 = 0 (filter GD/Reference Date 02-01-2027, Status Pending, Additional Information rtf; dicek ulang sekitar 00.30 WIB)."
+    "gdDate": "2027-01-03",
+    "text": "GD 3 Jan 2027: 0 dokumen Pending rtf ditemukan, tidak ada GD dibuat, Deliver/Request 0/0, sisa Pending rtf 3 Jan 2027 = 0 (filter GD/Reference Date 03-01-2027, Status Pending, Additional Information rtf; dicek 00.16-00.17 WIB dan dicek ulang 00.20 WIB). Pending tanpa rtf ada 51 dokumen kategori PO lain, tidak diproses sesuai SOP."
    },
    "executions": [
     {
@@ -24427,5 +24427,5 @@
    }
   }
  },
- "updatedAt": "2027-01-02"
+ "updatedAt": "2027-01-03"
 }
